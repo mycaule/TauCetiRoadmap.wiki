@@ -9,35 +9,35 @@ Each diagram starts with one of your PRs and follows unmerged dependencies to th
 
 ```mermaid
 flowchart LR
-N1["#1059 EllipticPeriods: elliptic functions, perio…&lt;br/&gt;ai-approved&lt;br/&gt;age: 25 days"]
+N1["#1059"]
 click N1 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1059"
-N2["#913&lt;br/&gt;ai-approved&lt;br/&gt;age: 28 days"]
+N2["#913"]
 click N2 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/913"
-N3["#792&lt;br/&gt;ai-approved&lt;br/&gt;age: 32 days"]
+N3["#792"]
 click N3 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/792"
-N4["#1167&lt;br/&gt;ai-approved&lt;br/&gt;age: 24 days"]
+N4["#1167"]
 click N4 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1167"
 N3-->N4
-N5["#1688&lt;br/&gt;ai-approved&lt;br/&gt;age: 14 days"]
+N5["#1688"]
 click N5 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1688"
 N3-->N5
 N2-->N3
-N6["#848&lt;br/&gt;ai-approved&lt;br/&gt;age: 29 days"]
+N6["#848"]
 click N6 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/848"
-N7["#853&lt;br/&gt;ai-approved&lt;br/&gt;age: 29 days"]
+N7["#853"]
 click N7 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/853"
-N8["#857&lt;br/&gt;ai-approved&lt;br/&gt;age: 29 days"]
+N8["#857"]
 click N8 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/857"
 M8["... (more levels)"]
 N8-->M8
 N7-->N8
 N6-->N7
-N9["#857&lt;br/&gt;ai-approved&lt;br/&gt;age: 29 days"]
+N9["#857"]
 click N9 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/857"
-N10["#820&lt;br/&gt;ai-approved&lt;br/&gt;age: 30 days"]
+N10["#820"]
 click N10 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/820"
 N9-->N10
-N11["#868&lt;br/&gt;ai-approved&lt;br/&gt;age: 29 days"]
+N11["#868"]
 click N11 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/868"
 M11["... (more levels)"]
 N11-->M11
@@ -57,27 +57,27 @@ N1-->N2
 
 ```mermaid
 flowchart LR
-N1["#1520 GrothendieckTopoi: Grothendieck topoi, geo…&lt;br/&gt;ai-approved&lt;br/&gt;age: 17 days"]
+N1["#1520"]
 click N1 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1520"
-N2["#922&lt;br/&gt;ai-approved&lt;br/&gt;age: 28 days"]
+N2["#922"]
 click N2 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/922"
-N3["#820&lt;br/&gt;ai-approved&lt;br/&gt;age: 30 days"]
+N3["#820"]
 click N3 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/820"
 N2-->N3
-N4["#858&lt;br/&gt;ai-approved&lt;br/&gt;age: 29 days"]
+N4["#858"]
 click N4 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/858"
-N5["#792&lt;br/&gt;ai-approved&lt;br/&gt;age: 32 days"]
+N5["#792"]
 click N5 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/792"
-N6["#1167&lt;br/&gt;ai-approved&lt;br/&gt;age: 24 days"]
+N6["#1167"]
 click N6 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1167"
 N5-->N6
-N7["#1688&lt;br/&gt;ai-approved&lt;br/&gt;age: 14 days"]
+N7["#1688"]
 click N7 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1688"
 N5-->N7
 N4-->N5
-N8["#816&lt;br/&gt;ai-approved&lt;br/&gt;age: 30 days"]
+N8["#816"]
 click N8 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/816"
-N9["#820&lt;br/&gt;ai-approved&lt;br/&gt;age: 30 days"]
+N9["#820"]
 click N9 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/820"
 N8-->N9
 N4-->N8
@@ -93,23 +93,23 @@ N1-->N2
 
 ```mermaid
 flowchart LR
-N1["#1927 TotallyDistributiveTopoi: topoi with the i…&lt;br/&gt;ai-approved&lt;br/&gt;age: 4 days"]
+N1["#1927"]
 click N1 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1927"
-N2["#1520&lt;br/&gt;ai-approved&lt;br/&gt;age: 17 days"]
+N2["#1520"]
 click N2 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1520"
-N3["#922&lt;br/&gt;ai-approved&lt;br/&gt;age: 28 days"]
+N3["#922"]
 click N3 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/922"
-N4["#820&lt;br/&gt;ai-approved&lt;br/&gt;age: 30 days"]
+N4["#820"]
 click N4 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/820"
 N3-->N4
-N5["#858&lt;br/&gt;ai-approved&lt;br/&gt;age: 29 days"]
+N5["#858"]
 click N5 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/858"
-N6["#792&lt;br/&gt;ai-approved&lt;br/&gt;age: 32 days"]
+N6["#792"]
 click N6 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/792"
 M6["... (more levels)"]
 N6-->M6
 N5-->N6
-N7["#816&lt;br/&gt;ai-approved&lt;br/&gt;age: 30 days"]
+N7["#816"]
 click N7 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/816"
 M7["... (more levels)"]
 N7-->M7
@@ -127,26 +127,26 @@ N1-->N2
 
 ```mermaid
 flowchart LR
-N1["#1997 ClassifyingTopoi: classifying topoi of geo…&lt;br/&gt;awaiting-reviewer&lt;br/&gt;age: 3 days"]
+N1["#1997"]
 click N1 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1997"
-N2["#1926&lt;br/&gt;no status label&lt;br/&gt;age: 4 days"]
+N2["#1926"]
 click N2 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1926"
 N1-->N2
-N3["#1520&lt;br/&gt;ai-approved&lt;br/&gt;age: 17 days"]
+N3["#1520"]
 click N3 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1520"
-N4["#922&lt;br/&gt;ai-approved&lt;br/&gt;age: 28 days"]
+N4["#922"]
 click N4 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/922"
-N5["#820&lt;br/&gt;ai-approved&lt;br/&gt;age: 30 days"]
+N5["#820"]
 click N5 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/820"
 N4-->N5
-N6["#858&lt;br/&gt;ai-approved&lt;br/&gt;age: 29 days"]
+N6["#858"]
 click N6 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/858"
-N7["#792&lt;br/&gt;ai-approved&lt;br/&gt;age: 32 days"]
+N7["#792"]
 click N7 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/792"
 M7["... (more levels)"]
 N7-->M7
 N6-->N7
-N8["#816&lt;br/&gt;ai-approved&lt;br/&gt;age: 30 days"]
+N8["#816"]
 click N8 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/816"
 M8["... (more levels)"]
 N8-->M8
@@ -164,20 +164,20 @@ N1-->N3
 
 ```mermaid
 flowchart LR
-N1["#1061 LefschetzStructures: Lefschetz structures …&lt;br/&gt;ai-approved&lt;br/&gt;age: 25 days"]
+N1["#1061"]
 click N1 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1061"
-N2["#929&lt;br/&gt;ai-approved&lt;br/&gt;age: 28 days"]
+N2["#929"]
 click N2 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/929"
-N3["#849&lt;br/&gt;ai-approved&lt;br/&gt;age: 29 days"]
+N3["#849"]
 click N3 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/849"
-N4["#848&lt;br/&gt;ai-approved&lt;br/&gt;age: 29 days"]
+N4["#848"]
 click N4 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/848"
-N5["#853&lt;br/&gt;ai-approved&lt;br/&gt;age: 29 days"]
+N5["#853"]
 click N5 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/853"
 M5["... (more levels)"]
 N5-->M5
 N4-->N5
-N6["#857&lt;br/&gt;ai-approved&lt;br/&gt;age: 29 days"]
+N6["#857"]
 click N6 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/857"
 M6["... (more levels)"]
 N6-->M6
@@ -185,9 +185,9 @@ N4-->N6
 M6_3["... (+1 more)"]
 N4-->M6_3
 N3-->N4
-N7["#853&lt;br/&gt;ai-approved&lt;br/&gt;age: 29 days"]
+N7["#853"]
 click N7 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/853"
-N8["#857&lt;br/&gt;ai-approved&lt;br/&gt;age: 29 days"]
+N8["#857"]
 click N8 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/857"
 M8["... (more levels)"]
 N8-->M8
@@ -196,25 +196,25 @@ N3-->N7
 M8_2["... (+1 more)"]
 N3-->M8_2
 N2-->N3
-N9["#850&lt;br/&gt;ai-approved&lt;br/&gt;age: 29 days"]
+N9["#850"]
 click N9 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/850"
-N10["#792&lt;br/&gt;ai-approved&lt;br/&gt;age: 32 days"]
+N10["#792"]
 click N10 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/792"
-N11["#1167&lt;br/&gt;ai-approved&lt;br/&gt;age: 24 days"]
+N11["#1167"]
 click N11 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1167"
 N10-->N11
-N12["#1688&lt;br/&gt;ai-approved&lt;br/&gt;age: 14 days"]
+N12["#1688"]
 click N12 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1688"
 N10-->N12
 N9-->N10
-N13["#848&lt;br/&gt;ai-approved&lt;br/&gt;age: 29 days"]
+N13["#848"]
 click N13 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/848"
-N14["#853&lt;br/&gt;ai-approved&lt;br/&gt;age: 29 days"]
+N14["#853"]
 click N14 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/853"
 M14["... (more levels)"]
 N14-->M14
 N13-->N14
-N15["#857&lt;br/&gt;ai-approved&lt;br/&gt;age: 29 days"]
+N15["#857"]
 click N15 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/857"
 M15["... (more levels)"]
 N15-->M15
@@ -228,24 +228,24 @@ N2-->N9
 M15_1["... (+4 more)"]
 N2-->M15_1
 N1-->N2
-N16["#1313&lt;br/&gt;ai-approved · awaiting-author&lt;br/&gt;age: 22 days"]
+N16["#1313"]
 click N16 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1313"
-N17["#848&lt;br/&gt;ai-approved&lt;br/&gt;age: 29 days"]
+N17["#848"]
 click N17 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/848"
-N18["#853&lt;br/&gt;ai-approved&lt;br/&gt;age: 29 days"]
+N18["#853"]
 click N18 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/853"
-N19["#857&lt;br/&gt;ai-approved&lt;br/&gt;age: 29 days"]
+N19["#857"]
 click N19 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/857"
 M19["... (more levels)"]
 N19-->M19
 N18-->N19
 N17-->N18
-N20["#857&lt;br/&gt;ai-approved&lt;br/&gt;age: 29 days"]
+N20["#857"]
 click N20 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/857"
-N21["#820&lt;br/&gt;ai-approved&lt;br/&gt;age: 30 days"]
+N21["#820"]
 click N21 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/820"
 N20-->N21
-N22["#868&lt;br/&gt;ai-approved&lt;br/&gt;age: 29 days"]
+N22["#868"]
 click N22 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/868"
 M22["... (more levels)"]
 N22-->M22
@@ -256,19 +256,19 @@ N17-->N20
 M22_2["... (+1 more)"]
 N17-->M22_2
 N16-->N17
-N23["#1229&lt;br/&gt;ai-approved&lt;br/&gt;age: 23 days"]
+N23["#1229"]
 click N23 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1229"
-N24["#853&lt;br/&gt;ai-approved&lt;br/&gt;age: 29 days"]
+N24["#853"]
 click N24 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/853"
-N25["#857&lt;br/&gt;ai-approved&lt;br/&gt;age: 29 days"]
+N25["#857"]
 click N25 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/857"
 M25["... (more levels)"]
 N25-->M25
 N24-->N25
 N23-->N24
-N26["#1212&lt;br/&gt;ai-approved&lt;br/&gt;age: 23 days"]
+N26["#1212"]
 click N26 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1212"
-N27["#1227&lt;br/&gt;ai-approved&lt;br/&gt;age: 23 days"]
+N27["#1227"]
 click N27 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1227"
 N26-->N27
 N23-->N26

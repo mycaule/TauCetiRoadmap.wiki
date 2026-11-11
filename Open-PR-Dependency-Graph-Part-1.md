@@ -9,7 +9,7 @@ Each diagram starts with one of your PRs and follows unmerged dependencies to th
 
 ```mermaid
 flowchart LR
-N1["#1523 Pseudoline arrangements and oriented matroids&lt;br/&gt;no status label&lt;br/&gt;age: 17 days"]
+N1["#1523"]
 click N1 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1523"
 ```
 <a id="pr-1783"></a>
@@ -17,7 +17,7 @@ click N1 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1523"
 
 ```mermaid
 flowchart LR
-N1["#1783 GrothendieckUniverses: roadmap&lt;br/&gt;no status label&lt;br/&gt;age: 10 days"]
+N1["#1783"]
 click N1 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1783"
 ```
 <a id="pr-1926"></a>
@@ -25,7 +25,7 @@ click N1 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1783"
 
 ```mermaid
 flowchart LR
-N1["#1926 LocallyPresentableCategories: locally pres…&lt;br/&gt;no status label&lt;br/&gt;age: 4 days"]
+N1["#1926"]
 click N1 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1926"
 ```
 <a id="pr-1929"></a>
@@ -33,7 +33,7 @@ click N1 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1926"
 
 ```mermaid
 flowchart LR
-N1["#1929 FiniteEquivalenceRelations: quotients by f…&lt;br/&gt;awaiting-reviewer&lt;br/&gt;age: 4 days"]
+N1["#1929"]
 click N1 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1929"
 ```
 <a id="pr-1060"></a>
@@ -41,9 +41,9 @@ click N1 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1929"
 
 ```mermaid
 flowchart LR
-N1["#1060 GrothendieckInfinityGroupoids: Grothendiec…&lt;br/&gt;ai-approved&lt;br/&gt;age: 25 days"]
+N1["#1060"]
 click N1 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1060"
-N2["#1227&lt;br/&gt;ai-approved&lt;br/&gt;age: 23 days"]
+N2["#1227"]
 click N2 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1227"
 N1-->N2
 ```
