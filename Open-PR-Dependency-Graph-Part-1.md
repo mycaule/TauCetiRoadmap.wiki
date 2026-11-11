@@ -13,7 +13,7 @@ classDef ageFresh fill:#d1fae5,stroke:#059669,color:#111827;
 classDef ageRecent fill:#fef3c7,stroke:#d97706,color:#111827;
 classDef ageAging fill:#fed7aa,stroke:#ea580c,color:#111827;
 classDef ageOld fill:#fecaca,stroke:#dc2626,color:#111827;
-N1["&lt;a href='https://github.com/TauCetiProject/TauCetiRoadmap/pull/1523'&gt;#1523&lt;/a&gt; Pseudoline arrangements and oriented matroids&lt;br/&gt;no status label&lt;br/&gt;age: 17 days"]
+N1["&lt;a href='https://github.com/TauCetiProject/TauCetiRoadmap/pull/1523'&gt;#1523&lt;/a&gt; Pseudoline arrangements and oriented matroids&lt;br/&gt;ai-approved&lt;br/&gt;age: 17 days"]
 class N1 ageAging;
 ```
 <a id="pr-1783"></a>
@@ -25,7 +25,7 @@ classDef ageFresh fill:#d1fae5,stroke:#059669,color:#111827;
 classDef ageRecent fill:#fef3c7,stroke:#d97706,color:#111827;
 classDef ageAging fill:#fed7aa,stroke:#ea580c,color:#111827;
 classDef ageOld fill:#fecaca,stroke:#dc2626,color:#111827;
-N1["&lt;a href='https://github.com/TauCetiProject/TauCetiRoadmap/pull/1783'&gt;#1783&lt;/a&gt; GrothendieckUniverses: roadmap&lt;br/&gt;no status label&lt;br/&gt;age: 10 days"]
+N1["&lt;a href='https://github.com/TauCetiProject/TauCetiRoadmap/pull/1783'&gt;#1783&lt;/a&gt; GrothendieckUniverses: roadmap&lt;br/&gt;ai-approved&lt;br/&gt;age: 11 days"]
 class N1 ageRecent;
 ```
 <a id="pr-1926"></a>
@@ -37,7 +37,7 @@ classDef ageFresh fill:#d1fae5,stroke:#059669,color:#111827;
 classDef ageRecent fill:#fef3c7,stroke:#d97706,color:#111827;
 classDef ageAging fill:#fed7aa,stroke:#ea580c,color:#111827;
 classDef ageOld fill:#fecaca,stroke:#dc2626,color:#111827;
-N1["&lt;a href='https://github.com/TauCetiProject/TauCetiRoadmap/pull/1926'&gt;#1926&lt;/a&gt; LocallyPresentableCategories: locally pres…&lt;br/&gt;no status label&lt;br/&gt;age: 4 days"]
+N1["&lt;a href='https://github.com/TauCetiProject/TauCetiRoadmap/pull/1926'&gt;#1926&lt;/a&gt; LocallyPresentableCategories: locally pres…&lt;br/&gt;ai-approved&lt;br/&gt;age: 4 days"]
 class N1 ageFresh;
 ```
 <a id="pr-1929"></a>
