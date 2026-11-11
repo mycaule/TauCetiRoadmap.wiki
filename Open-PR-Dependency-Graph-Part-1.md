@@ -1,21 +1,15 @@
-# Compact PR dependency graphs — depth 0 to 4
+# Compact PR dependency graphs — #1523, #1783, #1926, #1929, #1060
 
+[Back to the review-first table](Open-PR-Dependency-Graph) · [#1523](#pr-1523) · [#1783](#pr-1783) · [#1926](#pr-1926) · [#1929](#pr-1929) · [#1060](#pr-1060)
 
-
-[Back to the review-first table](Open-PR-Dependency-Graph) · [#1523 (depth 0)](#pr-1523) · [#1783 (depth 0)](#pr-1783) · [#1926 (depth 0)](#pr-1926) · [#1929 (depth 0)](#pr-1929) · [#1060 (depth 4)](#pr-1060)
-
-
-
-Graphs are ordered by ascending dependency depth: the greatest shortest-path distance from this PR to a reachable dependency in the full graph. Each diagram displays up to four levels and two dependencies per PR; `...` marks omitted dependencies or deeper levels. Dashed arrows indicate completed or merged dependencies. Click a PR number to open it.
-
-
+Each diagram starts with one of your PRs and follows unmerged dependencies to the right for up to four levels. Merged PRs are excluded. To keep it readable, each PR node shows up to two next unmerged dependencies, prioritizing those awaiting review. `... (+N more)` marks additional unmerged dependencies; `... (more levels)` marks unmerged dependencies beyond level four. Dashed arrows indicate dependencies marked complete. Click a PR number to open it.
 
 <a id="pr-1523"></a>
 ## #1523 — Pseudoline arrangements and oriented matroids (depth 0)
 
 ```mermaid
 flowchart LR
-N1["#1523 Pseudoline arrangements and oriented matroids<br/>no status label"]
+N1["#1523 Pseudoline arrangements and oriented matroids&lt;br/&gt;no status label"]
 click N1 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1523"
 ```
 
@@ -24,7 +18,7 @@ click N1 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1523"
 
 ```mermaid
 flowchart LR
-N1["#1783 GrothendieckUniverses: roadmap<br/>no status label"]
+N1["#1783 GrothendieckUniverses: roadmap&lt;br/&gt;no status label"]
 click N1 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1783"
 ```
 
@@ -33,7 +27,7 @@ click N1 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1783"
 
 ```mermaid
 flowchart LR
-N1["#1926 LocallyPresentableCategories: locally pres…<br/>no status label"]
+N1["#1926 LocallyPresentableCategories: locally pres…&lt;br/&gt;no status label"]
 click N1 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1926"
 ```
 
@@ -42,7 +36,7 @@ click N1 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1926"
 
 ```mermaid
 flowchart LR
-N1["#1929 FiniteEquivalenceRelations: quotients by f…<br/>awaiting-reviewer"]
+N1["#1929 FiniteEquivalenceRelations: quotients by f…&lt;br/&gt;awaiting-reviewer"]
 click N1 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1929"
 ```
 
@@ -51,44 +45,9 @@ click N1 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1929"
 
 ```mermaid
 flowchart LR
-N1["#1060 GrothendieckInfinityGroupoids: Grothendiec…<br/>ai-approved"]
+N1["#1060 GrothendieckInfinityGroupoids: Grothendiec…&lt;br/&gt;ai-approved"]
 click N1 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1060"
-N2["#1227<br/>ai-approved"]
+N2["#1227&lt;br/&gt;ai-approved"]
 click N2 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1227"
-N3["#942<br/>merged"]
-click N3 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/942"
-N4["#948<br/>merged"]
-click N4 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/948"
-N5["#1077<br/>merged"]
-click N5 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1077"
-M5["... (more levels)"]
-N5-->M5
-N4-.->N5
-N3-.->N4
-N6["#1077<br/>merged"]
-click N6 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1077"
-N7["#860<br/>merged"]
-click N7 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/860"
-N6-.->N7
-N8["#861<br/>merged"]
-click N8 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/861"
-M8["... (more levels)"]
-N8-->M8
-N6-.->N8
-M8_3["... (+1 more)"]
-N6-->M8_3
-N3-.->N6
-M8_2["... (+1 more)"]
-N3-->M8_2
-N2-.->N3
-N9["#1142<br/>merged"]
-click N9 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1142"
-N10["#861<br/>merged"]
-click N10 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/861"
-N11["#860<br/>merged"]
-click N11 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/860"
-N10-.->N11
-N9-.->N10
-N2-.->N9
-N1-->N2
+N1-->None
 ```
