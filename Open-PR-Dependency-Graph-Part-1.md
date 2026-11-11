@@ -9,41 +9,39 @@ Each diagram starts with one of your PRs and follows unmerged dependencies to th
 
 ```mermaid
 flowchart LR
-N1["#1523"]
-click N1 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1523"
+N1["<a href='https://github.com/TauCetiProject/TauCetiRoadmap/pull/1523'>#1523</a> Pseudoline arrangements and oriented matroids&lt;br/&gt;no status label&lt;br/&gt;age: 17 days"]
+
 ```
 <a id="pr-1783"></a>
 ## #1783 — GrothendieckUniverses: roadmap (depth 0)
 
 ```mermaid
 flowchart LR
-N1["#1783"]
-click N1 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1783"
+N1["<a href='https://github.com/TauCetiProject/TauCetiRoadmap/pull/1783'>#1783</a> GrothendieckUniverses: roadmap&lt;br/&gt;no status label&lt;br/&gt;age: 10 days"]
+
 ```
 <a id="pr-1926"></a>
 ## #1926 — LocallyPresentableCategories: locally presentable categories, Gabriel–Ulmer duality and algebraic theories (depth 0)
 
 ```mermaid
 flowchart LR
-N1["#1926"]
-click N1 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1926"
+N1["<a href='https://github.com/TauCetiProject/TauCetiRoadmap/pull/1926'>#1926</a> LocallyPresentableCategories: locally pres…&lt;br/&gt;no status label&lt;br/&gt;age: 4 days"]
+
 ```
 <a id="pr-1929"></a>
 ## #1929 — FiniteEquivalenceRelations: quotients by finite equivalence relations and their effectivity (depth 0)
 
 ```mermaid
 flowchart LR
-N1["#1929"]
-click N1 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1929"
+N1["<a href='https://github.com/TauCetiProject/TauCetiRoadmap/pull/1929'>#1929</a> FiniteEquivalenceRelations: quotients by f…&lt;br/&gt;awaiting-reviewer&lt;br/&gt;age: 4 days"]
+
 ```
 <a id="pr-1060"></a>
 ## #1060 — GrothendieckInfinityGroupoids: Grothendieck ∞-groupoids: globular theories, coherators and their models (depth 1)
 
 ```mermaid
 flowchart LR
-N1["#1060"]
-click N1 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1060"
-N2["#1227"]
-click N2 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1227"
+N1["<a href='https://github.com/TauCetiProject/TauCetiRoadmap/pull/1060'>#1060</a> GrothendieckInfinityGroupoids: Grothendiec…&lt;br/&gt;ai-approved&lt;br/&gt;age: 25 days"]
+N2["<a href='https://github.com/TauCetiProject/TauCetiRoadmap/pull/1227'>#1227</a>&lt;br/&gt;ai-approved&lt;br/&gt;age: 23 days"]
 N1-->N2
 ```
