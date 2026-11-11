@@ -9,7 +9,7 @@ Each diagram starts with one of your PRs and follows unmerged dependencies to th
 
 ```mermaid
 flowchart LR
-N1["<a href='https://github.com/TauCetiProject/TauCetiRoadmap/pull/1523'>#1523</a> Pseudoline arrangements and oriented matroids&lt;br/&gt;no status label&lt;br/&gt;age: 17 days"]
+N1["[ #1523 ](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1523) Pseudoline arrangements and oriented matroids&lt;br/&gt;no status label&lt;br/&gt;age: 17 days"]
 
 ```
 <a id="pr-1783"></a>
