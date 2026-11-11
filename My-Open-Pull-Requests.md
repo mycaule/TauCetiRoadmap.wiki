@@ -6,6 +6,47 @@ as of 2026-11-11. There are **20**.
 
 See the [dependency graph](Open-PR-Dependency-Graph) for the PR dependencies and review labels.
 
+## Open PRs by contributor
+
+Counts of currently open pull requests by author, sorted by descending count, as of 2026-11-11.
+
+| Contributor | Open PRs |
+|---|---:|
+| [CBirkbeck](https://github.com/CBirkbeck) | 282 |
+| [kim-em](https://github.com/kim-em) | 39 |
+| [roed-math](https://github.com/roed-math) | 21 |
+| [mycaule](https://github.com/mycaule) | 20 |
+| [bjbraams](https://github.com/bjbraams) | 10 |
+| [0stellensatz](https://github.com/0stellensatz) | 7 |
+| [cameronfreer](https://github.com/cameronfreer) | 6 |
+| [emberian](https://github.com/emberian) | 5 |
+| [riccardobrasca](https://github.com/riccardobrasca) | 5 |
+| [bernalde](https://github.com/bernalde) | 3 |
+| [mccorvie](https://github.com/mccorvie) | 3 |
+| [Paul-Lez](https://github.com/Paul-Lez) | 3 |
+| [JakobScholbach](https://github.com/JakobScholbach) | 2 |
+| [lecopivo](https://github.com/lecopivo) | 2 |
+| [Robertboy18](https://github.com/Robertboy18) | 2 |
+| [weiscadence](https://github.com/weiscadence) | 2 |
+| [abderrahim-lectures](https://github.com/abderrahim-lectures) | 1 |
+| [bwangpj](https://github.com/bwangpj) | 1 |
+| [desargues-math](https://github.com/desargues-math) | 1 |
+| [gersh](https://github.com/gersh) | 1 |
+| [haruhisa-enomoto](https://github.com/haruhisa-enomoto) | 1 |
+| [hwilliams2718](https://github.com/hwilliams2718) | 1 |
+| [idontgetoutmuch](https://github.com/idontgetoutmuch) | 1 |
+| [jayyswan](https://github.com/jayyswan) | 1 |
+| [KevorkianPhilippe](https://github.com/KevorkianPhilippe) | 1 |
+| [ocramz](https://github.com/ocramz) | 1 |
+| [RoktimMascharak](https://github.com/RoktimMascharak) | 1 |
+| [RonanTerpereau](https://github.com/RonanTerpereau) | 1 |
+| [sthubbar](https://github.com/sthubbar) | 1 |
+| [t4v1](https://github.com/t4v1) | 1 |
+| [tdupu](https://github.com/tdupu) | 1 |
+| [vincentqb](https://github.com/vincentqb) | 1 |
+| [WilliamCoram](https://github.com/WilliamCoram) | 1 |
+| [yuma-mizuno](https://github.com/yuma-mizuno) | 1 |
+
 1. [#2038 — Roadmap: ThetaInvariantsOfEuclideanLattices](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2038)
 2. [#2037 — CyclicHomologyLieHomologyAndQuasiFreeAlgebras: cyclic homology, Lie algebra homology of matrices and quasi-free algebras](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2037)
 3. [#2036 — HomologicalStabilityOfGeneralLinearGroups: homological stability for GL_n(R)](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2036)
