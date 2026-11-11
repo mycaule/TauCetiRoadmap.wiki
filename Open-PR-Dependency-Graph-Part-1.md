@@ -9,15 +9,8 @@ Each diagram starts with one of your PRs and follows unmerged dependencies to th
 
 ```mermaid
 flowchart LR
-classDef ageFresh fill:#d1fae5,stroke:#059669,color:#111827;
-classDef ageRecent fill:#fef3c7,stroke:#d97706,color:#111827;
-classDef ageAging fill:#fed7aa,stroke:#ea580c,color:#111827;
-classDef ageOld fill:#fecaca,stroke:#dc2626,color:#111827;
-N1["#1523"]
-D1["Pseudoline arrangements and oriented matroids&lt;br/&gt;no status label&lt;br/&gt;age: 17 days"]
-click N1 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1523"
-N1~~~D1
-class N1,D1 ageAging;
+N1["&lt;a href='https://github.com/TauCetiProject/TauCetiRoadmap/pull/1523'&gt;#1523&lt;/a&gt; Pseudoline arrangements and oriented matroids&lt;br/&gt;no status label&lt;br/&gt;age: 17 days"]
+
 ```
 <a id="pr-1783"></a>
 ## #1783 — GrothendieckUniverses: roadmap (depth 0)
