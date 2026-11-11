@@ -41,6 +41,7 @@ Update the wiki's open-PR list and dependency analysis:
 - Give `ai-approved` precedence over `awaiting-reviewer`; include other relevant states such as `awaiting-author` and draft status.
 - Make one compact left-to-right Mermaid graph per user's PR, with that PR as the root at far left. Exclude merged PRs from graph nodes and paths. Follow at most four dependency levels. To keep graphs readable, show at most two next unmerged dependencies at each PR, prioritizing reviewer-needed dependencies. Use `... (+N more)` when direct unmerged dependencies are omitted and `... (more levels)` when unmerged traversal continues beyond level four.
 - Make every PR node clickable and link it to its source pull request. Use dashed arrows for dependencies marked complete; solid arrows for outstanding dependencies.
+- When generating a recursive graph, keep the Mermaid node ID returned for each child and use it as the edge endpoint; never emit placeholder or undefined endpoints such as `None`. Validate that every edge connects two declared node IDs and every PR node has its clickable link.
 - Sort the individual root graphs by ascending tree depth (maximum shortest-path distance from that root in the full dependency graph), and organize them into wiki pages with clear navigation. Keep the main page concise: review-first table, graph links, and this reproduction prompt.
 - Preserve the graph direction (PR → dependency), explain the depth and ellipsis conventions, and check that all generated Mermaid diagrams render on GitHub.
 
