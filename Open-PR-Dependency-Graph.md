@@ -1,6 +1,6 @@
 # Open PR dependency graph
 
-This graph follows dependency declarations from the 20 PRs on the [My open pull requests](My-Open-Pull-Requests) page. It shows four dependency levels (four hops) from your PRs: your PRs are level 0, and their dependencies extend through level 4. All 20 of your PRs stay grouped at the far left. A **...** node marks a dependency path that continues beyond level 4. Dashed arrows mark dependencies checked complete in the description or already merged. Click a PR node to open it. Labels reflect GitHub state as of 2026-11-11; **ai-approved** takes precedence over **awaiting-reviewer**.
+The dependency diagrams are split into individual, compact graphs—one for each of your PRs—so you can follow one PR at a time. The review-first table is below. Each graph follows up to four levels and uses `...` when more dependencies are omitted.
 
 ## Terminal PRs to review first
 
@@ -23,10 +23,11 @@ These **12 open terminal PRs** have no outstanding dependency arrows (their depe
 
 
 
-## Dependency graph
+## Individual dependency graphs
 
-This page is the review-first summary; the full four-level dependency graph is split across linked pages to keep it readable.
+Choose a group of your PRs to see one compact graph per PR:
 
-**Dependency graph:** [Parts 1–5](Open-PR-Dependency-Graph-Part-1) · [Parts 6–10](Open-PR-Dependency-Graph-Part-2) · [Parts 11–15](Open-PR-Dependency-Graph-Part-3) · [Parts 16–17](Open-PR-Dependency-Graph-Part-4)
-
-The displayed graph contains 220 PRs through depth 4, with 1695 dependency edges. It omits 7 PRs beyond the displayed depth; **...** marks branches that continue.
+- [Graphs for #2038, #2037, #2036, #1997, and #1930](Open-PR-Dependency-Graph-Part-1)
+- [Graphs for #1929, #1927, #1926, #1783, and #1782](Open-PR-Dependency-Graph-Part-2)
+- [Graphs for #1747, #1523, #1522, #1521, and #1520](Open-PR-Dependency-Graph-Part-3)
+- [Graphs for #1519, #1061, #1060, #1059, and #1058](Open-PR-Dependency-Graph-Part-4)
