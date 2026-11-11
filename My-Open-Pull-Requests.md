@@ -4,6 +4,8 @@ Open pull requests authored by [@mycaule](https://github.com/mycaule) in
 [TauCetiProject/TauCetiRoadmap](https://github.com/TauCetiProject/TauCetiRoadmap),
 as of 2026-11-11. There are **20**.
 
+See the [dependency graph](Open-PR-Dependency-Graph) for the PR dependencies and review labels.
+
 1. [#2038 — Roadmap: ThetaInvariantsOfEuclideanLattices](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2038)
 2. [#2037 — CyclicHomologyLieHomologyAndQuasiFreeAlgebras: cyclic homology, Lie algebra homology of matrices and quasi-free algebras](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2037)
 3. [#2036 — HomologicalStabilityOfGeneralLinearGroups: homological stability for GL_n(R)](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2036)
