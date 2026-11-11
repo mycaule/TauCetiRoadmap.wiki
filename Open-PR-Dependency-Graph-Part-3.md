@@ -1,268 +1,11 @@
-# Compact PR dependency graphs — #1522, #1782, #1058, #1059, #1061
+# Compact PR dependency graphs — #1059, #1520, #1927, #1997, #1061
 
-[Back to the review-first table](Open-PR-Dependency-Graph) · [#1522](#pr-1522) · [#1782](#pr-1782) · [#1058](#pr-1058) · [#1059](#pr-1059) · [#1061](#pr-1061)
+[Back to the review-first table](Open-PR-Dependency-Graph) · [#1059](#pr-1059) · [#1520](#pr-1520) · [#1927](#pr-1927) · [#1997](#pr-1997) · [#1061](#pr-1061)
 
 Each diagram starts with one of your PRs and follows unmerged dependencies to the right for up to four levels. Merged PRs are excluded. To keep it readable, each PR node shows up to two next unmerged dependencies, prioritizing those awaiting review. `... (+N more)` marks additional unmerged dependencies; `... (more levels)` marks unmerged dependencies beyond level four. Dashed arrows indicate dependencies marked complete. Click a PR number to open it.
 
-<a id="pr-1522"></a>
-## #1522 — GroupSchemesOverABase: multiplicative type, ranks, flag Picard groups and the Steinberg map over a base (depth 8)
-
-```mermaid
-flowchart LR
-N1["#1522 GroupSchemesOverABase: multiplicative type…&lt;br/&gt;ai-approved"]
-click N1 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1522"
-N2["#849&lt;br/&gt;ai-approved"]
-click N2 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/849"
-N3["#848&lt;br/&gt;ai-approved"]
-click N3 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/848"
-N4["#853&lt;br/&gt;ai-approved"]
-click N4 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/853"
-N5["#857&lt;br/&gt;ai-approved"]
-click N5 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/857"
-M5["... (more levels)"]
-N5-->M5
-N4-->N5
-N3-->N4
-N6["#857&lt;br/&gt;ai-approved"]
-click N6 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/857"
-N7["#820&lt;br/&gt;ai-approved"]
-click N7 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/820"
-N6-->N7
-N8["#868&lt;br/&gt;ai-approved"]
-click N8 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/868"
-M8["... (more levels)"]
-N8-->M8
-N6-->N8
-M8_3["... (+1 more)"]
-N6-->M8_3
-N3-->N6
-M8_2["... (+1 more)"]
-N3-->M8_2
-N2-->N3
-N9["#853&lt;br/&gt;ai-approved"]
-click N9 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/853"
-N10["#857&lt;br/&gt;ai-approved"]
-click N10 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/857"
-N11["#820&lt;br/&gt;ai-approved"]
-click N11 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/820"
-N10-->N11
-N12["#868&lt;br/&gt;ai-approved"]
-click N12 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/868"
-M12["... (more levels)"]
-N12-->M12
-N10-->N12
-M12_3["... (+1 more)"]
-N10-->M12_3
-N9-->N10
-N2-->N9
-M12_1["... (+1 more)"]
-N2-->M12_1
-N1-->N2
-N13["#850&lt;br/&gt;ai-approved"]
-click N13 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/850"
-N14["#792&lt;br/&gt;ai-approved"]
-click N14 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/792"
-N15["#1167&lt;br/&gt;ai-approved"]
-click N15 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1167"
-N14-->N15
-N16["#1688&lt;br/&gt;ai-approved"]
-click N16 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1688"
-N14-->N16
-N13-->N14
-N17["#848&lt;br/&gt;ai-approved"]
-click N17 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/848"
-N18["#853&lt;br/&gt;ai-approved"]
-click N18 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/853"
-N19["#857&lt;br/&gt;ai-approved"]
-click N19 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/857"
-M19["... (more levels)"]
-N19-->M19
-N18-->N19
-N17-->N18
-N20["#857&lt;br/&gt;ai-approved"]
-click N20 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/857"
-N21["#820&lt;br/&gt;ai-approved"]
-click N21 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/820"
-N20-->N21
-N22["#868&lt;br/&gt;ai-approved"]
-click N22 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/868"
-M22["... (more levels)"]
-N22-->M22
-N20-->N22
-M22_3["... (+1 more)"]
-N20-->M22_3
-N17-->N20
-M22_2["... (+1 more)"]
-N17-->M22_2
-N13-->N17
-M22_1["... (+5 more)"]
-N13-->M22_1
-N1-->N13
-M22_0["... (+3 more)"]
-N1-->M22_0
-```
-
-<a id="pr-1782"></a>
-## #1782 — LocallyConvexDuality: roadmap (depth 8)
-
-```mermaid
-flowchart LR
-N1["#1782 LocallyConvexDuality: roadmap&lt;br/&gt;ai-approved"]
-click N1 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1782"
-N2["#925&lt;br/&gt;ai-approved"]
-click N2 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/925"
-N3["#792&lt;br/&gt;ai-approved"]
-click N3 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/792"
-N4["#1167&lt;br/&gt;ai-approved"]
-click N4 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1167"
-N3-->N4
-N5["#1688&lt;br/&gt;ai-approved"]
-click N5 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1688"
-N3-->N5
-N2-->N3
-N6["#856&lt;br/&gt;ai-approved"]
-click N6 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/856"
-N7["#792&lt;br/&gt;ai-approved"]
-click N7 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/792"
-N8["#1167&lt;br/&gt;ai-approved"]
-click N8 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1167"
-N7-->N8
-N9["#1688&lt;br/&gt;ai-approved"]
-click N9 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1688"
-N7-->N9
-N6-->N7
-N10["#816&lt;br/&gt;ai-approved"]
-click N10 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/816"
-N11["#820&lt;br/&gt;ai-approved"]
-click N11 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/820"
-N10-->N11
-N6-->N10
-M11_2["... (+17 more)"]
-N6-->M11_2
-N2-->N6
-M11_1["... (+6 more)"]
-N2-->M11_1
-N1-->N2
-N12["#1158&lt;br/&gt;ai-approved"]
-click N12 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1158"
-N13["#854&lt;br/&gt;ai-approved"]
-click N13 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/854"
-N14["#857&lt;br/&gt;ai-approved"]
-click N14 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/857"
-N15["#820&lt;br/&gt;ai-approved"]
-click N15 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/820"
-N14-->N15
-N16["#868&lt;br/&gt;ai-approved"]
-click N16 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/868"
-M16["... (more levels)"]
-N16-->M16
-N14-->N16
-M16_3["... (+1 more)"]
-N14-->M16_3
-N13-->N14
-N17["#1310&lt;br/&gt;ai-approved"]
-click N17 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1310"
-N18["#816&lt;br/&gt;ai-approved"]
-click N18 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/816"
-M18["... (more levels)"]
-N18-->M18
-N17-->N18
-N19["#857&lt;br/&gt;ai-approved"]
-click N19 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/857"
-M19["... (more levels)"]
-N19-->M19
-N17-->N19
-M19_3["... (+4 more)"]
-N17-->M19_3
-N13-->N17
-M19_2["... (+1 more)"]
-N13-->M19_2
-N12-->N13
-N20["#925&lt;br/&gt;ai-approved"]
-click N20 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/925"
-N21["#792&lt;br/&gt;ai-approved"]
-click N21 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/792"
-N22["#1167&lt;br/&gt;ai-approved"]
-click N22 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1167"
-N21-->N22
-N23["#1688&lt;br/&gt;ai-approved"]
-click N23 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1688"
-N21-->N23
-N20-->N21
-N24["#856&lt;br/&gt;ai-approved"]
-click N24 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/856"
-N25["#792&lt;br/&gt;ai-approved"]
-click N25 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/792"
-M25["... (more levels)"]
-N25-->M25
-N24-->N25
-N26["#816&lt;br/&gt;ai-approved"]
-click N26 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/816"
-M26["... (more levels)"]
-N26-->M26
-N24-->N26
-M26_3["... (+17 more)"]
-N24-->M26_3
-N20-->N24
-M26_2["... (+6 more)"]
-N20-->M26_2
-N12-->N20
-M26_1["... (+2 more)"]
-N12-->M26_1
-N1-->N12
-```
-
-<a id="pr-1058"></a>
-## #1058 — GrothendieckTeichmuller: the profinite Grothendieck–Teichmüller group (depth 9)
-
-```mermaid
-flowchart LR
-N1["#1058 GrothendieckTeichmuller: the profinite Gro…&lt;br/&gt;no status label"]
-click N1 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1058"
-N2["#850&lt;br/&gt;ai-approved"]
-click N2 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/850"
-N3["#792&lt;br/&gt;ai-approved"]
-click N3 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/792"
-N4["#1167&lt;br/&gt;ai-approved"]
-click N4 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1167"
-N3-->N4
-N5["#1688&lt;br/&gt;ai-approved"]
-click N5 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1688"
-N3-->N5
-N2-->N3
-N6["#848&lt;br/&gt;ai-approved"]
-click N6 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/848"
-N7["#853&lt;br/&gt;ai-approved"]
-click N7 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/853"
-N8["#857&lt;br/&gt;ai-approved"]
-click N8 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/857"
-M8["... (more levels)"]
-N8-->M8
-N7-->N8
-N6-->N7
-N9["#857&lt;br/&gt;ai-approved"]
-click N9 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/857"
-N10["#820&lt;br/&gt;ai-approved"]
-click N10 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/820"
-N9-->N10
-N11["#868&lt;br/&gt;ai-approved"]
-click N11 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/868"
-M11["... (more levels)"]
-N11-->M11
-N9-->N11
-M11_3["... (+1 more)"]
-N9-->M11_3
-N6-->N9
-M11_2["... (+1 more)"]
-N6-->M11_2
-N2-->N6
-M11_1["... (+5 more)"]
-N2-->M11_1
-N1-->N2
-```
-
 <a id="pr-1059"></a>
-## #1059 — EllipticPeriods: elliptic functions, periods and complex multiplication (depth 9)
+## #1059 — EllipticPeriods: elliptic functions, periods and complex multiplication (depth 14)
 
 ```mermaid
 flowchart LR
@@ -309,9 +52,115 @@ M11_1["... (+10 more)"]
 N2-->M11_1
 N1-->N2
 ```
+<a id="pr-1520"></a>
+## #1520 — GrothendieckTopoi: Grothendieck topoi, geometric morphisms, subtopoi and localic topoi (depth 15)
 
+```mermaid
+flowchart LR
+N1["#1520 GrothendieckTopoi: Grothendieck topoi, geo…&lt;br/&gt;ai-approved"]
+click N1 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1520"
+N2["#922&lt;br/&gt;ai-approved"]
+click N2 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/922"
+N3["#820&lt;br/&gt;ai-approved"]
+click N3 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/820"
+N2-->N3
+N4["#858&lt;br/&gt;ai-approved"]
+click N4 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/858"
+N5["#792&lt;br/&gt;ai-approved"]
+click N5 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/792"
+N6["#1167&lt;br/&gt;ai-approved"]
+click N6 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1167"
+N5-->N6
+N7["#1688&lt;br/&gt;ai-approved"]
+click N7 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1688"
+N5-->N7
+N4-->N5
+N8["#816&lt;br/&gt;ai-approved"]
+click N8 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/816"
+N9["#820&lt;br/&gt;ai-approved"]
+click N9 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/820"
+N8-->N9
+N4-->N8
+M9_2["... (+7 more)"]
+N4-->M9_2
+N2-->N4
+M9_1["... (+1 more)"]
+N2-->M9_1
+N1-->N2
+```
+<a id="pr-1927"></a>
+## #1927 — TotallyDistributiveTopoi: topoi with the infinitary exactness of sets — products of epimorphisms, products over coproducts, essential subtopoi of presheaf topoi (depth 16)
+
+```mermaid
+flowchart LR
+N1["#1927 TotallyDistributiveTopoi: topoi with the i…&lt;br/&gt;ai-approved"]
+click N1 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1927"
+N2["#1520&lt;br/&gt;ai-approved"]
+click N2 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1520"
+N3["#922&lt;br/&gt;ai-approved"]
+click N3 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/922"
+N4["#820&lt;br/&gt;ai-approved"]
+click N4 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/820"
+N3-->N4
+N5["#858&lt;br/&gt;ai-approved"]
+click N5 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/858"
+N6["#792&lt;br/&gt;ai-approved"]
+click N6 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/792"
+M6["... (more levels)"]
+N6-->M6
+N5-->N6
+N7["#816&lt;br/&gt;ai-approved"]
+click N7 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/816"
+M7["... (more levels)"]
+N7-->M7
+N5-->N7
+M7_3["... (+7 more)"]
+N5-->M7_3
+N3-->N5
+M7_2["... (+1 more)"]
+N3-->M7_2
+N2-->N3
+N1-->N2
+```
+<a id="pr-1997"></a>
+## #1997 — ClassifyingTopoi: classifying topoi of geometric theories (depth 16)
+
+```mermaid
+flowchart LR
+N1["#1997 ClassifyingTopoi: classifying topoi of geo…&lt;br/&gt;awaiting-reviewer"]
+click N1 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1997"
+N2["#1926&lt;br/&gt;no status label"]
+click N2 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1926"
+N1-->N2
+N3["#1520&lt;br/&gt;ai-approved"]
+click N3 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1520"
+N4["#922&lt;br/&gt;ai-approved"]
+click N4 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/922"
+N5["#820&lt;br/&gt;ai-approved"]
+click N5 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/820"
+N4-->N5
+N6["#858&lt;br/&gt;ai-approved"]
+click N6 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/858"
+N7["#792&lt;br/&gt;ai-approved"]
+click N7 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/792"
+M7["... (more levels)"]
+N7-->M7
+N6-->N7
+N8["#816&lt;br/&gt;ai-approved"]
+click N8 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/816"
+M8["... (more levels)"]
+N8-->M8
+N6-->N8
+M8_3["... (+7 more)"]
+N6-->M8_3
+N4-->N6
+M8_2["... (+1 more)"]
+N4-->M8_2
+N3-->N4
+N1-->N3
+```
 <a id="pr-1061"></a>
-## #1061 — LefschetzStructures: Lefschetz structures and algebraic operators on cohomology (depth 9)
+## #1061 — LefschetzStructures: Lefschetz structures and algebraic operators on cohomology (depth 17)
 
 ```mermaid
 flowchart LR

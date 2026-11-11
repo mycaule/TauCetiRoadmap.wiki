@@ -4,7 +4,7 @@ The dependency diagrams are split into individual, compact graphs—one for each
 
 ## Terminal PRs to review first
 
-These **12 open terminal PRs** have no outstanding dependency arrows (their dependencies are complete or they have none). They are sorted by ascending dependency depth from your PRs; status reflects current GitHub labels, with **ai-approved** taking precedence over **awaiting-reviewer**.
+These **12 open terminal PRs** have no outstanding dependency arrows (their dependencies are complete or they have none). Depth is the minimum number of dependency edges from any of your PRs to the terminal PR, along paths that exclude merged PRs; your PRs have depth 0. `—` means no such unmerged path exists. Status reflects current GitHub labels, with **ai-approved** taking precedence over **awaiting-reviewer**.
 
 | PR | Title | Depth from your PRs | Status |
 |---|---|---|---|
@@ -18,8 +18,8 @@ These **12 open terminal PRs** have no outstanding dependency arrows (their depe
 | [#1167](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1167) | AnalyticNumberTheoryPartII: special functions, multiple zeta functions and the Bost–Connes system | 2 | ai-approved |
 | [#1688](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1688) | Roadmap: smooth representations of local groups (depends on #785) | 2 | ai-approved |
 | [#1314](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1314) | Roadmap: Habiro cyclotomic completions | 3 | ai-approved · awaiting-author |
-| [#717](https://github.com/TauCetiProject/TauCetiRoadmap/pull/717) | Add a roadmap for certified permutation-group computation | 4 | no status label |
-| [#617](https://github.com/TauCetiProject/TauCetiRoadmap/pull/617) | fix(LocalFieldsRamification): supply Hasse–Arf arithmetic and complete graded norms | 5 | awaiting-reviewer |
+| [#717](https://github.com/TauCetiProject/TauCetiRoadmap/pull/717) | Add a roadmap for certified permutation-group computation | — | no status label |
+| [#617](https://github.com/TauCetiProject/TauCetiRoadmap/pull/617) | fix(LocalFieldsRamification): supply Hasse–Arf arithmetic and complete graded norms | — | awaiting-reviewer |
 
 
 
@@ -42,17 +42,18 @@ Update the wiki's open-PR list and dependency analysis:
 - Make one compact left-to-right Mermaid graph per user's PR, with that PR as the root at far left. Exclude merged PRs from graph nodes and paths. Follow at most four dependency levels. To keep graphs readable, show at most two next unmerged dependencies at each PR, prioritizing reviewer-needed dependencies. Use `... (+N more)` when direct unmerged dependencies are omitted and `... (more levels)` when unmerged traversal continues beyond level four.
 - Make every PR node clickable and link it to its source pull request. Use dashed arrows for dependencies marked complete; solid arrows for outstanding dependencies.
 - When generating a recursive graph, keep the Mermaid node ID returned for each child and use it as the edge endpoint; never emit placeholder or undefined endpoints such as `None`. Validate that every edge connects two declared node IDs and every PR node has its clickable link.
-- Sort the individual root graphs by ascending tree depth (maximum shortest-path distance from that root in the full dependency graph), and organize them into wiki pages with clear navigation. Keep the main page concise: review-first table, graph links, and this reproduction prompt.
-- Preserve the graph direction (PR → dependency), explain the depth and ellipsis conventions, and check that all generated Mermaid diagrams render on GitHub.
+- Calculate terminal-table depth as the minimum number of dependency edges from any user's PR root to that terminal PR, using only paths with no merged PRs; a root has depth 0, and use `—` if no such path exists. Sort reachable terminals by ascending depth and place unreachable terminals last.
+- Calculate each root's tree depth as the maximum number of edges on any directed, non-repeating path from that root through unmerged PRs in the full dependency graph (root depth 0). Detect cycles and stop a path before revisiting a PR. Do not calculate this from the two-child or four-level display-truncated diagram. Sort root graphs by ascending tree depth and organize them into wiki pages with clear navigation.
+- Preserve the graph direction (PR → dependency), explain the depth and ellipsis conventions, and check that all generated Mermaid diagrams render on GitHub. Keep the main page concise: review-first table, graph links, and this reproduction prompt.
 
 Refresh counts and labels rather than copying stale values from this page. Publish the updated wiki pages.
 ```
 
 ## Individual dependency graphs
 
-The individual graphs are ordered by ascending dependency depth (farthest reachable dependency in hops). Each diagram displays at most four levels, excludes merged PRs, and is ordered by full dependency-tree depth.
+The individual graphs are ordered by ascending tree depth: the maximum number of dependency edges on a non-repeating path from that root through unmerged PRs in the full dependency graph. Each diagram displays at most four levels and excludes merged PRs; the displayed depth is calculated before applying the diagram's level and child-count limits.
 
-- [Graphs for #1523 (depth 0), #1783 (depth 0), #1926 (depth 0), #1929 (depth 0), #1060 (depth 4)](Open-PR-Dependency-Graph-Part-1)
-- [Graphs for #1521 (depth 4), #1747 (depth 7), #1930 (depth 7), #2037 (depth 7), #1520 (depth 8)](Open-PR-Dependency-Graph-Part-2)
-- [Graphs for #1522 (depth 8), #1782 (depth 8), #1058 (depth 9), #1059 (depth 9), #1061 (depth 9)](Open-PR-Dependency-Graph-Part-3)
-- [Graphs for #1519 (depth 9), #1927 (depth 9), #1997 (depth 9), #2036 (depth 9), #2038 (depth 9)](Open-PR-Dependency-Graph-Part-4)
+- [Graphs for #1523 (depth 0), #1783 (depth 0), #1926 (depth 0), #1929 (depth 0), #1060 (depth 1)](Open-PR-Dependency-Graph-Part-1)
+- [Graphs for #1521 (depth 2), #2036 (depth 7), #1747 (depth 8), #1058 (depth 11), #1522 (depth 12)](Open-PR-Dependency-Graph-Part-2)
+- [Graphs for #1059 (depth 14), #1520 (depth 15), #1927 (depth 16), #1997 (depth 16), #1061 (depth 17)](Open-PR-Dependency-Graph-Part-3)
+- [Graphs for #1782 (depth 18), #1519 (depth 20), #2038 (depth 22), #2037 (depth 31), #1930 (depth 34)](Open-PR-Dependency-Graph-Part-4)

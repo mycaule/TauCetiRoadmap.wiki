@@ -12,7 +12,6 @@ flowchart LR
 N1["#1523 Pseudoline arrangements and oriented matroids&lt;br/&gt;no status label"]
 click N1 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1523"
 ```
-
 <a id="pr-1783"></a>
 ## #1783 — GrothendieckUniverses: roadmap (depth 0)
 
@@ -21,7 +20,6 @@ flowchart LR
 N1["#1783 GrothendieckUniverses: roadmap&lt;br/&gt;no status label"]
 click N1 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1783"
 ```
-
 <a id="pr-1926"></a>
 ## #1926 — LocallyPresentableCategories: locally presentable categories, Gabriel–Ulmer duality and algebraic theories (depth 0)
 
@@ -30,7 +28,6 @@ flowchart LR
 N1["#1926 LocallyPresentableCategories: locally pres…&lt;br/&gt;no status label"]
 click N1 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1926"
 ```
-
 <a id="pr-1929"></a>
 ## #1929 — FiniteEquivalenceRelations: quotients by finite equivalence relations and their effectivity (depth 0)
 
@@ -39,9 +36,8 @@ flowchart LR
 N1["#1929 FiniteEquivalenceRelations: quotients by f…&lt;br/&gt;awaiting-reviewer"]
 click N1 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1929"
 ```
-
 <a id="pr-1060"></a>
-## #1060 — GrothendieckInfinityGroupoids: Grothendieck ∞-groupoids: globular theories, coherators and their models (depth 4)
+## #1060 — GrothendieckInfinityGroupoids: Grothendieck ∞-groupoids: globular theories, coherators and their models (depth 1)
 
 ```mermaid
 flowchart LR
