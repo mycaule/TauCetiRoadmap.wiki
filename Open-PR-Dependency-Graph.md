@@ -1,6 +1,6 @@
 # Open PR dependency graph
 
-The dependency diagrams are split into individual, compact graphs—one for each of your PRs—so you can follow one PR at a time. The review-first table is below. The graphs exclude merged PRs, follow up to four levels, and use `...` when unmerged dependencies are omitted.
+The dependency diagrams are split into individual, compact graphs—one for each of your PRs—so you can follow one PR at a time. Each PR node includes its age in whole days since creation, as of 2026-11-11 UTC. The review-first table is below. The graphs exclude merged PRs, follow up to four levels, and use `...` when unmerged dependencies are omitted.
 
 ## Terminal PRs to review first
 
@@ -41,6 +41,7 @@ Update the wiki's open-PR list and dependency analysis:
 - Give `ai-approved` precedence over `awaiting-reviewer`; include other relevant states such as `awaiting-author` and draft status.
 - Make one compact left-to-right Mermaid graph per user's PR, with that PR as the root at far left. Exclude merged PRs from graph nodes and paths. Follow at most four dependency levels. To keep graphs readable, show at most two next unmerged dependencies at each PR, prioritizing reviewer-needed dependencies. Use `... (+N more)` when direct unmerged dependencies are omitted and `... (more levels)` when unmerged traversal continues beyond level four.
 - Make every PR node clickable and link it to its source pull request. Use dashed arrows for dependencies marked complete; solid arrows for outstanding dependencies.
+- Include the age of every PR node in whole elapsed days since its GitHub `created_at` timestamp, and state the UTC as-of date on the graph pages.
 - When generating a recursive graph, keep the Mermaid node ID returned for each child and use it as the edge endpoint; never emit placeholder or undefined endpoints such as `None`. Validate that every edge connects two declared node IDs and every PR node has its clickable link.
 - Calculate terminal-table depth as the minimum number of dependency edges from any user's PR root to that terminal PR, using only paths with no merged PRs; a root has depth 0, and use `—` if no such path exists. Sort reachable terminals by ascending depth and place unreachable terminals last.
 - Calculate each root's tree depth as the maximum number of edges on any directed, non-repeating path from that root through unmerged PRs in the full dependency graph (root depth 0). Detect cycles and stop a path before revisiting a PR. Do not calculate this from the two-child or four-level display-truncated diagram. Sort root graphs by ascending tree depth and organize them into wiki pages with clear navigation.
