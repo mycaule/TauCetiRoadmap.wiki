@@ -23,6 +23,30 @@ These **12 open terminal PRs** have no outstanding dependency arrows (their depe
 
 
 
+## Reproduce or update this analysis
+
+Copy this prompt into an agent with GitHub access:
+
+```text
+Reproduce or refresh the open-PR dependency analysis in the TauCetiRoadmap wiki.
+
+Source repository: TauCetiProject/TauCetiRoadmap.
+Wiki repository: mycaule/TauCetiRoadmap (its GitHub wiki).
+Find the current user's open pull requests in the source repository; do not assume the old PR list is still current.
+
+For each PR, inspect its description for explicit dependency declarations, including dependency checklists and clear prose stating that another PR is required or must merge first. Do not treat arbitrary PR-number mentions as dependencies. Follow dependencies recursively, including merged or closed supplier PRs, until no further declared dependencies remain. Refresh each PR's state and labels from GitHub.
+
+Update the wiki's open-PR list and dependency analysis:
+- Keep a review-first table near the top listing open PRs with no outstanding dependencies, with clickable PR links, title, status, and dependency depth from the user's PRs. Sort by ascending depth.
+- Give `ai-approved` precedence over `awaiting-reviewer`; include other relevant states such as `awaiting-author` and draft status.
+- Make one compact left-to-right Mermaid graph per user's PR, with that PR as the root at far left. Follow at most four dependency levels. To keep graphs readable, show at most two next dependencies at each PR, prioritizing open/reviewer-needed dependencies. Use `... (+N more)` when direct dependencies are omitted and `... (more levels)` when traversal continues beyond level four.
+- Make every PR node clickable and link it to its source pull request. Use dashed arrows for dependencies marked complete or already merged; solid arrows for outstanding dependencies.
+- Sort the individual root graphs by ascending tree depth (maximum shortest-path distance from that root in the full dependency graph), and organize them into wiki pages with clear navigation. Keep the main page concise: review-first table, graph links, and this reproduction prompt.
+- Preserve the graph direction (PR → dependency), explain the depth and ellipsis conventions, and check that all generated Mermaid diagrams render on GitHub.
+
+Refresh counts and labels rather than copying stale values from this page. Publish the updated wiki pages.
+```
+
 ## Individual dependency graphs
 
 The individual graphs are ordered by ascending dependency depth (farthest reachable dependency in hops). Each diagram displays at most four levels; the displayed depth is shown beside each PR.
