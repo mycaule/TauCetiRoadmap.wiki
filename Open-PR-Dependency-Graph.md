@@ -1,6 +1,6 @@
 # Open PR dependency graph
 
-This graph traces the dependency declarations of the open PRs listed on the [My open pull requests](My-Open-Pull-Requests) page, recursively through every referenced PR until terminal PRs are reached. It includes merged and closed suppliers where they are named in a dependency declaration. All **20 of your PRs** are grouped at the far left; supplier PRs fan out to the right. To stay within GitHub's 500-edge diagram limit, the graph is divided into parts; each part keeps your PRs together on the left and shows a slice of the declared dependencies. Dashed arrows mark dependencies checked complete in the description or already merged. Click a PR node to open it. Labels reflect GitHub state as of 2026-11-11; **ai-approved** takes precedence over **awaiting-reviewer**.
+This graph follows dependency declarations from the 20 PRs on the [My open pull requests](My-Open-Pull-Requests) page. It shows four dependency levels (four hops) from your PRs: your PRs are level 0, and their dependencies extend through level 4. All 20 of your PRs stay grouped at the far left. A **...** node marks a dependency path that continues beyond level 4. Dashed arrows mark dependencies checked complete in the description or already merged. Click a PR node to open it. Labels reflect GitHub state as of 2026-11-11; **ai-approved** takes precedence over **awaiting-reviewer**.
 
 ## Terminal PRs to review first
 
@@ -22,13 +22,14 @@ These **12 open terminal PRs** have no outstanding dependency arrows (their depe
 | [#1926](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1926) | LocallyPresentableCategories: locally presentable categories, Gabriel–Ulmer duality and algebraic theories | no status label |
 
 
+
 ## Dependency graph
 
-The graph is spread over four wiki pages to keep each page renderable. Your 20 PRs remain grouped at the far left in every diagram. The review-first table is here; use the links below for the remaining dependency slices.
+The graph is split into pages and slices for GitHub rendering limits.
 
-**More graph parts:** [Parts 6–10](Open-PR-Dependency-Graph-Part-2) · [Parts 11–15](Open-PR-Dependency-Graph-Part-3) · [Parts 16–18](Open-PR-Dependency-Graph-Part-4)
+**More graph parts:** [Parts 6–10](Open-PR-Dependency-Graph-Part-2) · [Parts 11–15](Open-PR-Dependency-Graph-Part-3) · [Parts 16–17](Open-PR-Dependency-Graph-Part-4)
 
-### Part 1 of 18 — dependency slice 1
+### Part 1 of 17 — dependency slice 1
 
 ```mermaid
 flowchart LR
@@ -64,7 +65,6 @@ P286["#286<br/>merged"]
 P446["#446<br/>merged"]
 P447["#447<br/>merged"]
 P599["#599<br/>merged"]
-P617["#617<br/>awaiting-reviewer"]
 P717["#717<br/>no status label"]
 P785["#785<br/>merged"]
 P789["#789<br/>merged"]
@@ -100,9 +100,12 @@ P999["#999<br/>ai-approved"]
 P1002["#1002<br/>ai-approved"]
 P1005["#1005<br/>ai-approved"]
 P1006["#1006<br/>ai-approved"]
+P1018["#1018<br/>ai-approved"]
 P1019["#1019<br/>ai-approved"]
+P1036["#1036<br/>ai-approved"]
 P1043["#1043<br/>ai-approved"]
 P1044["#1044<br/>ai-approved"]
+P1048["#1048<br/>ai-approved"]
 P1053["#1053<br/>ai-approved"]
 P1062["#1062<br/>ai-approved"]
 P1064["#1064<br/>ai-approved"]
@@ -113,14 +116,13 @@ P1084["#1084<br/>ai-approved"]
 P1085["#1085<br/>ai-approved"]
 P1087["#1087<br/>ai-approved"]
 P1090["#1090<br/>ai-approved"]
-P1124["#1124<br/>merged"]
 P1126["#1126<br/>merged"]
 P1167["#1167<br/>ai-approved"]
-P1215["#1215<br/>merged"]
 P1332["#1332<br/>merged"]
 P1334["#1334<br/>merged"]
+P1411["#1411<br/>awaiting-reviewer"]
+P1498["#1498<br/>ai-approved"]
 P1688["#1688<br/>ai-approved"]
-P223-.->P1124
 P248-.->P192
 P248-.->P245
 P248-.->P286
@@ -130,7 +132,6 @@ P446-.->P447
 P446-.->P599
 P447-.->P1332
 P447-.->P1334
-P617-.->P1215
 P785-.->P446
 P785-.->P447
 P789-.->P785
@@ -220,6 +221,15 @@ P816-.->P813
 P816-.->P814
 P816-.->P815
 P816-.->P818
+P818-->P816
+P818-->P820
+MORE["..."]
+P223-->MORE
+P1018-->MORE
+P1036-->MORE
+P1048-->MORE
+P1411-->MORE
+P1498-->MORE
 ANCHOR["layout"]
 P2038-->ANCHOR
 ANCHOR-->P192
@@ -231,7 +241,6 @@ ANCHOR-->P286
 ANCHOR-->P446
 ANCHOR-->P447
 ANCHOR-->P599
-ANCHOR-->P617
 ANCHOR-->P717
 ANCHOR-->P785
 ANCHOR-->P789
@@ -267,9 +276,12 @@ ANCHOR-->P999
 ANCHOR-->P1002
 ANCHOR-->P1005
 ANCHOR-->P1006
+ANCHOR-->P1018
 ANCHOR-->P1019
+ANCHOR-->P1036
 ANCHOR-->P1043
 ANCHOR-->P1044
+ANCHOR-->P1048
 ANCHOR-->P1053
 ANCHOR-->P1062
 ANCHOR-->P1064
@@ -280,13 +292,14 @@ ANCHOR-->P1084
 ANCHOR-->P1085
 ANCHOR-->P1087
 ANCHOR-->P1090
-ANCHOR-->P1124
 ANCHOR-->P1126
 ANCHOR-->P1167
-ANCHOR-->P1215
 ANCHOR-->P1332
 ANCHOR-->P1334
+ANCHOR-->P1411
+ANCHOR-->P1498
 ANCHOR-->P1688
+ANCHOR-->MORE
 click P192 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/192"
 click P219 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/219"
 click P223 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/223"
@@ -296,7 +309,6 @@ click P286 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/286"
 click P446 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/446"
 click P447 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/447"
 click P599 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/599"
-click P617 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/617"
 click P717 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/717"
 click P785 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/785"
 click P789 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/789"
@@ -332,9 +344,12 @@ click P999 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/999"
 click P1002 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1002"
 click P1005 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1005"
 click P1006 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1006"
+click P1018 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1018"
 click P1019 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1019"
+click P1036 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1036"
 click P1043 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1043"
 click P1044 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1044"
+click P1048 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1048"
 click P1053 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1053"
 click P1058 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1058"
 click P1059 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1059"
@@ -349,12 +364,12 @@ click P1084 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1084"
 click P1085 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1085"
 click P1087 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1087"
 click P1090 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1090"
-click P1124 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1124"
 click P1126 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1126"
 click P1167 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1167"
-click P1215 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1215"
 click P1332 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1332"
 click P1334 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1334"
+click P1411 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1411"
+click P1498 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1498"
 click P1519 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1519"
 click P1520 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1520"
 click P1521 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1521"
@@ -374,12 +389,14 @@ click P2037 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/2037"
 click P2038 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/2038"
 classDef mine stroke:#0969da,stroke-width:3px
 classDef anchor fill:transparent,stroke:transparent,color:transparent
+classDef more fill:#fff4cc,stroke:#bf8700,stroke-width:2px
 class P2038,P2037,P2036,P1997,P1930,P1929,P1927,P1926,P1783,P1782,P1747,P1523,P1522,P1521,P1520,P1519,P1061,P1060,P1059,P1058 mine
 class ANCHOR anchor
-linkStyle 100,101,102,103,104,105,106,107,108,109,110,111,112,113,114,115,116,117,118,119,120,121,122,123,124,125,126,127,128,129,130,131,132,133,134,135,136,137,138,139,140,141,142,143,144,145,146,147,148,149,150,151,152,153,154,155,156,157,158,159,160,161,162,163,164,165 stroke:transparent,fill:transparent,opacity:0
+class MORE more
+linkStyle 106,107,108,109,110,111,112,113,114,115,116,117,118,119,120,121,122,123,124,125,126,127,128,129,130,131,132,133,134,135,136,137,138,139,140,141,142,143,144,145,146,147,148,149,150,151,152,153,154,155,156,157,158,159,160,161,162,163,164,165,166,167,168,169,170,171,172,173,174 stroke:transparent,fill:transparent,opacity:0
 ```
 
-### Part 2 of 18 — dependency slice 2
+### Part 2 of 17 — dependency slice 2
 
 ```mermaid
 flowchart LR
@@ -406,6 +423,7 @@ P1060["#1060 GrothendieckInfinityGroupoids: Grot…<br/>ai-approved"]
 P1059["#1059 EllipticPeriods: elliptic functions…<br/>ai-approved"]
 P1058["#1058 GrothendieckTeichmuller: the profin…<br/>no status label"]
 end
+P223["#223<br/>merged"]
 P248["#248<br/>merged"]
 P446["#446<br/>merged"]
 P785["#785<br/>merged"]
@@ -439,8 +457,11 @@ P964["#964<br/>ai-approved"]
 P965["#965<br/>ai-approved"]
 P999["#999<br/>ai-approved"]
 P1006["#1006<br/>ai-approved"]
+P1018["#1018<br/>ai-approved"]
+P1036["#1036<br/>ai-approved"]
 P1042["#1042<br/>ai-approved"]
 P1044["#1044<br/>ai-approved"]
+P1048["#1048<br/>ai-approved"]
 P1057["#1057<br/>ai-approved"]
 P1062["#1062<br/>ai-approved"]
 P1064["#1064<br/>ai-approved"]
@@ -463,13 +484,14 @@ P1307["#1307<br/>ai-approved"]
 P1309["#1309<br/>ai-approved"]
 P1310["#1310<br/>ai-approved"]
 P1312["#1312<br/>ai-approved"]
+P1410["#1410<br/>merged"]
+P1411["#1411<br/>awaiting-reviewer"]
 P1421["#1421<br/>ai-approved"]
 P1495["#1495<br/>ai-approved"]
+P1498["#1498<br/>ai-approved"]
 P1685["#1685<br/>merged"]
 P1688["#1688<br/>ai-approved"]
 P1689["#1689<br/>ai-approved"]
-P818-->P816
-P818-->P820
 P818-->P857
 P818-->P868
 P818-->P875
@@ -568,8 +590,18 @@ P856-.->P248
 P856-.->P446
 P856-.->P785
 P856-.->P1126
+P856-.->P1199
+P856-.->P1410
+MORE["..."]
+P223-->MORE
+P1018-->MORE
+P1036-->MORE
+P1048-->MORE
+P1411-->MORE
+P1498-->MORE
 ANCHOR["layout"]
 P2038-->ANCHOR
+ANCHOR-->P223
 ANCHOR-->P248
 ANCHOR-->P446
 ANCHOR-->P785
@@ -603,8 +635,11 @@ ANCHOR-->P964
 ANCHOR-->P965
 ANCHOR-->P999
 ANCHOR-->P1006
+ANCHOR-->P1018
+ANCHOR-->P1036
 ANCHOR-->P1042
 ANCHOR-->P1044
+ANCHOR-->P1048
 ANCHOR-->P1057
 ANCHOR-->P1062
 ANCHOR-->P1064
@@ -627,11 +662,16 @@ ANCHOR-->P1307
 ANCHOR-->P1309
 ANCHOR-->P1310
 ANCHOR-->P1312
+ANCHOR-->P1410
+ANCHOR-->P1411
 ANCHOR-->P1421
 ANCHOR-->P1495
+ANCHOR-->P1498
 ANCHOR-->P1685
 ANCHOR-->P1688
 ANCHOR-->P1689
+ANCHOR-->MORE
+click P223 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/223"
 click P248 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/248"
 click P446 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/446"
 click P785 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/785"
@@ -665,8 +705,11 @@ click P964 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/964"
 click P965 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/965"
 click P999 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/999"
 click P1006 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1006"
+click P1018 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1018"
+click P1036 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1036"
 click P1042 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1042"
 click P1044 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1044"
+click P1048 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1048"
 click P1057 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1057"
 click P1058 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1058"
 click P1059 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1059"
@@ -693,8 +736,11 @@ click P1307 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1307"
 click P1309 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1309"
 click P1310 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1310"
 click P1312 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1312"
+click P1410 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1410"
+click P1411 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1411"
 click P1421 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1421"
 click P1495 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1495"
+click P1498 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1498"
 click P1519 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1519"
 click P1520 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1520"
 click P1521 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1521"
@@ -716,12 +762,14 @@ click P2037 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/2037"
 click P2038 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/2038"
 classDef mine stroke:#0969da,stroke-width:3px
 classDef anchor fill:transparent,stroke:transparent,color:transparent
+classDef more fill:#fff4cc,stroke:#bf8700,stroke-width:2px
 class P2038,P2037,P2036,P1997,P1930,P1929,P1927,P1926,P1783,P1782,P1747,P1523,P1522,P1521,P1520,P1519,P1061,P1060,P1059,P1058 mine
 class ANCHOR anchor
-linkStyle 100,101,102,103,104,105,106,107,108,109,110,111,112,113,114,115,116,117,118,119,120,121,122,123,124,125,126,127,128,129,130,131,132,133,134,135,136,137,138,139,140,141,142,143,144,145,146,147,148,149,150,151,152,153,154,155,156,157,158,159,160,161,162 stroke:transparent,fill:transparent,opacity:0
+class MORE more
+linkStyle 106,107,108,109,110,111,112,113,114,115,116,117,118,119,120,121,122,123,124,125,126,127,128,129,130,131,132,133,134,135,136,137,138,139,140,141,142,143,144,145,146,147,148,149,150,151,152,153,154,155,156,157,158,159,160,161,162,163,164,165,166,167,168,169,170,171,172,173,174,175,176 stroke:transparent,fill:transparent,opacity:0
 ```
 
-### Part 3 of 18 — dependency slice 3
+### Part 3 of 17 — dependency slice 3
 
 ```mermaid
 flowchart LR
@@ -748,6 +796,7 @@ P1060["#1060 GrothendieckInfinityGroupoids: Grot…<br/>ai-approved"]
 P1059["#1059 EllipticPeriods: elliptic functions…<br/>ai-approved"]
 P1058["#1058 GrothendieckTeichmuller: the profin…<br/>no status label"]
 end
+P223["#223<br/>merged"]
 P779["#779<br/>merged"]
 P780["#780<br/>merged"]
 P785["#785<br/>merged"]
@@ -790,6 +839,11 @@ P940["#940<br/>ai-approved"]
 P964["#964<br/>ai-approved"]
 P965["#965<br/>ai-approved"]
 P1001["#1001<br/>ai-approved"]
+P1002["#1002<br/>ai-approved"]
+P1006["#1006<br/>ai-approved"]
+P1018["#1018<br/>ai-approved"]
+P1036["#1036<br/>ai-approved"]
+P1048["#1048<br/>ai-approved"]
 P1102["#1102<br/>merged"]
 P1103["#1103<br/>merged"]
 P1104["#1104<br/>merged"]
@@ -799,11 +853,10 @@ P1260["#1260<br/>ai-approved"]
 P1306["#1306<br/>ai-approved"]
 P1307["#1307<br/>ai-approved"]
 P1312["#1312<br/>ai-approved"]
-P1410["#1410<br/>merged"]
+P1411["#1411<br/>awaiting-reviewer"]
+P1498["#1498<br/>ai-approved"]
 P1688["#1688<br/>ai-approved"]
 P1689["#1689<br/>ai-approved"]
-P856-.->P1199
-P856-.->P1410
 P857-->P820
 P857-->P868
 P857-->P940
@@ -902,8 +955,18 @@ P908-->P927
 P908-->P964
 P908-->P965
 P908-->P1001
+P908-->P1002
+P908-->P1006
+MORE["..."]
+P223-->MORE
+P1018-->MORE
+P1036-->MORE
+P1048-->MORE
+P1411-->MORE
+P1498-->MORE
 ANCHOR["layout"]
 P2038-->ANCHOR
+ANCHOR-->P223
 ANCHOR-->P779
 ANCHOR-->P780
 ANCHOR-->P785
@@ -946,6 +1009,11 @@ ANCHOR-->P940
 ANCHOR-->P964
 ANCHOR-->P965
 ANCHOR-->P1001
+ANCHOR-->P1002
+ANCHOR-->P1006
+ANCHOR-->P1018
+ANCHOR-->P1036
+ANCHOR-->P1048
 ANCHOR-->P1102
 ANCHOR-->P1103
 ANCHOR-->P1104
@@ -955,9 +1023,12 @@ ANCHOR-->P1260
 ANCHOR-->P1306
 ANCHOR-->P1307
 ANCHOR-->P1312
-ANCHOR-->P1410
+ANCHOR-->P1411
+ANCHOR-->P1498
 ANCHOR-->P1688
 ANCHOR-->P1689
+ANCHOR-->MORE
+click P223 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/223"
 click P779 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/779"
 click P780 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/780"
 click P785 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/785"
@@ -1000,6 +1071,11 @@ click P940 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/940"
 click P964 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/964"
 click P965 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/965"
 click P1001 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1001"
+click P1002 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1002"
+click P1006 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1006"
+click P1018 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1018"
+click P1036 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1036"
+click P1048 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1048"
 click P1058 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1058"
 click P1059 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1059"
 click P1060 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1060"
@@ -1013,7 +1089,8 @@ click P1260 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1260"
 click P1306 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1306"
 click P1307 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1307"
 click P1312 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1312"
-click P1410 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1410"
+click P1411 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1411"
+click P1498 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1498"
 click P1519 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1519"
 click P1520 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1520"
 click P1521 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1521"
@@ -1034,12 +1111,14 @@ click P2037 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/2037"
 click P2038 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/2038"
 classDef mine stroke:#0969da,stroke-width:3px
 classDef anchor fill:transparent,stroke:transparent,color:transparent
+classDef more fill:#fff4cc,stroke:#bf8700,stroke-width:2px
 class P2038,P2037,P2036,P1997,P1930,P1929,P1927,P1926,P1783,P1782,P1747,P1523,P1522,P1521,P1520,P1519,P1061,P1060,P1059,P1058 mine
 class ANCHOR anchor
-linkStyle 100,101,102,103,104,105,106,107,108,109,110,111,112,113,114,115,116,117,118,119,120,121,122,123,124,125,126,127,128,129,130,131,132,133,134,135,136,137,138,139,140,141,142,143,144,145,146,147,148,149,150,151,152,153,154 stroke:transparent,fill:transparent,opacity:0
+class MORE more
+linkStyle 106,107,108,109,110,111,112,113,114,115,116,117,118,119,120,121,122,123,124,125,126,127,128,129,130,131,132,133,134,135,136,137,138,139,140,141,142,143,144,145,146,147,148,149,150,151,152,153,154,155,156,157,158,159,160,161,162,163,164,165,166,167,168 stroke:transparent,fill:transparent,opacity:0
 ```
 
-### Part 4 of 18 — dependency slice 4
+### Part 4 of 17 — dependency slice 4
 
 ```mermaid
 flowchart LR
@@ -1066,6 +1145,7 @@ P1060["#1060 GrothendieckInfinityGroupoids: Grot…<br/>ai-approved"]
 P1059["#1059 EllipticPeriods: elliptic functions…<br/>ai-approved"]
 P1058["#1058 GrothendieckTeichmuller: the profin…<br/>no status label"]
 end
+P223["#223<br/>merged"]
 P785["#785<br/>merged"]
 P792["#792<br/>ai-approved"]
 P816["#816<br/>ai-approved"]
@@ -1095,15 +1175,16 @@ P928["#928<br/>ai-approved"]
 P929["#929<br/>ai-approved"]
 P931["#931<br/>ai-approved"]
 P938["#938<br/>merged"]
-P1002["#1002<br/>ai-approved"]
-P1006["#1006<br/>ai-approved"]
+P1018["#1018<br/>ai-approved"]
 P1027["#1027<br/>merged"]
 P1034["#1034<br/>ai-approved"]
 P1035["#1035<br/>ai-approved"]
+P1036["#1036<br/>ai-approved"]
 P1037["#1037<br/>ai-approved"]
 P1040["#1040<br/>ai-approved"]
 P1042["#1042<br/>ai-approved"]
 P1044["#1044<br/>ai-approved"]
+P1048["#1048<br/>ai-approved"]
 P1057["#1057<br/>ai-approved"]
 P1062["#1062<br/>ai-approved"]
 P1064["#1064<br/>ai-approved"]
@@ -1120,10 +1201,10 @@ P1225["#1225<br/>ai-approved"]
 P1260["#1260<br/>ai-approved"]
 P1310["#1310<br/>ai-approved"]
 P1312["#1312<br/>ai-approved"]
+P1411["#1411<br/>awaiting-reviewer"]
+P1498["#1498<br/>ai-approved"]
 P1688["#1688<br/>ai-approved"]
 P1689["#1689<br/>ai-approved"]
-P908-->P1002
-P908-->P1006
 P908-->P1034
 P908-->P1035
 P908-->P1040
@@ -1222,8 +1303,18 @@ P931-->P875
 P931-->P924
 P931-->P925
 P931-->P928
+P931-->P1037
+P931-->P1312
+MORE["..."]
+P223-->MORE
+P1018-->MORE
+P1036-->MORE
+P1048-->MORE
+P1411-->MORE
+P1498-->MORE
 ANCHOR["layout"]
 P2038-->ANCHOR
+ANCHOR-->P223
 ANCHOR-->P785
 ANCHOR-->P792
 ANCHOR-->P816
@@ -1253,15 +1344,16 @@ ANCHOR-->P928
 ANCHOR-->P929
 ANCHOR-->P931
 ANCHOR-->P938
-ANCHOR-->P1002
-ANCHOR-->P1006
+ANCHOR-->P1018
 ANCHOR-->P1027
 ANCHOR-->P1034
 ANCHOR-->P1035
+ANCHOR-->P1036
 ANCHOR-->P1037
 ANCHOR-->P1040
 ANCHOR-->P1042
 ANCHOR-->P1044
+ANCHOR-->P1048
 ANCHOR-->P1057
 ANCHOR-->P1062
 ANCHOR-->P1064
@@ -1278,8 +1370,12 @@ ANCHOR-->P1225
 ANCHOR-->P1260
 ANCHOR-->P1310
 ANCHOR-->P1312
+ANCHOR-->P1411
+ANCHOR-->P1498
 ANCHOR-->P1688
 ANCHOR-->P1689
+ANCHOR-->MORE
+click P223 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/223"
 click P785 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/785"
 click P792 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/792"
 click P816 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/816"
@@ -1309,15 +1405,16 @@ click P928 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/928"
 click P929 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/929"
 click P931 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/931"
 click P938 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/938"
-click P1002 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1002"
-click P1006 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1006"
+click P1018 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1018"
 click P1027 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1027"
 click P1034 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1034"
 click P1035 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1035"
+click P1036 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1036"
 click P1037 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1037"
 click P1040 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1040"
 click P1042 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1042"
 click P1044 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1044"
+click P1048 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1048"
 click P1057 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1057"
 click P1058 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1058"
 click P1059 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1059"
@@ -1338,6 +1435,8 @@ click P1225 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1225"
 click P1260 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1260"
 click P1310 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1310"
 click P1312 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1312"
+click P1411 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1411"
+click P1498 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1498"
 click P1519 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1519"
 click P1520 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1520"
 click P1521 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1521"
@@ -1358,12 +1457,14 @@ click P2037 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/2037"
 click P2038 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/2038"
 classDef mine stroke:#0969da,stroke-width:3px
 classDef anchor fill:transparent,stroke:transparent,color:transparent
+classDef more fill:#fff4cc,stroke:#bf8700,stroke-width:2px
 class P2038,P2037,P2036,P1997,P1930,P1929,P1927,P1926,P1783,P1782,P1747,P1523,P1522,P1521,P1520,P1519,P1061,P1060,P1059,P1058 mine
 class ANCHOR anchor
-linkStyle 100,101,102,103,104,105,106,107,108,109,110,111,112,113,114,115,116,117,118,119,120,121,122,123,124,125,126,127,128,129,130,131,132,133,134,135,136,137,138,139,140,141,142,143,144,145,146,147,148,149,150,151,152,153,154,155,156 stroke:transparent,fill:transparent,opacity:0
+class MORE more
+linkStyle 106,107,108,109,110,111,112,113,114,115,116,117,118,119,120,121,122,123,124,125,126,127,128,129,130,131,132,133,134,135,136,137,138,139,140,141,142,143,144,145,146,147,148,149,150,151,152,153,154,155,156,157,158,159,160,161,162,163,164,165,166,167 stroke:transparent,fill:transparent,opacity:0
 ```
 
-### Part 5 of 18 — dependency slice 5
+### Part 5 of 17 — dependency slice 5
 
 ```mermaid
 flowchart LR
@@ -1390,6 +1491,7 @@ P1060["#1060 GrothendieckInfinityGroupoids: Grot…<br/>ai-approved"]
 P1059["#1059 EllipticPeriods: elliptic functions…<br/>ai-approved"]
 P1058["#1058 GrothendieckTeichmuller: the profin…<br/>no status label"]
 end
+P223["#223<br/>merged"]
 P792["#792<br/>ai-approved"]
 P813["#813<br/>merged"]
 P816["#816<br/>ai-approved"]
@@ -1436,9 +1538,12 @@ P1005["#1005<br/>ai-approved"]
 P1006["#1006<br/>ai-approved"]
 P1007["#1007<br/>ai-approved"]
 P1017["#1017<br/>ai-approved"]
+P1018["#1018<br/>ai-approved"]
 P1021["#1021<br/>ai-approved"]
+P1036["#1036<br/>ai-approved"]
 P1037["#1037<br/>ai-approved"]
 P1040["#1040<br/>ai-approved"]
+P1048["#1048<br/>ai-approved"]
 P1057["#1057<br/>ai-approved"]
 P1064["#1064<br/>ai-approved"]
 P1069["#1069<br/>ai-approved"]
@@ -1449,13 +1554,12 @@ P1142["#1142<br/>merged"]
 P1180["#1180<br/>ai-approved"]
 P1212["#1212<br/>ai-approved"]
 P1287["#1287<br/>merged"]
-P1312["#1312<br/>ai-approved"]
 P1410["#1410<br/>merged"]
+P1411["#1411<br/>awaiting-reviewer"]
+P1498["#1498<br/>ai-approved"]
 P1652["#1652<br/>merged"]
 P1688["#1688<br/>ai-approved"]
 P1689["#1689<br/>ai-approved"]
-P931-->P1037
-P931-->P1312
 P931-->P1688
 P933-->P792
 P933-->P848
@@ -1554,8 +1658,18 @@ P970-->P879
 P970-->P923
 P970-->P928
 P970-->P931
+P970-->P933
+P999-->P792
+MORE["..."]
+P223-->MORE
+P1018-->MORE
+P1036-->MORE
+P1048-->MORE
+P1411-->MORE
+P1498-->MORE
 ANCHOR["layout"]
 P2038-->ANCHOR
+ANCHOR-->P223
 ANCHOR-->P792
 ANCHOR-->P813
 ANCHOR-->P816
@@ -1602,9 +1716,12 @@ ANCHOR-->P1005
 ANCHOR-->P1006
 ANCHOR-->P1007
 ANCHOR-->P1017
+ANCHOR-->P1018
 ANCHOR-->P1021
+ANCHOR-->P1036
 ANCHOR-->P1037
 ANCHOR-->P1040
+ANCHOR-->P1048
 ANCHOR-->P1057
 ANCHOR-->P1064
 ANCHOR-->P1069
@@ -1615,11 +1732,14 @@ ANCHOR-->P1142
 ANCHOR-->P1180
 ANCHOR-->P1212
 ANCHOR-->P1287
-ANCHOR-->P1312
 ANCHOR-->P1410
+ANCHOR-->P1411
+ANCHOR-->P1498
 ANCHOR-->P1652
 ANCHOR-->P1688
 ANCHOR-->P1689
+ANCHOR-->MORE
+click P223 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/223"
 click P792 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/792"
 click P813 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/813"
 click P816 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/816"
@@ -1666,9 +1786,12 @@ click P1005 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1005"
 click P1006 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1006"
 click P1007 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1007"
 click P1017 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1017"
+click P1018 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1018"
 click P1021 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1021"
+click P1036 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1036"
 click P1037 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1037"
 click P1040 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1040"
+click P1048 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1048"
 click P1057 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1057"
 click P1058 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1058"
 click P1059 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1059"
@@ -1683,8 +1806,9 @@ click P1142 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1142"
 click P1180 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1180"
 click P1212 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1212"
 click P1287 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1287"
-click P1312 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1312"
 click P1410 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1410"
+click P1411 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1411"
+click P1498 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1498"
 click P1519 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1519"
 click P1520 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1520"
 click P1521 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1521"
@@ -1706,8 +1830,10 @@ click P2037 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/2037"
 click P2038 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/2038"
 classDef mine stroke:#0969da,stroke-width:3px
 classDef anchor fill:transparent,stroke:transparent,color:transparent
+classDef more fill:#fff4cc,stroke:#bf8700,stroke-width:2px
 class P2038,P2037,P2036,P1997,P1930,P1929,P1927,P1926,P1783,P1782,P1747,P1523,P1522,P1521,P1520,P1519,P1061,P1060,P1059,P1058 mine
 class ANCHOR anchor
-linkStyle 100,101,102,103,104,105,106,107,108,109,110,111,112,113,114,115,116,117,118,119,120,121,122,123,124,125,126,127,128,129,130,131,132,133,134,135,136,137,138,139,140,141,142,143,144,145,146,147,148,149,150,151,152,153,154,155,156,157,158,159,160,161,162,163,164 stroke:transparent,fill:transparent,opacity:0
+class MORE more
+linkStyle 106,107,108,109,110,111,112,113,114,115,116,117,118,119,120,121,122,123,124,125,126,127,128,129,130,131,132,133,134,135,136,137,138,139,140,141,142,143,144,145,146,147,148,149,150,151,152,153,154,155,156,157,158,159,160,161,162,163,164,165,166,167,168,169,170,171,172,173,174,175,176 stroke:transparent,fill:transparent,opacity:0
 ```
-The recursive closure contains 227 PRs and 1762 declared dependency edges. Only solid and dashed arrows are declared dependencies; invisible layout links keep the root group left of dependency nodes.
+The displayed graph contains 220 PRs through depth 4, with 1695 dependency edges. It omits 7 PRs beyond the displayed depth; **...** marks branches that continue.
