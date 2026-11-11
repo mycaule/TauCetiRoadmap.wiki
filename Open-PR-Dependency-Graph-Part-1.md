@@ -49,5 +49,5 @@ N1["#1060 GrothendieckInfinityGroupoids: Grothendiec…&lt;br/&gt;ai-approved"]
 click N1 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1060"
 N2["#1227&lt;br/&gt;ai-approved"]
 click N2 "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1227"
-N1-->None
+N1-->N2
 ```
