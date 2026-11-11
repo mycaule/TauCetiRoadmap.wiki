@@ -22,35 +22,6 @@ These **12 open terminal PRs** have no outstanding dependency arrows (their depe
 | [#617](https://github.com/TauCetiProject/TauCetiRoadmap/pull/617) | fix(LocalFieldsRamification): supply Hasse–Arf arithmetic and complete graded norms | — | awaiting-reviewer |
 
 
-## My open PRs
-
-Your 20 open PRs, with dependency-tree depth and age in whole days as of 2026-11-11 UTC. Depth is the maximum path length through unmerged dependencies, as defined below.
-
-| PR | Title | Depth | Age (days) | Status |
-|---|---|---:|---:|---|
-| [#2038](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2038) | Roadmap: ThetaInvariantsOfEuclideanLattices | 22 | 2 | ai-approved |
-| [#2037](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2037) | CyclicHomologyLieHomologyAndQuasiFreeAlgebras: cyclic homology, Lie algebra homology of matrices and quasi-free algebras | 31 | 2 | ai-approved |
-| [#2036](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2036) | HomologicalStabilityOfGeneralLinearGroups: homological stability for GL_n(R) | 7 | 2 | ai-approved |
-| [#1997](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1997) | ClassifyingTopoi: classifying topoi of geometric theories | 16 | 3 | awaiting-reviewer |
-| [#1930](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1930) | QuadraticFormsOverABase: quadratic forms over a base without dividing by 2 — half-discriminant, smooth forms, O(q), quadratic algebras, binary discriminants | 34 | 4 | ai-approved |
-| [#1929](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1929) | FiniteEquivalenceRelations: quotients by finite equivalence relations and their effectivity | 0 | 4 | awaiting-reviewer |
-| [#1927](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1927) | TotallyDistributiveTopoi: topoi with the infinitary exactness of sets — products of epimorphisms, products over coproducts, essential subtopoi of presheaf topoi | 16 | 4 | ai-approved |
-| [#1926](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1926) | LocallyPresentableCategories: locally presentable categories, Gabriel–Ulmer duality and algebraic theories | 0 | 4 | ai-approved |
-| [#1783](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1783) | GrothendieckUniverses: roadmap | 0 | 10 | awaiting-reviewer |
-| [#1782](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1782) | LocallyConvexDuality: roadmap | 18 | 10 | ai-approved |
-| [#1747](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1747) | PCurvature: p-curvature, Cartier descent and rank-one algebraic solutions | 8 | 13 | ai-approved |
-| [#1523](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1523) | Pseudoline arrangements and oriented matroids | 0 | 17 | awaiting-reviewer |
-| [#1522](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1522) | GroupSchemesOverABase: multiplicative type, ranks, flag Picard groups and the Steinberg map over a base | 12 | 17 | ai-approved |
-| [#1521](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1521) | HomotopyTheoryOfCategories: basic localizers, test categories, direct categories, derivators and 2-groups | 2 | 17 | ai-approved |
-| [#1520](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1520) | GrothendieckTopoi: Grothendieck topoi, geometric morphisms, subtopoi and localic topoi | 15 | 17 | ai-approved |
-| [#1519](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1519) | StratifiedSpacesAndTameTopology: stratified spaces, tubular data and tame topology | 20 | 17 | ai-approved |
-| [#1061](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1061) | LefschetzStructures: Lefschetz structures and algebraic operators on cohomology | 17 | 25 | ai-approved |
-| [#1060](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1060) | GrothendieckInfinityGroupoids: Grothendieck ∞-groupoids: globular theories, coherators and their models | 1 | 25 | ai-approved |
-| [#1059](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1059) | EllipticPeriods: elliptic functions, periods and complex multiplication | 14 | 25 | ai-approved |
-| [#1058](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1058) | GrothendieckTeichmuller: the profinite Grothendieck–Teichmüller group | 11 | 25 | no status label |
-
-
-
 ## Reproduce or update this analysis
 
 Copy this prompt into an agent with GitHub access:
