@@ -28,4 +28,5 @@ These **12 open terminal PRs** have no outstanding dependency arrows (their depe
 This page is the review-first summary; the full four-level dependency graph is split across linked pages to keep it readable.
 
 **Dependency graph:** [Parts 1–5](Open-PR-Dependency-Graph-Part-1) · [Parts 6–10](Open-PR-Dependency-Graph-Part-2) · [Parts 11–15](Open-PR-Dependency-Graph-Part-3) · [Parts 16–17](Open-PR-Dependency-Graph-Part-4)
+
 The displayed graph contains 220 PRs through depth 4, with 1695 dependency edges. It omits 7 PRs beyond the displayed depth; **...** marks branches that continue.
