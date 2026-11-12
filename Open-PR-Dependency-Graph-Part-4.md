@@ -2,7 +2,7 @@
 
 [Back to the review-first table](Open-PR-Dependency-Graph) · [#1782](#pr-1782) · [#1519](#pr-1519) · [#2038](#pr-2038) · [#2037](#pr-2037) · [#1930](#pr-1930)
 
-Each diagram starts with one of your PRs and follows unmerged dependencies to the right for up to four levels. Merged PRs are excluded. Mermaid Markdown labels keep the full title, status, and age visible, with only the PR number linked; the rest of the label is not clickable. Colors show age as of 2026-11-12 UTC: green 0–7 days, yellow 8–14 days, orange 15–21 days, and red 22 days or older. To keep it readable, each PR node shows up to two next unmerged dependencies, prioritizing those awaiting review. `... (+N more)` marks additional unmerged dependencies; `... (more levels)` marks unmerged dependencies beyond level four. Dashed arrows indicate dependencies marked complete.
+Each diagram starts with one of your PRs and follows unmerged dependencies to the right for up to four levels. Merged PRs are excluded. Graph labels keep each PR number, full title, status, and age visible. GitHub does not render Markdown links inside Mermaid labels, so a compact PR links line after each diagram links only the PR numbers; the node labels themselves are not clickable. Colors show age as of 2026-11-12 UTC: green 0–7 days, yellow 8–14 days, orange 15–21 days, and red 22 days or older. To keep it readable, each PR node shows up to two next unmerged dependencies, prioritizing those awaiting review. `... (+N more)` marks additional unmerged dependencies; `... (more levels)` marks unmerged dependencies beyond level four. Dashed arrows indicate dependencies marked complete.
 
 <a id="pr-1782"></a>
 ## #1782 — LocallyConvexDuality: roadmap (depth 18)
@@ -13,43 +13,43 @@ classDef ageFresh fill:#d1fae5,stroke:#059669,color:#111827;
 classDef ageRecent fill:#fef3c7,stroke:#d97706,color:#111827;
 classDef ageAging fill:#fed7aa,stroke:#ea580c,color:#111827;
 classDef ageOld fill:#fecaca,stroke:#dc2626,color:#111827;
-N1["`[#1782](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1782) LocallyConvexDuality: roadmap
+N1["`#1782 LocallyConvexDuality: roadmap
 ai-approved
 age: 11 days`"]
-N2["`[#925](https://github.com/TauCetiProject/TauCetiRoadmap/pull/925)
+N2["`#925
 ai-approved
 age: 28 days`"]
-N3["`[#792](https://github.com/TauCetiProject/TauCetiRoadmap/pull/792)
+N3["`#792
 ai-approved
 age: 33 days`"]
-N4["`[#1167](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1167)
+N4["`#1167
 ai-approved · awaiting-author
 age: 24 days`"]
 N3-->N4
-N5["`[#1688](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1688)
+N5["`#1688
 ai-approved · awaiting-author
 age: 15 days`"]
 N3-->N5
 N2-->N3
-N6["`[#856](https://github.com/TauCetiProject/TauCetiRoadmap/pull/856)
+N6["`#856
 ai-approved
 age: 30 days`"]
-N7["`[#792](https://github.com/TauCetiProject/TauCetiRoadmap/pull/792)
+N7["`#792
 ai-approved
 age: 33 days`"]
-N8["`[#1167](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1167)
+N8["`#1167
 ai-approved · awaiting-author
 age: 24 days`"]
 N7-->N8
-N9["`[#1688](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1688)
+N9["`#1688
 ai-approved · awaiting-author
 age: 15 days`"]
 N7-->N9
 N6-->N7
-N10["`[#816](https://github.com/TauCetiProject/TauCetiRoadmap/pull/816)
+N10["`#816
 ai-approved
 age: 31 days`"]
-N11["`[#820](https://github.com/TauCetiProject/TauCetiRoadmap/pull/820)
+N11["`#820
 ai-approved · awaiting-author
 age: 31 days`"]
 N10-->N11
@@ -60,20 +60,20 @@ N2-->N6
 M11_1["... (+6 more)"]
 N2-->M11_1
 N1-->N2
-N12["`[#1158](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1158)
+N12["`#1158
 ai-approved
 age: 24 days`"]
-N13["`[#854](https://github.com/TauCetiProject/TauCetiRoadmap/pull/854)
+N13["`#854
 ai-approved
 age: 30 days`"]
-N14["`[#857](https://github.com/TauCetiProject/TauCetiRoadmap/pull/857)
+N14["`#857
 ai-approved
 age: 30 days`"]
-N15["`[#820](https://github.com/TauCetiProject/TauCetiRoadmap/pull/820)
+N15["`#820
 ai-approved · awaiting-author
 age: 31 days`"]
 N14-->N15
-N16["`[#868](https://github.com/TauCetiProject/TauCetiRoadmap/pull/868)
+N16["`#868
 ai-approved
 age: 30 days`"]
 M16["... (more levels)"]
@@ -82,16 +82,16 @@ N14-->N16
 M16_3["... (+1 more)"]
 N14-->M16_3
 N13-->N14
-N17["`[#1310](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1310)
+N17["`#1310
 ai-approved
 age: 23 days`"]
-N18["`[#816](https://github.com/TauCetiProject/TauCetiRoadmap/pull/816)
+N18["`#816
 ai-approved
 age: 31 days`"]
 M18["... (more levels)"]
 N18-->M18
 N17-->N18
-N19["`[#857](https://github.com/TauCetiProject/TauCetiRoadmap/pull/857)
+N19["`#857
 ai-approved
 age: 30 days`"]
 M19["... (more levels)"]
@@ -103,31 +103,31 @@ N13-->N17
 M19_2["... (+1 more)"]
 N13-->M19_2
 N12-->N13
-N20["`[#925](https://github.com/TauCetiProject/TauCetiRoadmap/pull/925)
+N20["`#925
 ai-approved
 age: 28 days`"]
-N21["`[#792](https://github.com/TauCetiProject/TauCetiRoadmap/pull/792)
+N21["`#792
 ai-approved
 age: 33 days`"]
-N22["`[#1167](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1167)
+N22["`#1167
 ai-approved · awaiting-author
 age: 24 days`"]
 N21-->N22
-N23["`[#1688](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1688)
+N23["`#1688
 ai-approved · awaiting-author
 age: 15 days`"]
 N21-->N23
 N20-->N21
-N24["`[#856](https://github.com/TauCetiProject/TauCetiRoadmap/pull/856)
+N24["`#856
 ai-approved
 age: 30 days`"]
-N25["`[#792](https://github.com/TauCetiProject/TauCetiRoadmap/pull/792)
+N25["`#792
 ai-approved
 age: 33 days`"]
 M25["... (more levels)"]
 N25-->M25
 N24-->N25
-N26["`[#816](https://github.com/TauCetiProject/TauCetiRoadmap/pull/816)
+N26["`#816
 ai-approved
 age: 31 days`"]
 M26["... (more levels)"]
@@ -147,6 +147,8 @@ class N5,N9,N23 ageAging;
 class N2,N3,N4,N6,N7,N8,N10,N11,N12,N13,N14,N15,N16,N17,N18,N19,N20,N21,N22,N24,N25,N26 ageOld;
 ```
 
+PR links: [#1782](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1782) · [#925](https://github.com/TauCetiProject/TauCetiRoadmap/pull/925) · [#792](https://github.com/TauCetiProject/TauCetiRoadmap/pull/792) · [#1167](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1167) · [#1688](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1688) · [#856](https://github.com/TauCetiProject/TauCetiRoadmap/pull/856) · [#816](https://github.com/TauCetiProject/TauCetiRoadmap/pull/816) · [#820](https://github.com/TauCetiProject/TauCetiRoadmap/pull/820) · [#1158](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1158) · [#854](https://github.com/TauCetiProject/TauCetiRoadmap/pull/854) · [#857](https://github.com/TauCetiProject/TauCetiRoadmap/pull/857) · [#868](https://github.com/TauCetiProject/TauCetiRoadmap/pull/868) · [#1310](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1310)
+
 <a id="pr-1519"></a>
 ## #1519 — StratifiedSpacesAndTameTopology: stratified spaces, tubular data and tame topology (depth 20)
 
@@ -156,45 +158,45 @@ classDef ageFresh fill:#d1fae5,stroke:#059669,color:#111827;
 classDef ageRecent fill:#fef3c7,stroke:#d97706,color:#111827;
 classDef ageAging fill:#fed7aa,stroke:#ea580c,color:#111827;
 classDef ageOld fill:#fecaca,stroke:#dc2626,color:#111827;
-N1["`[#1519](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1519) StratifiedSpacesAndTameTopology: stratifie…
+N1["`#1519 StratifiedSpacesAndTameTopology: stratifie…
 ai-approved
 age: 18 days`"]
-N2["`[#933](https://github.com/TauCetiProject/TauCetiRoadmap/pull/933)
+N2["`#933
 ai-approved
 age: 28 days`"]
-N3["`[#792](https://github.com/TauCetiProject/TauCetiRoadmap/pull/792)
+N3["`#792
 ai-approved
 age: 33 days`"]
-N4["`[#1167](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1167)
+N4["`#1167
 ai-approved · awaiting-author
 age: 24 days`"]
 N3-->N4
-N5["`[#1688](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1688)
+N5["`#1688
 ai-approved · awaiting-author
 age: 15 days`"]
 N3-->N5
 N2-->N3
-N6["`[#848](https://github.com/TauCetiProject/TauCetiRoadmap/pull/848)
+N6["`#848
 ai-approved
 age: 30 days`"]
-N7["`[#853](https://github.com/TauCetiProject/TauCetiRoadmap/pull/853)
+N7["`#853
 ai-approved
 age: 30 days`"]
-N8["`[#857](https://github.com/TauCetiProject/TauCetiRoadmap/pull/857)
+N8["`#857
 ai-approved
 age: 30 days`"]
 M8["... (more levels)"]
 N8-->M8
 N7-->N8
 N6-->N7
-N9["`[#857](https://github.com/TauCetiProject/TauCetiRoadmap/pull/857)
+N9["`#857
 ai-approved
 age: 30 days`"]
-N10["`[#820](https://github.com/TauCetiProject/TauCetiRoadmap/pull/820)
+N10["`#820
 ai-approved · awaiting-author
 age: 31 days`"]
 N9-->N10
-N11["`[#868](https://github.com/TauCetiProject/TauCetiRoadmap/pull/868)
+N11["`#868
 ai-approved
 age: 30 days`"]
 M11["... (more levels)"]
@@ -209,30 +211,30 @@ N2-->N6
 M11_1["... (+8 more)"]
 N2-->M11_1
 N1-->N2
-N12["`[#1694](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1694)
+N12["`#1694
 ai-approved
 age: 15 days`"]
-N13["`[#848](https://github.com/TauCetiProject/TauCetiRoadmap/pull/848)
+N13["`#848
 ai-approved
 age: 30 days`"]
-N14["`[#853](https://github.com/TauCetiProject/TauCetiRoadmap/pull/853)
+N14["`#853
 ai-approved
 age: 30 days`"]
-N15["`[#857](https://github.com/TauCetiProject/TauCetiRoadmap/pull/857)
+N15["`#857
 ai-approved
 age: 30 days`"]
 M15["... (more levels)"]
 N15-->M15
 N14-->N15
 N13-->N14
-N16["`[#857](https://github.com/TauCetiProject/TauCetiRoadmap/pull/857)
+N16["`#857
 ai-approved
 age: 30 days`"]
-N17["`[#820](https://github.com/TauCetiProject/TauCetiRoadmap/pull/820)
+N17["`#820
 ai-approved · awaiting-author
 age: 31 days`"]
 N16-->N17
-N18["`[#868](https://github.com/TauCetiProject/TauCetiRoadmap/pull/868)
+N18["`#868
 ai-approved
 age: 30 days`"]
 M18["... (more levels)"]
@@ -244,31 +246,31 @@ N13-->N16
 M18_2["... (+1 more)"]
 N13-->M18_2
 N12-->N13
-N19["`[#850](https://github.com/TauCetiProject/TauCetiRoadmap/pull/850)
+N19["`#850
 ai-approved
 age: 30 days`"]
-N20["`[#792](https://github.com/TauCetiProject/TauCetiRoadmap/pull/792)
+N20["`#792
 ai-approved
 age: 33 days`"]
-N21["`[#1167](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1167)
+N21["`#1167
 ai-approved · awaiting-author
 age: 24 days`"]
 N20-->N21
-N22["`[#1688](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1688)
+N22["`#1688
 ai-approved · awaiting-author
 age: 15 days`"]
 N20-->N22
 N19-->N20
-N23["`[#848](https://github.com/TauCetiProject/TauCetiRoadmap/pull/848)
+N23["`#848
 ai-approved
 age: 30 days`"]
-N24["`[#853](https://github.com/TauCetiProject/TauCetiRoadmap/pull/853)
+N24["`#853
 ai-approved
 age: 30 days`"]
 M24["... (more levels)"]
 N24-->M24
 N23-->N24
-N25["`[#857](https://github.com/TauCetiProject/TauCetiRoadmap/pull/857)
+N25["`#857
 ai-approved
 age: 30 days`"]
 M25["... (more levels)"]
@@ -287,6 +289,8 @@ class N1,N5,N12,N22 ageAging;
 class N2,N3,N4,N6,N7,N8,N9,N10,N11,N13,N14,N15,N16,N17,N18,N19,N20,N21,N23,N24,N25 ageOld;
 ```
 
+PR links: [#1519](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1519) · [#933](https://github.com/TauCetiProject/TauCetiRoadmap/pull/933) · [#792](https://github.com/TauCetiProject/TauCetiRoadmap/pull/792) · [#1167](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1167) · [#1688](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1688) · [#848](https://github.com/TauCetiProject/TauCetiRoadmap/pull/848) · [#853](https://github.com/TauCetiProject/TauCetiRoadmap/pull/853) · [#857](https://github.com/TauCetiProject/TauCetiRoadmap/pull/857) · [#820](https://github.com/TauCetiProject/TauCetiRoadmap/pull/820) · [#868](https://github.com/TauCetiProject/TauCetiRoadmap/pull/868) · [#1694](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1694) · [#850](https://github.com/TauCetiProject/TauCetiRoadmap/pull/850)
+
 <a id="pr-2038"></a>
 ## #2038 — Roadmap: ThetaInvariantsOfEuclideanLattices (depth 22)
 
@@ -296,43 +300,43 @@ classDef ageFresh fill:#d1fae5,stroke:#059669,color:#111827;
 classDef ageRecent fill:#fef3c7,stroke:#d97706,color:#111827;
 classDef ageAging fill:#fed7aa,stroke:#ea580c,color:#111827;
 classDef ageOld fill:#fecaca,stroke:#dc2626,color:#111827;
-N1["`[#2038](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2038) ThetaInvariantsOfEuclideanLattices
+N1["`#2038 ThetaInvariantsOfEuclideanLattices
 ai-approved
 age: 3 days`"]
-N2["`[#851](https://github.com/TauCetiProject/TauCetiRoadmap/pull/851)
+N2["`#851
 ai-approved
 age: 30 days`"]
-N3["`[#792](https://github.com/TauCetiProject/TauCetiRoadmap/pull/792)
+N3["`#792
 ai-approved
 age: 33 days`"]
-N4["`[#1167](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1167)
+N4["`#1167
 ai-approved · awaiting-author
 age: 24 days`"]
 N3-->N4
-N5["`[#1688](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1688)
+N5["`#1688
 ai-approved · awaiting-author
 age: 15 days`"]
 N3-->N5
 N2-->N3
-N6["`[#858](https://github.com/TauCetiProject/TauCetiRoadmap/pull/858)
+N6["`#858
 ai-approved
 age: 30 days`"]
-N7["`[#792](https://github.com/TauCetiProject/TauCetiRoadmap/pull/792)
+N7["`#792
 ai-approved
 age: 33 days`"]
-N8["`[#1167](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1167)
+N8["`#1167
 ai-approved · awaiting-author
 age: 24 days`"]
 N7-->N8
-N9["`[#1688](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1688)
+N9["`#1688
 ai-approved · awaiting-author
 age: 15 days`"]
 N7-->N9
 N6-->N7
-N10["`[#816](https://github.com/TauCetiProject/TauCetiRoadmap/pull/816)
+N10["`#816
 ai-approved
 age: 31 days`"]
-N11["`[#820](https://github.com/TauCetiProject/TauCetiRoadmap/pull/820)
+N11["`#820
 ai-approved · awaiting-author
 age: 31 days`"]
 N10-->N11
@@ -343,30 +347,30 @@ N2-->N6
 M11_1["... (+5 more)"]
 N2-->M11_1
 N1-->N2
-N12["`[#1000](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1000)
+N12["`#1000
 ai-approved
 age: 27 days`"]
-N13["`[#848](https://github.com/TauCetiProject/TauCetiRoadmap/pull/848)
+N13["`#848
 ai-approved
 age: 30 days`"]
-N14["`[#853](https://github.com/TauCetiProject/TauCetiRoadmap/pull/853)
+N14["`#853
 ai-approved
 age: 30 days`"]
-N15["`[#857](https://github.com/TauCetiProject/TauCetiRoadmap/pull/857)
+N15["`#857
 ai-approved
 age: 30 days`"]
 M15["... (more levels)"]
 N15-->M15
 N14-->N15
 N13-->N14
-N16["`[#857](https://github.com/TauCetiProject/TauCetiRoadmap/pull/857)
+N16["`#857
 ai-approved
 age: 30 days`"]
-N17["`[#820](https://github.com/TauCetiProject/TauCetiRoadmap/pull/820)
+N17["`#820
 ai-approved · awaiting-author
 age: 31 days`"]
 N16-->N17
-N18["`[#868](https://github.com/TauCetiProject/TauCetiRoadmap/pull/868)
+N18["`#868
 ai-approved
 age: 30 days`"]
 M18["... (more levels)"]
@@ -378,19 +382,19 @@ N13-->N16
 M18_2["... (+1 more)"]
 N13-->M18_2
 N12-->N13
-N19["`[#849](https://github.com/TauCetiProject/TauCetiRoadmap/pull/849)
+N19["`#849
 ai-approved
 age: 30 days`"]
-N20["`[#848](https://github.com/TauCetiProject/TauCetiRoadmap/pull/848)
+N20["`#848
 ai-approved
 age: 30 days`"]
-N21["`[#853](https://github.com/TauCetiProject/TauCetiRoadmap/pull/853)
+N21["`#853
 ai-approved
 age: 30 days`"]
 M21["... (more levels)"]
 N21-->M21
 N20-->N21
-N22["`[#857](https://github.com/TauCetiProject/TauCetiRoadmap/pull/857)
+N22["`#857
 ai-approved
 age: 30 days`"]
 M22["... (more levels)"]
@@ -399,10 +403,10 @@ N20-->N22
 M22_3["... (+1 more)"]
 N20-->M22_3
 N19-->N20
-N23["`[#853](https://github.com/TauCetiProject/TauCetiRoadmap/pull/853)
+N23["`#853
 ai-approved
 age: 30 days`"]
-N24["`[#857](https://github.com/TauCetiProject/TauCetiRoadmap/pull/857)
+N24["`#857
 ai-approved
 age: 30 days`"]
 M24["... (more levels)"]
@@ -422,6 +426,8 @@ class N5,N9 ageAging;
 class N2,N3,N4,N6,N7,N8,N10,N11,N12,N13,N14,N15,N16,N17,N18,N19,N20,N21,N22,N23,N24 ageOld;
 ```
 
+PR links: [#2038](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2038) · [#851](https://github.com/TauCetiProject/TauCetiRoadmap/pull/851) · [#792](https://github.com/TauCetiProject/TauCetiRoadmap/pull/792) · [#1167](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1167) · [#1688](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1688) · [#858](https://github.com/TauCetiProject/TauCetiRoadmap/pull/858) · [#816](https://github.com/TauCetiProject/TauCetiRoadmap/pull/816) · [#820](https://github.com/TauCetiProject/TauCetiRoadmap/pull/820) · [#1000](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1000) · [#848](https://github.com/TauCetiProject/TauCetiRoadmap/pull/848) · [#853](https://github.com/TauCetiProject/TauCetiRoadmap/pull/853) · [#857](https://github.com/TauCetiProject/TauCetiRoadmap/pull/857) · [#868](https://github.com/TauCetiProject/TauCetiRoadmap/pull/868) · [#849](https://github.com/TauCetiProject/TauCetiRoadmap/pull/849)
+
 <a id="pr-2037"></a>
 ## #2037 — CyclicHomologyLieHomologyAndQuasiFreeAlgebras: cyclic homology, Lie algebra homology of matrices and quasi-free algebras (depth 31)
 
@@ -431,45 +437,45 @@ classDef ageFresh fill:#d1fae5,stroke:#059669,color:#111827;
 classDef ageRecent fill:#fef3c7,stroke:#d97706,color:#111827;
 classDef ageAging fill:#fed7aa,stroke:#ea580c,color:#111827;
 classDef ageOld fill:#fecaca,stroke:#dc2626,color:#111827;
-N1["`[#2037](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2037) CyclicHomologyLieHomologyAndQuasiFreeAlgeb…
+N1["`#2037 CyclicHomologyLieHomologyAndQuasiFreeAlgeb…
 ai-approved
 age: 3 days`"]
-N2["`[#1212](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1212)
+N2["`#1212
 ai-approved
 age: 24 days`"]
-N3["`[#1227](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1227)
+N3["`#1227
 ai-approved · awaiting-author
 age: 23 days`"]
 N2-->N3
 N1-->N2
-N4["`[#1281](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1281)
+N4["`#1281
 ai-approved
 age: 23 days`"]
-N5["`[#851](https://github.com/TauCetiProject/TauCetiRoadmap/pull/851)
+N5["`#851
 ai-approved
 age: 30 days`"]
-N6["`[#792](https://github.com/TauCetiProject/TauCetiRoadmap/pull/792)
+N6["`#792
 ai-approved
 age: 33 days`"]
-N7["`[#1167](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1167)
+N7["`#1167
 ai-approved · awaiting-author
 age: 24 days`"]
 N6-->N7
-N8["`[#1688](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1688)
+N8["`#1688
 ai-approved · awaiting-author
 age: 15 days`"]
 N6-->N8
 N5-->N6
-N9["`[#858](https://github.com/TauCetiProject/TauCetiRoadmap/pull/858)
+N9["`#858
 ai-approved
 age: 30 days`"]
-N10["`[#792](https://github.com/TauCetiProject/TauCetiRoadmap/pull/792)
+N10["`#792
 ai-approved
 age: 33 days`"]
 M10["... (more levels)"]
 N10-->M10
 N9-->N10
-N11["`[#816](https://github.com/TauCetiProject/TauCetiRoadmap/pull/816)
+N11["`#816
 ai-approved
 age: 31 days`"]
 M11["... (more levels)"]
@@ -481,17 +487,17 @@ N5-->N9
 M11_2["... (+5 more)"]
 N5-->M11_2
 N4-->N5
-N12["`[#857](https://github.com/TauCetiProject/TauCetiRoadmap/pull/857)
+N12["`#857
 ai-approved
 age: 30 days`"]
-N13["`[#820](https://github.com/TauCetiProject/TauCetiRoadmap/pull/820)
+N13["`#820
 ai-approved · awaiting-author
 age: 31 days`"]
 N12-->N13
-N14["`[#868](https://github.com/TauCetiProject/TauCetiRoadmap/pull/868)
+N14["`#868
 ai-approved
 age: 30 days`"]
-N15["`[#940](https://github.com/TauCetiProject/TauCetiRoadmap/pull/940)
+N15["`#940
 ai-approved
 age: 28 days`"]
 M15["... (more levels)"]
@@ -511,6 +517,8 @@ class N8 ageAging;
 class N2,N3,N4,N5,N6,N7,N9,N10,N11,N12,N13,N14,N15 ageOld;
 ```
 
+PR links: [#2037](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2037) · [#1212](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1212) · [#1227](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1227) · [#1281](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1281) · [#851](https://github.com/TauCetiProject/TauCetiRoadmap/pull/851) · [#792](https://github.com/TauCetiProject/TauCetiRoadmap/pull/792) · [#1167](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1167) · [#1688](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1688) · [#858](https://github.com/TauCetiProject/TauCetiRoadmap/pull/858) · [#816](https://github.com/TauCetiProject/TauCetiRoadmap/pull/816) · [#857](https://github.com/TauCetiProject/TauCetiRoadmap/pull/857) · [#820](https://github.com/TauCetiProject/TauCetiRoadmap/pull/820) · [#868](https://github.com/TauCetiProject/TauCetiRoadmap/pull/868) · [#940](https://github.com/TauCetiProject/TauCetiRoadmap/pull/940)
+
 <a id="pr-1930"></a>
 ## #1930 — QuadraticFormsOverABase: quadratic forms over a base without dividing by 2 — half-discriminant, smooth forms, O(q), quadratic algebras, binary discriminants (depth 34)
 
@@ -520,43 +528,43 @@ classDef ageFresh fill:#d1fae5,stroke:#059669,color:#111827;
 classDef ageRecent fill:#fef3c7,stroke:#d97706,color:#111827;
 classDef ageAging fill:#fed7aa,stroke:#ea580c,color:#111827;
 classDef ageOld fill:#fecaca,stroke:#dc2626,color:#111827;
-N1["`[#1930](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1930) QuadraticFormsOverABase: quadratic forms o…
+N1["`#1930 QuadraticFormsOverABase: quadratic forms o…
 ai-approved
 age: 4 days`"]
-N2["`[#851](https://github.com/TauCetiProject/TauCetiRoadmap/pull/851)
+N2["`#851
 ai-approved
 age: 30 days`"]
-N3["`[#792](https://github.com/TauCetiProject/TauCetiRoadmap/pull/792)
+N3["`#792
 ai-approved
 age: 33 days`"]
-N4["`[#1167](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1167)
+N4["`#1167
 ai-approved · awaiting-author
 age: 24 days`"]
 N3-->N4
-N5["`[#1688](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1688)
+N5["`#1688
 ai-approved · awaiting-author
 age: 15 days`"]
 N3-->N5
 N2-->N3
-N6["`[#858](https://github.com/TauCetiProject/TauCetiRoadmap/pull/858)
+N6["`#858
 ai-approved
 age: 30 days`"]
-N7["`[#792](https://github.com/TauCetiProject/TauCetiRoadmap/pull/792)
+N7["`#792
 ai-approved
 age: 33 days`"]
-N8["`[#1167](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1167)
+N8["`#1167
 ai-approved · awaiting-author
 age: 24 days`"]
 N7-->N8
-N9["`[#1688](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1688)
+N9["`#1688
 ai-approved · awaiting-author
 age: 15 days`"]
 N7-->N9
 N6-->N7
-N10["`[#816](https://github.com/TauCetiProject/TauCetiRoadmap/pull/816)
+N10["`#816
 ai-approved
 age: 31 days`"]
-N11["`[#820](https://github.com/TauCetiProject/TauCetiRoadmap/pull/820)
+N11["`#820
 ai-approved · awaiting-author
 age: 31 days`"]
 N10-->N11
@@ -567,42 +575,42 @@ N2-->N6
 M11_1["... (+5 more)"]
 N2-->M11_1
 N1-->N2
-N12["`[#873](https://github.com/TauCetiProject/TauCetiRoadmap/pull/873)
+N12["`#873
 ai-approved
 age: 30 days`"]
-N13["`[#792](https://github.com/TauCetiProject/TauCetiRoadmap/pull/792)
+N13["`#792
 ai-approved
 age: 33 days`"]
-N14["`[#1167](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1167)
+N14["`#1167
 ai-approved · awaiting-author
 age: 24 days`"]
 N13-->N14
-N15["`[#1688](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1688)
+N15["`#1688
 ai-approved · awaiting-author
 age: 15 days`"]
 N13-->N15
 N12-->N13
-N16["`[#848](https://github.com/TauCetiProject/TauCetiRoadmap/pull/848)
+N16["`#848
 ai-approved
 age: 30 days`"]
-N17["`[#853](https://github.com/TauCetiProject/TauCetiRoadmap/pull/853)
+N17["`#853
 ai-approved
 age: 30 days`"]
-N18["`[#857](https://github.com/TauCetiProject/TauCetiRoadmap/pull/857)
+N18["`#857
 ai-approved
 age: 30 days`"]
 M18["... (more levels)"]
 N18-->M18
 N17-->N18
 N16-->N17
-N19["`[#857](https://github.com/TauCetiProject/TauCetiRoadmap/pull/857)
+N19["`#857
 ai-approved
 age: 30 days`"]
-N20["`[#820](https://github.com/TauCetiProject/TauCetiRoadmap/pull/820)
+N20["`#820
 ai-approved · awaiting-author
 age: 31 days`"]
 N19-->N20
-N21["`[#868](https://github.com/TauCetiProject/TauCetiRoadmap/pull/868)
+N21["`#868
 ai-approved
 age: 30 days`"]
 M21["... (more levels)"]
@@ -623,3 +631,5 @@ class N1 ageFresh;
 class N5,N9,N15 ageAging;
 class N2,N3,N4,N6,N7,N8,N10,N11,N12,N13,N14,N16,N17,N18,N19,N20,N21 ageOld;
 ```
+
+PR links: [#1930](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1930) · [#851](https://github.com/TauCetiProject/TauCetiRoadmap/pull/851) · [#792](https://github.com/TauCetiProject/TauCetiRoadmap/pull/792) · [#1167](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1167) · [#1688](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1688) · [#858](https://github.com/TauCetiProject/TauCetiRoadmap/pull/858) · [#816](https://github.com/TauCetiProject/TauCetiRoadmap/pull/816) · [#820](https://github.com/TauCetiProject/TauCetiRoadmap/pull/820) · [#873](https://github.com/TauCetiProject/TauCetiRoadmap/pull/873) · [#848](https://github.com/TauCetiProject/TauCetiRoadmap/pull/848) · [#853](https://github.com/TauCetiProject/TauCetiRoadmap/pull/853) · [#857](https://github.com/TauCetiProject/TauCetiRoadmap/pull/857) · [#868](https://github.com/TauCetiProject/TauCetiRoadmap/pull/868)
