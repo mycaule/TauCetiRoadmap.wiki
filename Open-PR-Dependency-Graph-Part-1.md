@@ -13,7 +13,9 @@ classDef ageFresh fill:#d1fae5,stroke:#059669,color:#111827;
 classDef ageRecent fill:#fef3c7,stroke:#d97706,color:#111827;
 classDef ageAging fill:#fed7aa,stroke:#ea580c,color:#111827;
 classDef ageOld fill:#fecaca,stroke:#dc2626,color:#111827;
-N1["&lt;a href='https://github.com/TauCetiProject/TauCetiRoadmap/pull/1523'&gt;#1523&lt;/a&gt; Pseudoline arrangements and oriented matroids&lt;br/&gt;ai-approved&lt;br/&gt;age: 18 days"]
+N1["`[#1523](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1523) Pseudoline arrangements and oriented matroids
+ai-approved
+age: 18 days`"]
 class N1 ageAging;
 ```
 <a id="pr-1783"></a>
