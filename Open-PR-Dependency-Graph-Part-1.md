@@ -2,7 +2,7 @@
 
 [Back to the review-first table](Open-PR-Dependency-Graph) · [#1060](#pr-1060) · [#1523](#pr-1523) · [#1783](#pr-1783) · [#1926](#pr-1926) · [#1929](#pr-1929)
 
-Each diagram starts with one of your PRs and follows unmerged dependencies to the right for up to four levels. Merged PRs are excluded. Every PR node shows its full title, current status, and age in whole elapsed days. GitHub does not render Markdown links inside Mermaid labels, so each diagram has a compact `PR links:` line immediately after it; only PR numbers are linked. Colors show age as of 2026-11-13 UTC: green 0–7 days, yellow 8–14, orange 15–21, and red 22 days or older. To keep it readable, each PR node shows up to two next unmerged dependencies, prioritizing those awaiting review. `... (+N more)` marks additional unmerged dependencies; `... (more levels)` marks unmerged dependencies beyond level four. Dashed arrows indicate dependencies marked complete.
+Each diagram starts with one of your PRs and follows unmerged dependencies to the right for up to four levels. Merged PRs are excluded. Every PR node shows its full title, current status, and age in whole elapsed days. GitHub does not render Markdown links inside Mermaid labels, so each diagram has a compact `PR links:` line immediately after it; only PR numbers are linked. Colors show age as of 2026-11-14 UTC: green 0–7 days, yellow 8–14, orange 15–21, and red 22 days or older. To keep it readable, each PR node shows up to two next unmerged dependencies, prioritizing those awaiting review. `... (+N more)` marks additional unmerged dependencies; `... (more levels)` marks unmerged dependencies beyond level four. Dashed arrows indicate dependencies marked complete.
 
 <a id="pr-1060"></a>
 ## #1060 — GrothendieckInfinityGroupoids: Grothendieck ∞-groupoids: globular theories, coherators and their models (depth 0)
@@ -43,7 +43,7 @@ classDef ageFresh fill:#d1fae5,stroke:#059669,color:#111827;
 classDef ageRecent fill:#fef3c7,stroke:#d97706,color:#111827;
 classDef ageAging fill:#fed7aa,stroke:#ea580c,color:#111827;
 classDef ageOld fill:#fecaca,stroke:#dc2626,color:#111827;
-N1["#1783 GrothendieckUniverses: roadmap<br/>ai-approved<br/>age: 12 days"]
+N1["#1783 GrothendieckUniverses: roadmap<br/>ai-approved<br/>age: 13 days"]
 class N1 ageRecent;
 ```
 

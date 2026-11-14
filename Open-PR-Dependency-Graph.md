@@ -13,11 +13,11 @@ These **16 open terminal PRs** in the dependency analysis have no outstanding de
 | **[#1783](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1783)** | **GrothendieckUniverses: roadmap** | **0** | **ai-approved** | **You** |
 | **[#1926](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1926)** | **LocallyPresentableCategories: locally presentable categories, Gabriel–Ulmer duality and algebraic theories** | **0** | **ai-approved** | **You** |
 | **[#1929](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1929)** | **FiniteEquivalenceRelations: quotients by finite equivalence relations and their effectivity** | **0** | **ai-approved** | **You** |
-| **[#2295](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2295)** | **ProjectiveModulesOverPolynomialRings: Serre's problem, Quillen patching, Horrocks' theorem and Quillen–Suslin** | **0** | **no status label** | **You** |
-| **[#2297](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2297)** | **SuperconnectionsAndMathaiQuillenForms: supertrace, Quillen's character forms, the Berezin integral and Mathai–Quillen forms** | **0** | **no status label** | **You** |
+| **[#2296](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2296)** | **PosetHomotopyAndSubgroupComplexes: homotopy of posets, finite spaces and subgroup complexes** | **0** | **no status label · awaiting-dependencies** | **You** |
+| **[#2297](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2297)** | **SuperconnectionsAndMathaiQuillenForms: superconnections, Quillen's character forms and Mathai–Quillen forms** | **0** | **no status label · awaiting-dependencies** | **You** |
+| **[#2298](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2298)** | **RationalHomotopyModels: Sullivan and Quillen models of rational homotopy types** | **0** | **no status label · awaiting-dependencies** | **You** |
 | [#1212](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1212) | GeneralAlgebraicKTheory: general algebraic K-theory | 1 | ai-approved |  |
 | [#1495](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1495) | SieveMethodsAndPrimePatterns: roadmap | 1 | ai-approved |  |
-| [#1634](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1634) | LocalFiniteGroupTheory: roadmap | 1 | draft |  |
 | [#1421](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1421) | ProbabilisticAndMetricNumberTheory: roadmap | 2 | ai-approved |  |
 | [#1689](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1689) | Roadmap: integral Hecke algebras and Galois determinants | 2 | ai-approved |  |
 | [#816](https://github.com/TauCetiProject/TauCetiRoadmap/pull/816) | Perfectoid towers: finite quotients, closed perfectoid loci and continuous torsor descent | 3 | ai-approved |  |
@@ -54,10 +54,10 @@ Refresh counts and labels rather than copying stale values from this page. Publi
 
 ## Individual dependency graphs
 
-The individual graphs are ordered by ascending tree depth: the maximum number of edges on a non-repeating path from that root through unmerged PRs in the full dependency graph. Each diagram displays at most four levels and excludes merged PRs; displayed depth is calculated before applying the diagram limits. For example, [#2036](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2036) now has depth 6 along the path [#2036](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2036) → [#1229](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1229) → [#853](https://github.com/TauCetiProject/TauCetiRoadmap/pull/853) → [#857](https://github.com/TauCetiProject/TauCetiRoadmap/pull/857) → [#868](https://github.com/TauCetiProject/TauCetiRoadmap/pull/868) → [#940](https://github.com/TauCetiProject/TauCetiRoadmap/pull/940) → [#816](https://github.com/TauCetiProject/TauCetiRoadmap/pull/816). This path is not fully visible in #2036’s compact diagram because it limits the number of children per node.
+The individual graphs are ordered by ascending tree depth: the maximum number of edges on a non-repeating path from that root through unmerged PRs in the full dependency graph. Each diagram displays at most four levels and excludes merged PRs; displayed depth is calculated before applying the diagram limits. For example, [#2036](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2036) has depth 6 along the path [#2036](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2036) → [#1229](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1229) → [#853](https://github.com/TauCetiProject/TauCetiRoadmap/pull/853) → [#857](https://github.com/TauCetiProject/TauCetiRoadmap/pull/857) → [#868](https://github.com/TauCetiProject/TauCetiRoadmap/pull/868) → [#940](https://github.com/TauCetiProject/TauCetiRoadmap/pull/940) → [#816](https://github.com/TauCetiProject/TauCetiRoadmap/pull/816). This path is not fully visible in #2036’s compact diagram because it limits the number of children per node.
 
 - [Graphs for #1060 (depth 0), #1523 (depth 0), #1783 (depth 0), #1926 (depth 0), #1929 (depth 0)](Open-PR-Dependency-Graph-Part-1)
-- [Graphs for #2295 (depth 0), #2297 (depth 0), #1521 (depth 1), #2296 (depth 2), #2036 (depth 6)](Open-PR-Dependency-Graph-Part-2)
-- [Graphs for #1747 (depth 7), #2298 (depth 7), #1058 (depth 10), #1522 (depth 11), #1059 (depth 13)](Open-PR-Dependency-Graph-Part-3)
-- [Graphs for #1520 (depth 14), #1927 (depth 15), #1997 (depth 15), #1061 (depth 16), #1782 (depth 17)](Open-PR-Dependency-Graph-Part-4)
-- [Graphs for #1519 (depth 19), #2038 (depth 21), #2037 (depth 30), #1930 (depth 34)](Open-PR-Dependency-Graph-Part-5)
+- [Graphs for #2296 (depth 0), #2297 (depth 0), #2298 (depth 0), #1521 (depth 1), #2036 (depth 6)](Open-PR-Dependency-Graph-Part-2)
+- [Graphs for #1747 (depth 7), #1058 (depth 10), #1522 (depth 11), #1059 (depth 13), #1520 (depth 14)](Open-PR-Dependency-Graph-Part-3)
+- [Graphs for #1927 (depth 15), #1997 (depth 15), #1061 (depth 16), #1782 (depth 17), #1519 (depth 19)](Open-PR-Dependency-Graph-Part-4)
+- [Graphs for #2295 (depth 20), #2038 (depth 21), #2037 (depth 30), #1930 (depth 34)](Open-PR-Dependency-Graph-Part-5)
