@@ -13,7 +13,7 @@ classDef ageFresh fill:#d1fae5,stroke:#059669,color:#111827;
 classDef ageRecent fill:#fef3c7,stroke:#d97706,color:#111827;
 classDef ageAging fill:#fed7aa,stroke:#ea580c,color:#111827;
 classDef ageOld fill:#fecaca,stroke:#dc2626,color:#111827;
-N1["#2295 ProjectiveModulesOverPolynomialRings: Serre&#x27;s problem and the Quillen–Suslin theorem<br/>no status label · awaiting-dependencies<br/>age: 0 days"]
+N1["#2295 ProjectiveModulesOverPolynomialRings: Serre's problem and the Quillen–Suslin theorem<br/>no status label · awaiting-dependencies<br/>age: 0 days"]
 N2["#1002 Roadmap: p-adic differential equations, rigid cohomology and p-adic weights<br/>ai-approved · awaiting-dependencies<br/>age: 28 days"]
 N3["#849 Abelian schemes and arithmetic moduli (the Jacobian challenge, part II)<br/>ai-approved · awaiting-dependencies<br/>age: 31 days"]
 N4["#853 Algebraic moduli and representability for arithmetic geometry<br/>ai-approved · awaiting-dependencies<br/>age: 31 days"]

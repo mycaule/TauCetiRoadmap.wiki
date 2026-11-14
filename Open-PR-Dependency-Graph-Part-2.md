@@ -28,7 +28,7 @@ classDef ageFresh fill:#d1fae5,stroke:#059669,color:#111827;
 classDef ageRecent fill:#fef3c7,stroke:#d97706,color:#111827;
 classDef ageAging fill:#fed7aa,stroke:#ea580c,color:#111827;
 classDef ageOld fill:#fecaca,stroke:#dc2626,color:#111827;
-N1["#2297 SuperconnectionsAndMathaiQuillenForms: superconnections, Quillen&#x27;s character forms and Mathai–Quillen forms<br/>no status label · awaiting-dependencies<br/>age: 0 days"]
+N1["#2297 SuperconnectionsAndMathaiQuillenForms: superconnections, Quillen's character forms and Mathai–Quillen forms<br/>no status label · awaiting-dependencies<br/>age: 0 days"]
 class N1 ageFresh;
 ```
 
