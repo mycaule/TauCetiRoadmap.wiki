@@ -25,32 +25,24 @@ These **14 open terminal PRs** in the dependency analysis have no outstanding de
 
 ## TODO: points for the human reviewers
 
-The latest AI review of each of your open PRs ends with a « For the human reviewers » section: points the automated review could not settle (sources it could not read, licences, unpublished or preprint sources, ownership overlaps, choices of scope). This list collects them: **35 points in 18 PRs**, from the reviews as of 15 November 2026. Tick a point once a human reviewer has looked at it; each PR links to the review the points come from.
+The latest AI review of each of your open PRs ends with a « For the human reviewers » section: points the automated review could not settle (sources it could not read, licences, unpublished or preprint sources, ownership overlaps, choices of scope). This list collects them: **33 points in 17 PRs**, from the reviews as of 15 November 2026. Tick a point once a human reviewer has looked at it; each PR links to the review the points come from.
 
 ### [#1058](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1058) GrothendieckTeichmuller: the profinite Grothendieck–Teichmüller group
 
-From the [review of 2026-11-15](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1058#issuecomment-6887680240).
+From the [review of 2026-11-15](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1058#issuecomment-6893258129).
 
-- [x] README:605–606 cites Grothendieck's unpublished working notes (Montpellier archive, folder 145, p. 35, grothendieck.umontpellier.fr) for a remark in 4.3. No target rests on them.
-- [ ] Not tested this round: wording and arrangement were compared on changed passages only, and there were none. Schneps 1997 holds the largest share of locators (17 README lines) and was not reopened.
+- [ ] Not tested this round: wording and arrangement were compared on changed passages only, and the change adds none. Schneps 1997 holds the largest share of locators (17 README lines) and was not reopened.
 
 ### [#1060](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1060) GrothendieckInfinityGroupoids: Grothendieck ∞-groupoids: globular theories, coherators and their models
 
-From the [review of 2026-11-15](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1060#issuecomment-6887723483).
+From the [review of 2026-11-15](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1060#issuecomment-6893261562).
 
-- [ ] Licence: `README.md:634–676` describes and cites the Apache-2.0 Lean development github.com/openai/math `lean/OAI/CategoryTheory/Globular/` (`Table n`, `GlobularTheory`, `IsCoherator`). This round did not fetch it, so `Suggested.lean`'s declarations were not compared with it.
+- [ ] Licence: `README.md:634–676` describes and cites the Apache-2.0 Lean development github.com/openai/math `lean/OAI/CategoryTheory/Globular/` (`Table n`, `GlobularTheory`, `IsCoherator`). It was not fetched, so `Suggested.lean`'s declarations were not compared with it.
 - [ ] Scope: the Research context section (`README.md:599–676`) rests partly on unrefereed preprints (OpenAI, 24 September 2026; Henry arXiv:1609.04622 and arXiv:1807.02627). `README.md:601` says nothing there is a target. The headline source, Ara 2013 (J. Pure Appl. Algebra), is refereed.
-
-### [#1061](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1061) LefschetzStructures: Lefschetz structures and algebraic operators on cohomology
-
-From the [review of 2026-11-15](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1061#issuecomment-6891691343).
-
-- [ ] Not tested: the largest share of the README's locators, 4 of 14, is Grothendieck's Montpellier fonds (folders 14 and 16; README lines 22, 228, 348, 378). No round has read them, so wording and arrangement were not checked against them.
-- [ ] Sources: the Montpellier fonds are unpublished manuscripts. They are the cited source for 1.2 (alongside Kleiman 1994, Theorem 4.1), for 1.3 (alongside Beilinson 2012, §2.3) and for one 0.1 Check. Every other cited source is a published, refereed text.
 
 ### [#1521](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1521) HomotopyTheoryOfCategories: basic localizers, test categories, direct categories, derivators and 2-groups
 
-From the [review of 2026-11-15](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1521#issuecomment-6888059367).
+From the [review of 2026-11-15](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1521#issuecomment-6893475744).
 
 - [ ] Licence: `bhk1983`, `brownspencer1976` and `joyalstreet1993` are recorded as `uncertified` in the manifest (paywalled). The README cites them by locator only, and no text was compared with them.
 
@@ -63,10 +55,10 @@ From the [review of 2026-11-15](https://github.com/TauCetiProject/TauCetiRoadmap
 
 ### [#1523](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1523) Pseudoline arrangements and oriented matroids
 
-From the [review of 2026-11-15](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1523#issuecomment-6887829431).
+From the [review of 2026-11-15](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1523#issuecomment-6893491867).
 
-- [x] **Licence.** README References lines 1790–1793 cite Grothendieck's unpublished manuscript (Montpellier fonds, folder 80, an image-only institutional scan) for 3.8 (b) and 3.8 (c). It is an unpublished source.
-- [ ] **Not tested.** No passage was compared with a source this round. BLSWZ (20 mentions) is paywalled, and neither this review nor the previous one compared its wording.
+- [ ] **Scope.** README 3.8 (b) and (c) (lines 823–851) now cite no source. Their only citation, deleted at 17f1025b, was Grothendieck's unpublished notes (Montpellier fonds, folder 80); I know of no refereed source stating them. They are not headlines of `Suggested.lean`.
+- [ ] **Not tested.** No passage was compared with a source this round. BLSWZ (20 mentions) is paywalled, and no review has compared its wording.
 
 ### [#1747](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1747) PCurvature: p-curvature, Cartier descent and rank-one algebraic solutions
 
@@ -83,37 +75,38 @@ From the [review of 2026-11-15](https://github.com/TauCetiProject/TauCetiRoadmap
 
 ### [#1926](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1926) LocallyPresentableCategories: locally presentable categories, Gabriel–Ulmer duality and algebraic theories
 
-From the [review of 2026-11-15](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1926#issuecomment-6887908380).
+From the [review of 2026-11-15](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1926#issuecomment-6893486651).
 
 - [ ] Not tested: Adámek–Rosický 1994 (paywalled, unread) carries 22 of 106 locator tokens, the second-largest share after Kelly's 40. Its theorem numbers in 1.1–1.5, 2.1, 3.2 and 3.5 rest on the author's citation, and the description asks a reader of the book to check them.
 
 ### [#1927](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1927) TotallyDistributiveTopoi: totally distributive topoi and the infinitary exactness of sets
 
-From the [review of 2026-11-15](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1927#issuecomment-6891587962).
+From the [review of 2026-11-15](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1927#issuecomment-6893492585).
 
-- [ ] Four targets have no literature locator and rest on the roadmap's own proofs: 2.3 (README 344), the first statement of 2.4 (369), 3.4 (494) and the general statement of 4.2 (595–597, "own argument"). Research context 666–669 says this of the first three.
+- [ ] Four targets have no literature locator and rest on the roadmap's own proofs: 2.3 (README 344), the first statement of 2.4 (369), 3.4 (494) and the general statement of 4.2 (595–597, "own argument"). The description's AI-assistance paragraph now says so of all four.
 - [ ] The question the roadmap answers is cited to a 1973 lecture recording on YouTube (README 653–658, 688–690). No target rests on it, and its licence status was not checked.
 
 ### [#1929](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1929) FiniteEquivalenceRelations: quotients by finite equivalence relations and their effectivity
 
-From the [review of 2026-11-15](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1929#issuecomment-6887950460).
+From the [review of 2026-11-15](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1929#issuecomment-6893995260).
 
-- [ ] Scope: no published source states `not_isEffectiveEquivalenceRelation_raicuArtin` or `raicuCocycle_not_mem_differenceIdeal` (README 3.2–3.3). README lines 476–478 call the example this roadmap's own and say it answers FGA III's question (fga3 lines 156–164). The proof is an unpublished rank computation, reproduced here at 173 primes.
-- [ ] Priority: kollar2012 lines 143–144 call Venken 1971 and Philippe 1973 closely related. Branch commit c2992349 described Venken 1971, Corollaire 3.1, as a non-effective relation on a 33-dimensional local artinian algebra; 7a81d5f3 dropped it as unchecked. Venken was not read.
-- [ ] README lines 799–803 report an unpublished exhaustive search. It was reproduced here only for `k[x]/(x³)` and `k[x,y]/m²` over `𝔽₂` and `𝔽₃`, and for `𝔽₂[x]/(x⁴)`.
+- [ ] Scope: no published source states `not_isEffectiveEquivalenceRelation_raicuArtin` or `raicuCocycle_not_mem_differenceIdeal`; README Scope and 3.2–3.3 now say so. The field-uniform rank argument (`52 > 51`) was recomputed here over `ℤ` (all elementary divisors `1` in degrees `≤ 5`).
+- [ ] Priority: kollar2012 lines 143–144 call Venken 1971 and Philippe 1973 closely related. An earlier branch commit (c2992349) described Venken 1971, Corollaire 3.1, as a non-effective relation on a 33-dimensional local artinian algebra; 7a81d5f3 dropped it as unchecked. Venken was not read.
+- [ ] README Research context reports an unpublished exhaustive search and concludes that the smallest length is at least 5 over `𝔽₂` and `𝔽₃`. Reproduced here over `𝔽₂` (lengths 3, 4) and over `𝔽₃` (lengths 3, 4; one `W` per isomorphism class at least): no non-effective example.
 
 ### [#1997](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1997) ClassifyingTopoi: classifying topoi of geometric theories
 
-From the [review of 2026-11-15](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1997#issuecomment-6887678278).
+From the [review of 2026-11-15](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1997#issuecomment-6893728765).
 
-- [ ] **Not tested.** Elephant has 15 of the README's 61 locators (tied largest) and Mac Lane–Moerdijk has 11. Neither text could be read, so the wording of 1.1–1.5, 2.1–2.3 and 3.2–3.4 was not compared with them.
-- [ ] **Scope.** The converse of 2.5 and 3.6 (a) are now stated only in the universe `max u₁ u₂ u`. Whether to plan the general statement, definability on every classifying site in every universe, is a choice of scope.
+- [ ] **Not tested.** Elephant has the largest share of the locators (15 of 55) and Mac Lane–Moerdijk 11; neither text could be read, so the wording of 1.1–1.5, 2.1–2.3 and 3.2–3.4 and the page ranges were not compared with them.
+- [ ] **Scope.** The route of 2.4 (the site of definable objects of a classifying site, `TauCetiRoadmap/ClassifyingTopoi/README.md` lines 771–792) is the roadmap's own argument; the cited sources prove definability only on the syntactic site. A specialist's reading is what the description asks for.
 
 ### [#2036](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2036) HomologicalStabilityOfGeneralLinearGroups: homological stability of general linear groups
 
-From the [review of 2026-11-15](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2036#issuecomment-6888559768).
+From the [review of 2026-11-15](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2036#issuecomment-6893677734).
 
-- [ ] Two passages rest on computations that the README labels "own computation", with no published source: - lines 664–672: `H¹(GL_n(𝔽₂); 𝔽₂ⁿ)` for `n ≤ 5`; - lines 724–728: `H_m(GL_n(ℤ/9); ℤ)` for `m ≤ 2`.
+- [ ] README lines 724–731: the values `H₁`, `H₂` of `GL_n(ℤ/9)` for `n ≤ 3` have no published source; the README gives a method, and this review recomputed its terms.
+- [ ] Licence: Dempwolff 1973 was read from the publisher's site (Cambridge Core), which served the PDF without a login; the sources service does not classify that host.
 
 ### [#2295](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2295) ProjectiveModulesOverPolynomialRings: Serre's problem and the Quillen–Suslin theorem
 
@@ -123,10 +116,10 @@ From the [review of 2026-11-15](https://github.com/TauCetiProject/TauCetiRoadmap
 
 ### [#2296](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2296) PosetHomotopyAndSubgroupComplexes: homotopy of posets, finite spaces and subgroup complexes
 
-From the [review of 2026-11-14](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2296#issuecomment-6871414272).
+From the [review of 2026-11-15](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2296#issuecomment-6894141532).
 
 - [ ] **Not tested.** `quillen1978` has the largest share of locators (13 of 39); its text and table of contents remain unavailable, so wording and arrangement were not compared with it.
-- [ ] **Licence.** `mccord1966` and, in the previous review, `barmak2011` were read on a third party's University of Edinburgh page, rather than an author or publisher page; redistribution permission remains unverified.
+- [ ] **Licence.** `mccord1966` and `barmak2011` were read, in earlier reviews, on a third party's University of Edinburgh page rather than an author or publisher page; redistribution permission remains unverified.
 - [ ] **Licence.** `diaz_ramos2023` (arXiv:2303.15613) is an unpublished preprint; `TauCetiRoadmap/PosetHomotopyAndSubgroupComplexes/README.md:940` labels it as such and no target rests on it.
 
 ### [#2297](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2297) SuperconnectionsAndMathaiQuillenForms: superconnections, Quillen's character forms and Mathai–Quillen forms
@@ -152,7 +145,7 @@ From the [review of 2026-11-15](https://github.com/TauCetiProject/TauCetiRoadmap
 - [ ] Licence: `Roth2008` was read from the NBER working-paper PDF, a host in no licence class of the sources service (its first page carries a © 2007 notice of the author), and `Roth1982` from the author's university page.
 - [ ] Licence: public formalisations of this subject exist (the Archive of Formal Proofs entry cited at `README.md:319`; Lean developments of Gale–Shapley on GitHub). They were not opened, so `Suggested.lean` was not compared with them.
 
-Reviews whose « For the human reviewers » section raises nothing: [#1059](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1059), [#1519](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1519), [#1520](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1520), [#1783](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1783), [#2337](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2337), [#2339](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2339).
+Reviews whose « For the human reviewers » section raises nothing: [#1059](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1059), [#1061](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1061), [#1519](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1519), [#1520](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1520), [#1783](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1783), [#2038](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2038), [#2337](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2337), [#2339](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2339).
 
 ## Reproduce or update this analysis
 
