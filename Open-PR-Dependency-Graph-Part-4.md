@@ -14,7 +14,7 @@ classDef ageRecent fill:#fef3c7,stroke:#d97706,color:#111827;
 classDef ageAging fill:#fed7aa,stroke:#ea580c,color:#111827;
 classDef ageOld fill:#fecaca,stroke:#dc2626,color:#111827;
 classDef more fill:#f3f4f6,stroke:#9ca3af,color:#374151;
-N1["#1059 EllipticPeriods: elliptic functions, periods and complex multiplication<br/>no status label · awaiting-dependencies<br/>age: 28 days"]
+N1["#1059 EllipticPeriods: elliptic functions, periods and complex multiplication<br/>ai-approved · awaiting-dependencies<br/>age: 28 days"]
 class N1 ageOld;
 N2["#913 Roadmap: modular curves, part II — uniformization, integral boundary and Hecke cohomology<br/>ai-approved · awaiting-dependencies<br/>age: 31 days"]
 class N2 ageOld;
@@ -22,7 +22,7 @@ N3["#848 Complex comparison, part II: coherent analytic sheaves, algebraization 
 class N3 ageOld;
 N4["#853 Algebraic moduli and representability for arithmetic geometry<br/>ai-approved · awaiting-dependencies<br/>age: 33 days"]
 class N4 ageOld;
-N5["#857 Crystalline cohomology, de Rham–Witt complexes and logarithmic structures<br/>ai-approved · awaiting-dependencies<br/>age: 32 days"]
+N5["#857 Crystalline cohomology, de Rham–Witt complexes and logarithmic structures<br/>ai-approved · awaiting-dependencies<br/>age: 33 days"]
 class N5 ageOld;
 N6["... (more levels)"]
 class N6 more;
@@ -60,11 +60,11 @@ classDef ageRecent fill:#fef3c7,stroke:#d97706,color:#111827;
 classDef ageAging fill:#fed7aa,stroke:#ea580c,color:#111827;
 classDef ageOld fill:#fecaca,stroke:#dc2626,color:#111827;
 classDef more fill:#f3f4f6,stroke:#9ca3af,color:#374151;
-N1["#1520 GrothendieckTopoi: Grothendieck topoi<br/>no status label · awaiting-dependencies<br/>age: 21 days"]
+N1["#1520 GrothendieckTopoi: Grothendieck topoi<br/>ai-approved · awaiting-dependencies<br/>age: 21 days"]
 class N1 ageAging;
 N2["#922 Roadmap: étale cohomology of diamonds and its four operations<br/>ai-approved · awaiting-dependencies<br/>age: 31 days"]
 class N2 ageOld;
-N3["#858 Continuous cohomology of profinite groups, part II: compact coefficients and arithmetic duality<br/>ai-approved · awaiting-dependencies<br/>age: 32 days"]
+N3["#858 Continuous cohomology of profinite groups, part II: compact coefficients and arithmetic duality<br/>ai-approved · awaiting-dependencies<br/>age: 33 days"]
 class N3 ageOld;
 N4["#849 Abelian schemes and arithmetic moduli (the Jacobian challenge, part II)<br/>ai-approved · awaiting-dependencies<br/>age: 33 days"]
 class N4 ageOld;
@@ -82,7 +82,7 @@ N10["... (+5 more)"]
 class N10 more;
 N11["#875 Classical analytic étale cohomology: the classical inputs to the étale cohomology of diamonds<br/>ai-approved · awaiting-dependencies<br/>age: 32 days"]
 class N11 ageOld;
-N12["#856 Arithmetic Galois representations and conductors<br/>ai-approved · awaiting-dependencies<br/>age: 32 days"]
+N12["#856 Arithmetic Galois representations and conductors<br/>ai-approved · awaiting-dependencies<br/>age: 33 days"]
 class N12 ageOld;
 N13["#1312 Roadmap: p-adic local Langlands for GL₂(ℚₚ)<br/>ai-approved · awaiting-dependencies<br/>age: 25 days"]
 class N13 ageOld;
@@ -90,9 +90,9 @@ N14["... (more levels)"]
 class N14 more;
 N15["... (+1 more)"]
 class N15 more;
-N16["#857 Crystalline cohomology, de Rham–Witt complexes and logarithmic structures<br/>ai-approved · awaiting-dependencies<br/>age: 32 days"]
+N16["#857 Crystalline cohomology, de Rham–Witt complexes and logarithmic structures<br/>ai-approved · awaiting-dependencies<br/>age: 33 days"]
 class N16 ageOld;
-N17["#868 Derived de Rham cohomology and the cotangent complex<br/>ai-approved · awaiting-dependencies<br/>age: 32 days"]
+N17["#868 Derived de Rham cohomology and the cotangent complex<br/>ai-approved · awaiting-dependencies<br/>age: 33 days"]
 class N17 ageOld;
 N18["... (more levels)"]
 class N18 more;
@@ -135,13 +135,13 @@ classDef ageRecent fill:#fef3c7,stroke:#d97706,color:#111827;
 classDef ageAging fill:#fed7aa,stroke:#ea580c,color:#111827;
 classDef ageOld fill:#fecaca,stroke:#dc2626,color:#111827;
 classDef more fill:#f3f4f6,stroke:#9ca3af,color:#374151;
-N1["#1927 TotallyDistributiveTopoi: totally distributive topoi and the infinitary exactness of sets<br/>no status label · awaiting-dependencies<br/>age: 7 days"]
+N1["#1927 TotallyDistributiveTopoi: totally distributive topoi and the infinitary exactness of sets<br/>ai-approved · awaiting-dependencies<br/>age: 7 days"]
 class N1 ageFresh;
-N2["#1520 GrothendieckTopoi: Grothendieck topoi<br/>no status label · awaiting-dependencies<br/>age: 21 days"]
+N2["#1520 GrothendieckTopoi: Grothendieck topoi<br/>ai-approved · awaiting-dependencies<br/>age: 21 days"]
 class N2 ageAging;
 N3["#922 Roadmap: étale cohomology of diamonds and its four operations<br/>ai-approved · awaiting-dependencies<br/>age: 31 days"]
 class N3 ageOld;
-N4["#858 Continuous cohomology of profinite groups, part II: compact coefficients and arithmetic duality<br/>ai-approved · awaiting-dependencies<br/>age: 32 days"]
+N4["#858 Continuous cohomology of profinite groups, part II: compact coefficients and arithmetic duality<br/>ai-approved · awaiting-dependencies<br/>age: 33 days"]
 class N4 ageOld;
 N5["#849 Abelian schemes and arithmetic moduli (the Jacobian challenge, part II)<br/>ai-approved · awaiting-dependencies<br/>age: 33 days"]
 class N5 ageOld;
@@ -155,11 +155,11 @@ N9["... (+5 more)"]
 class N9 more;
 N10["#875 Classical analytic étale cohomology: the classical inputs to the étale cohomology of diamonds<br/>ai-approved · awaiting-dependencies<br/>age: 32 days"]
 class N10 ageOld;
-N11["#856 Arithmetic Galois representations and conductors<br/>ai-approved · awaiting-dependencies<br/>age: 32 days"]
+N11["#856 Arithmetic Galois representations and conductors<br/>ai-approved · awaiting-dependencies<br/>age: 33 days"]
 class N11 ageOld;
 N12["... (more levels)"]
 class N12 more;
-N13["#857 Crystalline cohomology, de Rham–Witt complexes and logarithmic structures<br/>ai-approved · awaiting-dependencies<br/>age: 32 days"]
+N13["#857 Crystalline cohomology, de Rham–Witt complexes and logarithmic structures<br/>ai-approved · awaiting-dependencies<br/>age: 33 days"]
 class N13 ageOld;
 N14["... (more levels)"]
 class N14 more;
@@ -193,13 +193,13 @@ classDef ageRecent fill:#fef3c7,stroke:#d97706,color:#111827;
 classDef ageAging fill:#fed7aa,stroke:#ea580c,color:#111827;
 classDef ageOld fill:#fecaca,stroke:#dc2626,color:#111827;
 classDef more fill:#f3f4f6,stroke:#9ca3af,color:#374151;
-N1["#1997 ClassifyingTopoi: classifying topoi of geometric theories<br/>no status label · awaiting-dependencies<br/>age: 6 days"]
+N1["#1997 ClassifyingTopoi: classifying topoi of geometric theories<br/>awaiting-author · awaiting-dependencies<br/>age: 6 days"]
 class N1 ageFresh;
-N2["#1520 GrothendieckTopoi: Grothendieck topoi<br/>no status label · awaiting-dependencies<br/>age: 21 days"]
+N2["#1520 GrothendieckTopoi: Grothendieck topoi<br/>ai-approved · awaiting-dependencies<br/>age: 21 days"]
 class N2 ageAging;
 N3["#922 Roadmap: étale cohomology of diamonds and its four operations<br/>ai-approved · awaiting-dependencies<br/>age: 31 days"]
 class N3 ageOld;
-N4["#858 Continuous cohomology of profinite groups, part II: compact coefficients and arithmetic duality<br/>ai-approved · awaiting-dependencies<br/>age: 32 days"]
+N4["#858 Continuous cohomology of profinite groups, part II: compact coefficients and arithmetic duality<br/>ai-approved · awaiting-dependencies<br/>age: 33 days"]
 class N4 ageOld;
 N5["#849 Abelian schemes and arithmetic moduli (the Jacobian challenge, part II)<br/>ai-approved · awaiting-dependencies<br/>age: 33 days"]
 class N5 ageOld;
@@ -213,17 +213,17 @@ N9["... (+5 more)"]
 class N9 more;
 N10["#875 Classical analytic étale cohomology: the classical inputs to the étale cohomology of diamonds<br/>ai-approved · awaiting-dependencies<br/>age: 32 days"]
 class N10 ageOld;
-N11["#856 Arithmetic Galois representations and conductors<br/>ai-approved · awaiting-dependencies<br/>age: 32 days"]
+N11["#856 Arithmetic Galois representations and conductors<br/>ai-approved · awaiting-dependencies<br/>age: 33 days"]
 class N11 ageOld;
 N12["... (more levels)"]
 class N12 more;
-N13["#857 Crystalline cohomology, de Rham–Witt complexes and logarithmic structures<br/>ai-approved · awaiting-dependencies<br/>age: 32 days"]
+N13["#857 Crystalline cohomology, de Rham–Witt complexes and logarithmic structures<br/>ai-approved · awaiting-dependencies<br/>age: 33 days"]
 class N13 ageOld;
 N14["... (more levels)"]
 class N14 more;
 N15["... (+2 more)"]
 class N15 more;
-N16["#1926 LocallyPresentableCategories: locally presentable categories, Gabriel–Ulmer duality and algebraic theories<br/>no status label<br/>age: 7 days"]
+N16["#1926 LocallyPresentableCategories: locally presentable categories, Gabriel–Ulmer duality and algebraic theories<br/>ai-approved<br/>age: 7 days"]
 class N16 ageFresh;
 N1 --> N2
 N2 --> N3
@@ -266,7 +266,7 @@ N5["#853 Algebraic moduli and representability for arithmetic geometry<br/>ai-ap
 class N5 ageOld;
 N6["... (more levels)"]
 class N6 more;
-N7["#857 Crystalline cohomology, de Rham–Witt complexes and logarithmic structures<br/>ai-approved · awaiting-dependencies<br/>age: 32 days"]
+N7["#857 Crystalline cohomology, de Rham–Witt complexes and logarithmic structures<br/>ai-approved · awaiting-dependencies<br/>age: 33 days"]
 class N7 ageOld;
 N8["... (more levels)"]
 class N8 more;
