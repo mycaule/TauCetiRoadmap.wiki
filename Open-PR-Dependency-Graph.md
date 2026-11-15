@@ -4,20 +4,23 @@ The dependency diagrams are split into individual, compact graphs—one for each
 
 ## Terminal PRs to review first
 
-These **17 open terminal PRs** in the dependency analysis have no outstanding dependency arrows (their dependencies are complete or they have none). Rows in **bold** are your PRs. Depth is the minimum number of dependency edges from any of your PRs to the terminal PR, along paths that exclude merged PRs; your PRs have depth 0. `—` means no such unmerged path exists. Status reflects current GitHub labels, with **ai-approved** taking precedence over **awaiting-reviewer**. As of 2026-11-15 UTC.
+These **20 open terminal PRs** in the dependency analysis have no outstanding dependency arrows (their dependencies are complete or they have none). Rows in **bold** are your PRs. Depth is the minimum number of dependency edges from any of your PRs to the terminal PR, along paths that exclude merged PRs; your PRs have depth 0. `—` means no such unmerged path exists. Status reflects current GitHub labels, with **ai-approved** taking precedence over **awaiting-reviewer**. As of 2026-11-15 UTC.
 
 | PR | Title | Depth from your PRs | Status | Owner |
 |---|---|---:|---|---|
 | **[#1058](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1058)** | **GrothendieckTeichmuller: the profinite Grothendieck–Teichmüller group** | **0** | **no status label** | **You** |
 | **[#1060](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1060)** | **GrothendieckInfinityGroupoids: Grothendieck ∞-groupoids: globular theories, coherators and their models** | **0** | **no status label** | **You** |
 | **[#1523](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1523)** | **Pseudoline arrangements and oriented matroids** | **0** | **no status label** | **You** |
+| **[#1747](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1747)** | **PCurvature: p-curvature, Cartier descent and rank-one algebraic solutions** | **0** | **no status label · awaiting-dependencies** | **You** |
 | **[#1783](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1783)** | **GrothendieckUniverses: roadmap** | **0** | **ai-approved** | **You** |
 | **[#1926](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1926)** | **LocallyPresentableCategories: locally presentable categories, Gabriel–Ulmer duality and algebraic theories** | **0** | **no status label** | **You** |
 | **[#1929](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1929)** | **FiniteEquivalenceRelations: quotients by finite equivalence relations and their effectivity** | **0** | **no status label** | **You** |
 | **[#1997](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1997)** | **ClassifyingTopoi: classifying topoi of geometric theories** | **0** | **no status label · awaiting-dependencies** | **You** |
+| **[#2295](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2295)** | **ProjectiveModulesOverPolynomialRings: Serre's problem and the Quillen–Suslin theorem** | **0** | **ai-approved · awaiting-dependencies** | **You** |
 | **[#2297](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2297)** | **SuperconnectionsAndMathaiQuillenForms: superconnections, Quillen's character forms and Mathai–Quillen forms** | **0** | **ai-approved · awaiting-dependencies** | **You** |
+| **[#2298](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2298)** | **RationalHomotopyModels: Sullivan and Quillen models of rational homotopy types** | **0** | **ai-approved · awaiting-dependencies** | **You** |
 | **[#2337](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2337)** | **ToposTheoreticBridges: Morita equivalence of small categories, invariants of presheaf topoi, bridges between sites and between theories** | **0** | **no status label · awaiting-dependencies** | **You** |
-| **[#2339](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2339)** | **RibbonKnots: ribbon discs, ribbon concordance (Gordon's lemma, Agol's theorem), Lisca's theorem** | **0** | **no status label** | **You** |
+| **[#2339](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2339)** | **RibbonKnots: ribbon discs, ribbon concordance (Gordon's lemma, Agol's theorem), Lisca's theorem** | **0** | **no status label · awaiting-dependencies** | **You** |
 | **[#2346](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2346)** | **StableMatching: Gale–Shapley, deferred acceptance, Conway's lattice, McVitie–Wilson, Roth's incentive theorems** | **0** | **no status label** | **You** |
 | [#1212](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1212) | GeneralAlgebraicKTheory: general algebraic K-theory | 1 | ai-approved |  |
 | [#1495](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1495) | SieveMethodsAndPrimePatterns: roadmap | 1 | ai-approved |  |
@@ -34,7 +37,7 @@ The latest AI review of each of your open PRs ends with a « For the human revie
 
 From the [review of 2026-11-15](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1058#issuecomment-6887680240).
 
-- [ ] README:605–606 cites Grothendieck's unpublished working notes (Montpellier archive, folder 145, p. 35, grothendieck.umontpellier.fr) for a remark in 4.3. No target rests on them.
+- [x] README:605–606 cites Grothendieck's unpublished working notes (Montpellier archive, folder 145, p. 35, grothendieck.umontpellier.fr) for a remark in 4.3. No target rests on them. *Done: the citation was removed in 4de95756.*
 - [ ] Not tested this round: wording and arrangement were compared on changed passages only, and there were none. Schneps 1997 holds the largest share of locators (17 README lines) and was not reopened.
 
 ### [#1060](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1060) GrothendieckInfinityGroupoids: Grothendieck ∞-groupoids: globular theories, coherators and their models
@@ -61,7 +64,7 @@ From the [review of 2026-11-15](https://github.com/TauCetiProject/TauCetiRoadmap
 
 From the [review of 2026-11-15](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1523#issuecomment-6887829431).
 
-- [ ] **Licence.** README References lines 1790–1793 cite Grothendieck's unpublished manuscript (Montpellier fonds, folder 80, an image-only institutional scan) for 3.8 (b) and 3.8 (c). It is an unpublished source.
+- [x] **Licence.** README References lines 1790–1793 cite Grothendieck's unpublished manuscript (Montpellier fonds, folder 80, an image-only institutional scan) for 3.8 (b) and 3.8 (c). It is an unpublished source. *Done: the citation was removed in 17f1025b.*
 - [ ] **Not tested.** No passage was compared with a source this round. BLSWZ (20 mentions) is paywalled, and neither this review nor the previous one compared its wording.
 
 ### [#1747](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1747) PCurvature: p-curvature, Cartier descent and rank-one algebraic solutions
@@ -69,13 +72,13 @@ From the [review of 2026-11-15](https://github.com/TauCetiProject/TauCetiRoadmap
 From the [review of 2026-11-15](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1747#issuecomment-6888581499).
 
 - [ ] Licence: Fürnsinn–Pannier, arXiv:2510.00892, is a preprint; `TauCetiRoadmap/PCurvature/README.md` lines 603 and 664–666 cite its Theorems for Kronecker's theorem and the effective form of Honda's theorem, beside published sources.
-- [ ] Scope: `TauCetiRoadmap/PCurvature/README.md` lines 744–748 cite Grothendieck's unpublished notes (Montpellier fonds, folder 93) in *Research context* only; no target rests on them.
+- [x] Scope: `TauCetiRoadmap/PCurvature/README.md` lines 744–748 cite Grothendieck's unpublished notes (Montpellier fonds, folder 93) in *Research context* only; no target rests on them. *Done: the citation was removed in 85511397.*
 
 ### [#1783](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1783) GrothendieckUniverses: roadmap
 
 From the [review of 2026-11-15](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1783#issuecomment-6887823802).
 
-- [ ] **Licence.** README lines 324–328 and 385–390 cite four unpublished Bourbaki typescripts (Archives Henri Poincaré, rédactions n° 301, 307, 307 bis, 453) for historical context. No target or locator rests on them.
+- [x] **Licence.** README lines 324–328 and 385–390 cite four unpublished Bourbaki typescripts (Archives Henri Poincaré, rédactions n° 301, 307, 307 bis, 453) for historical context. No target or locator rests on them. *Done: the citation was removed in 3b04c379.*
 
 ### [#1926](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1926) LocallyPresentableCategories: locally presentable categories, Gabriel–Ulmer duality and algebraic theories
 
@@ -179,9 +182,9 @@ For example, [#1930](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1930)
 
 | Page | PRs (depth) |
 |---|---|
-| [Part 1](Open-PR-Dependency-Graph-Part-1) | [#1058](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1058) (depth 0), [#1060](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1060) (depth 0), [#1523](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1523) (depth 0), [#1783](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1783) (depth 0), [#1926](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1926) (depth 0) |
-| [Part 2](Open-PR-Dependency-Graph-Part-2) | [#1929](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1929) (depth 0), [#1997](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1997) (depth 0), [#2297](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2297) (depth 0), [#2337](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2337) (depth 0), [#2339](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2339) (depth 0) |
-| [Part 3](Open-PR-Dependency-Graph-Part-3) | [#2346](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2346) (depth 0), [#1521](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1521) (depth 1), [#2036](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2036) (depth 6), [#1747](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1747) (depth 7), [#2298](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2298) (depth 7) |
-| [Part 4](Open-PR-Dependency-Graph-Part-4) | [#1522](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1522) (depth 11), [#1059](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1059) (depth 13), [#1520](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1520) (depth 14), [#1927](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1927) (depth 15), [#1061](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1061) (depth 16) |
-| [Part 5](Open-PR-Dependency-Graph-Part-5) | [#1782](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1782) (depth 17), [#1519](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1519) (depth 19), [#2038](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2038) (depth 21), [#2295](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2295) (depth 23), [#2296](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2296) (depth 24) |
+| [Part 1](Open-PR-Dependency-Graph-Part-1) | [#1058](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1058) (depth 0), [#1060](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1060) (depth 0), [#1523](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1523) (depth 0), [#1747](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1747) (depth 0), [#1783](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1783) (depth 0) |
+| [Part 2](Open-PR-Dependency-Graph-Part-2) | [#1926](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1926) (depth 0), [#1929](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1929) (depth 0), [#1997](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1997) (depth 0), [#2295](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2295) (depth 0), [#2297](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2297) (depth 0) |
+| [Part 3](Open-PR-Dependency-Graph-Part-3) | [#2298](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2298) (depth 0), [#2337](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2337) (depth 0), [#2339](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2339) (depth 0), [#2346](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2346) (depth 0), [#1521](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1521) (depth 1) |
+| [Part 4](Open-PR-Dependency-Graph-Part-4) | [#2036](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2036) (depth 6), [#1522](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1522) (depth 11), [#1059](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1059) (depth 13), [#1520](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1520) (depth 14), [#1927](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1927) (depth 15) |
+| [Part 5](Open-PR-Dependency-Graph-Part-5) | [#1061](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1061) (depth 16), [#1782](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1782) (depth 17), [#1519](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1519) (depth 19), [#2038](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2038) (depth 21), [#2296](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2296) (depth 24) |
 | [Part 6](Open-PR-Dependency-Graph-Part-6) | [#2037](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2037) (depth 30), [#1930](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1930) (depth 34) |
