@@ -6,7 +6,7 @@ Comparison of open roadmap PRs with [AxiomMath/Stacks](https://github.com/AxiomM
 
 ## My open PRs
 
-Covered by Stacks: 8 of my 27 open PRs. The other 19 (knots, matching, theta invariants, superconnections, rational homotopy, posets, stratified spaces, locally convex duality, pseudolines, elliptic periods, ∞-groupoids, homotopy theory of categories, locally presentable categories, totally distributive topoi, quadratic forms, cyclic homology, homological stability, Quillen–Suslin, topos-theoretic bridges) have no counterpart in its file names.
+Covered by Stacks: 9 of my 27 open PRs. The other 18 (knots, matching, theta invariants, superconnections, rational homotopy, posets, stratified spaces, locally convex duality, pseudolines, elliptic periods, ∞-groupoids, homotopy theory of categories, locally presentable categories, totally distributive topoi, quadratic forms, cyclic homology, homological stability, topos-theoretic bridges) have no counterpart in its file names.
 
 | PR | Roadmap | Overlap | Stacks (files) | What overlaps, and what the roadmap adds |
 |---|---|---|---|---|
@@ -18,6 +18,7 @@ Covered by Stacks: 8 of my 27 open PRs. The other 19 (knots, matching, theta inv
 | [#1058](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1058) | GrothendieckTeichmuller | Weak (supplier level) | [`AlgebraicGeometry/FundamentalGroup/`](https://github.com/AxiomMath/Stacks/tree/main/StacksFrontier/AlgebraicGeometry/FundamentalGroup) (457) | Étale fundamental groups and Galois categories, which the roadmap consumes; nothing on the Grothendieck–Teichmüller group. |
 | [#1783](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1783) | GrothendieckUniverses | Weak | [`SetTheory/`](https://github.com/AxiomMath/Stacks/tree/main/StacksFrontier/SetTheory) (8) | Von Neumann hierarchy, reflection and cofinality (Stacks *Set Theory*), but no Grothendieck universe or inaccessible stage V_κ as such. |
 | [#1997](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1997) | ClassifyingTopoi | Weak (supplier level) | [`CategoryTheory/Sites/Topos`](https://github.com/AxiomMath/Stacks/tree/main/StacksFrontier/CategoryTheory/Sites/Topos) (64) | Topoi and their morphisms only; no geometric theories or classifying topoi. |
+| [#2295](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2295) | ProjectiveModulesOverPolynomialRings | Weak (supplier level) | [`RingTheory/MilnorPatching`](https://github.com/AxiomMath/Stacks/tree/main/StacksFrontier/RingTheory/MilnorPatching) (2)<br>[`Algebra/Module/StablyFree`](https://github.com/AxiomMath/Stacks/tree/main/StacksFrontier/Algebra/Module) | Kaplansky's theorem, stably free modules, Milnor patching of projective modules; no Quillen patching, Horrocks or Quillen–Suslin. |
 
 ## Open PRs of kim-em, CBirkbeck, tauceti-ai-for-science, roed-math and bjbraams
 
