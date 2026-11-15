@@ -78,8 +78,8 @@ classDef ageRecent fill:#fef3c7,stroke:#d97706,color:#111827;
 classDef ageAging fill:#fed7aa,stroke:#ea580c,color:#111827;
 classDef ageOld fill:#fecaca,stroke:#dc2626,color:#111827;
 classDef more fill:#f3f4f6,stroke:#9ca3af,color:#374151;
-N1["#1926 LocallyPresentableCategories: locally presentable categories, Gabriel–Ulmer duality and algebraic theories<br/>ai-approved<br/>age: 7 days"]
-class N1 ageFresh;
+N1["#1926 LocallyPresentableCategories: locally presentable categories, Gabriel–Ulmer duality and algebraic theories<br/>ai-approved<br/>age: 8 days"]
+class N1 ageRecent;
 ```
 
 PR links: [#1926](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1926)

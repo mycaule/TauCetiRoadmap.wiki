@@ -4,7 +4,7 @@ The dependency diagrams are split into individual, compact graphs—one for each
 
 ## Terminal PRs to review first
 
-These **14 open terminal PRs** in the dependency analysis have no outstanding dependency arrows (their dependencies are complete or they have none). Rows in **bold** are your PRs. Depth is the minimum number of dependency edges from any of your PRs to the terminal PR, along paths that exclude merged PRs; your PRs have depth 0. `—` means no such unmerged path exists. Status reflects current GitHub labels, with **ai-approved** taking precedence over **awaiting-reviewer**. As of 2026-11-15 UTC.
+These **13 open terminal PRs** in the dependency analysis have no outstanding dependency arrows (their dependencies are complete or they have none). Rows in **bold** are your PRs. Depth is the minimum number of dependency edges from any of your PRs to the terminal PR, along paths that exclude merged PRs; your PRs have depth 0. `—` means no such unmerged path exists. Status reflects current GitHub labels, with **ai-approved** taking precedence over **awaiting-reviewer**. As of 2026-11-15 UTC.
 
 | PR | Title | Depth from your PRs | Status | Owner |
 |---|---|---:|---|---|
@@ -14,9 +14,8 @@ These **14 open terminal PRs** in the dependency analysis have no outstanding de
 | **[#1783](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1783)** | **GrothendieckUniverses: Grothendieck universes, the inaccessible stages V_κ and the universe axiom** | **0** | **ai-approved** | **You** |
 | **[#1926](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1926)** | **LocallyPresentableCategories: locally presentable categories, Gabriel–Ulmer duality and algebraic theories** | **0** | **ai-approved** | **You** |
 | **[#1929](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1929)** | **FiniteEquivalenceRelations: quotients by finite equivalence relations and their effectivity** | **0** | **ai-approved** | **You** |
-| **[#2295](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2295)** | **ProjectiveModulesOverPolynomialRings: Serre's problem and the Quillen–Suslin theorem** | **0** | **no status label · awaiting-dependencies** | **You** |
-| **[#2297](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2297)** | **SuperconnectionsAndMathaiQuillenForms: superconnections, Quillen's character forms and Mathai–Quillen forms** | **0** | **no status label · awaiting-dependencies** | **You** |
-| **[#2346](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2346)** | **StableMatching: Gale–Shapley, deferred acceptance, Conway's lattice, McVitie–Wilson, Roth's incentive theorems** | **0** | **no status label** | **You** |
+| **[#2297](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2297)** | **SuperconnectionsAndMathaiQuillenForms: superconnections, Quillen's character forms and Mathai–Quillen forms** | **0** | **ai-approved · awaiting-dependencies** | **You** |
+| **[#2346](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2346)** | **StableMatching: Gale–Shapley, deferred acceptance, Conway's lattice, McVitie–Wilson, Roth's incentive theorems** | **0** | **ai-approved** | **You** |
 | [#1212](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1212) | GeneralAlgebraicKTheory: general algebraic K-theory | 1 | ai-approved |  |
 | [#1495](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1495) | SieveMethodsAndPrimePatterns: roadmap | 1 | ai-approved |  |
 | [#940](https://github.com/TauCetiProject/TauCetiRoadmap/pull/940) | PadicPeriodRings: p-adic period rings foundation roadmap | 2 | ai-approved |  |
@@ -25,7 +24,7 @@ These **14 open terminal PRs** in the dependency analysis have no outstanding de
 
 ## TODO: points for the human reviewers
 
-The latest AI review of each of your open PRs ends with a « For the human reviewers » section: points the automated review could not settle (sources it could not read, licences, unpublished or preprint sources, ownership overlaps, choices of scope). This list collects them: **33 points in 17 PRs**, from the reviews as of 15 November 2026. Tick a point once a human reviewer has looked at it; each PR links to the review the points come from.
+The latest AI review of each of your open PRs ends with a « For the human reviewers » section: points the automated review could not settle (sources it could not read, licences, unpublished or preprint sources, ownership overlaps, choices of scope). This list collects them: **34 points in 18 PRs**, from the reviews as of 15 November 2026. Tick a point once a human reviewer has looked at it; each PR links to the review the points come from.
 
 ### [#1058](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1058) GrothendieckTeichmuller: the profinite Grothendieck–Teichmüller group
 
@@ -96,27 +95,33 @@ From the [review of 2026-11-15](https://github.com/TauCetiProject/TauCetiRoadmap
 
 ### [#1997](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1997) ClassifyingTopoi: classifying topoi of geometric theories
 
-From the [review of 2026-11-15](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1997#issuecomment-6893728765).
+From the [review of 2026-11-15](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1997#issuecomment-6896595831).
 
-- [ ] **Not tested.** Elephant has the largest share of the locators (15 of 55) and Mac Lane–Moerdijk 11; neither text could be read, so the wording of 1.1–1.5, 2.1–2.3 and 3.2–3.4 and the page ranges were not compared with them.
-- [ ] **Scope.** The route of 2.4 (the site of definable objects of a classifying site, `TauCetiRoadmap/ClassifyingTopoi/README.md` lines 771–792) is the roadmap's own argument; the cited sources prove definability only on the syntactic site. A specialist's reading is what the description asks for.
+- [ ] **Not tested.** Elephant has the largest share of the locators (15 of 55) and Mac Lane–Moerdijk has 11. Neither text could be read, so the wording of 1.1–1.5, 2.1–2.3 and 3.2–3.4 and the page ranges were not compared with them.
+- [ ] **Scope.** The route of 2.4 through the site of definable objects of a classifying site (`TauCetiRoadmap/ClassifyingTopoi/README.md` lines 772–793) is the roadmap's own argument. The cited sources prove definability only on the syntactic site. The description asks for a specialist's reading.
 
 ### [#2036](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2036) HomologicalStabilityOfGeneralLinearGroups: homological stability of general linear groups
 
-From the [review of 2026-11-15](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2036#issuecomment-6893677734).
+From the [review of 2026-11-15](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2036#issuecomment-6897182462).
 
-- [ ] README lines 724–731: the values `H₁`, `H₂` of `GL_n(ℤ/9)` for `n ≤ 3` have no published source; the README gives a method, and this review recomputed its terms.
+- [ ] README lines 724–731: the values `H₁`, `H₂` of `GL_n(ℤ/9)` for `n ≤ 3` have no published source; the README gives a method, and an earlier review recomputed its terms.
 - [ ] Licence: Dempwolff 1973 was read from the publisher's site (Cambridge Core), which served the PDF without a login; the sources service does not classify that host.
+
+### [#2037](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2037) CyclicHomologyLieHomologyAndQuasiFreeAlgebras: cyclic homology, Lie algebra homology of matrices and quasi-free algebras
+
+From the [review of 2026-11-15](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2037#issuecomment-6898801773).
+
+- [ ] SmoothRepresentationsOfLocalGroups on main (README lines 81–83) assigns left xst rings and the abelian category of their firm modules to this roadmap's 5.4. This README's Out of scope (lines 112–116) excludes them. SR cites no section here.
 
 ### [#2295](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2295) ProjectiveModulesOverPolynomialRings: Serre's problem and the Quillen–Suslin theorem
 
-From the [review of 2026-11-15](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2295#issuecomment-6892452317).
+From the [review of 2026-11-15](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2295#issuecomment-6895309139).
 
-- [ ] **Licence.** Quillen1976 lines 22–27: the GDZ scan carries terms restricting reproduction; the README and this report give locators and restatements only.
+- [ ] **Licence.** Quillen1976 lines 22–27: the GDZ scan carries terms that restrict reproduction. The README and this report give only locators and restatements.
 
 ### [#2296](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2296) PosetHomotopyAndSubgroupComplexes: homotopy of posets, finite spaces and subgroup complexes
 
-From the [review of 2026-11-15](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2296#issuecomment-6894141532).
+From the [review of 2026-11-15](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2296#issuecomment-6896928120).
 
 - [ ] **Not tested.** `quillen1978` has the largest share of locators (13 of 39); its text and table of contents remain unavailable, so wording and arrangement were not compared with it.
 - [ ] **Licence.** `mccord1966` and `barmak2011` were read, in earlier reviews, on a third party's University of Edinburgh page rather than an author or publisher page; redistribution permission remains unverified.
@@ -124,11 +129,11 @@ From the [review of 2026-11-15](https://github.com/TauCetiProject/TauCetiRoadmap
 
 ### [#2297](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2297) SuperconnectionsAndMathaiQuillenForms: superconnections, Quillen's character forms and Mathai–Quillen forms
 
-From the [review of 2026-11-15](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2297#issuecomment-6891966280).
+From the [review of 2026-11-15](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2297#issuecomment-6896089250).
 
-- [ ] **Not tested.** BGV1992 (18 locators) and Quillen1988 could not be read. The BGV §9.1 locators at README.md:820–825 and the Quillen 1988 locators at README.md:1062 and 1113–1115 are unchecked against the texts.
+- [ ] **Not tested.** BGV1992 (18 locators) and Quillen1988 could not be read. So the BGV §9.1 locators at README.md:820–825 and the Quillen 1988 locators at README.md:1062 and 1113–1115 are not checked against the texts.
 - [ ] **Licence.** The description lists Berline–Getzler–Vergne Ch. 9 under "Read in open copies", as "page images of the author's own printed copy of the 1992 edition". `packages/SuperconnectionsAndMathaiQuillenForms/sources.toml` records BGV1992 as uncertified (paywalled).
-- [ ] **Licence.** README.md cites Knuth (arXiv:math/9503234) and Harvey–Lawson (arXiv:math/9407216); `packages/SuperconnectionsAndMathaiQuillenForms/sources.toml` has no entry for either.
+- [ ] **Licence.** README.md cites Knuth (arXiv:math/9503234; lines 615–620) and Harvey–Lawson (arXiv:math/9407216; lines 1199–1202). `packages/SuperconnectionsAndMathaiQuillenForms/sources.toml` has no entry for either.
 
 ### [#2298](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2298) RationalHomotopyModels: Sullivan and Quillen models of rational homotopy types
 
@@ -139,11 +144,11 @@ From the [review of 2026-11-15](https://github.com/TauCetiProject/TauCetiRoadmap
 
 ### [#2346](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2346) StableMatching: Gale–Shapley, deferred acceptance, Conway's lattice, McVitie–Wilson, Roth's incentive theorems
 
-From the [review of 2026-11-15](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2346#issuecomment-6892948735).
+From the [review of 2026-11-15](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2346#issuecomment-6896307641).
 
-- [ ] Scope: the main source is a survey (Roth 2008); the headline results are from 1962–1982 (Amer. Math. Monthly, BIT, Math. Oper. Res.); `metadata.toml` gives `math.CO`; `README.md:302` names no downstream consumer.
-- [ ] Licence: `Roth2008` was read from the NBER working-paper PDF, a host in no licence class of the sources service (its first page carries a © 2007 notice of the author), and `Roth1982` from the author's university page.
-- [ ] Licence: public formalisations of this subject exist (the Archive of Formal Proofs entry cited at `README.md:319`; Lean developments of Gale–Shapley on GitHub). They were not opened, so `Suggested.lean` was not compared with them.
+- [ ] Scope: the main source is a survey (Roth 2008), and the headline results date from 1962–1982 (Amer. Math. Monthly, BIT, Math. Oper. Res.). `metadata.toml` gives `math.CO`, and `README.md:304` names no downstream consumer.
+- [ ] Licence: `Roth2008` was read from the NBER working-paper PDF, fetched under the licence class `institutional` (its first page carries the author's © 2007 notice), and from the revised copy on the author's Stanford page. `Roth1982` was read from the author's university page.
+- [ ] Licence: public formalisations of this subject exist: the Archive of Formal Proofs entry cited at `README.md:321`, and Lean developments of Gale–Shapley on GitHub. They were not opened, so `Suggested.lean` was not compared with them.
 
 Reviews whose « For the human reviewers » section raises nothing: [#1059](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1059), [#1061](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1061), [#1519](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1519), [#1520](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1520), [#1783](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1783), [#2038](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2038), [#2337](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2337), [#2339](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2339).
 
@@ -190,8 +195,8 @@ For example, [#1930](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1930)
 | Page | PRs (depth) |
 |---|---|
 | [Part 1](Open-PR-Dependency-Graph-Part-1) | [#1058](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1058) (depth 0), [#1060](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1060) (depth 0), [#1523](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1523) (depth 0), [#1783](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1783) (depth 0), [#1926](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1926) (depth 0) |
-| [Part 2](Open-PR-Dependency-Graph-Part-2) | [#1929](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1929) (depth 0), [#2295](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2295) (depth 0), [#2297](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2297) (depth 0), [#2346](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2346) (depth 0), [#1521](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1521) (depth 1) |
-| [Part 3](Open-PR-Dependency-Graph-Part-3) | [#2036](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2036) (depth 5), [#1747](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1747) (depth 6), [#2298](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2298) (depth 6), [#1522](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1522) (depth 10), [#2339](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2339) (depth 10) |
-| [Part 4](Open-PR-Dependency-Graph-Part-4) | [#1059](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1059) (depth 12), [#1520](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1520) (depth 13), [#1927](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1927) (depth 14), [#1997](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1997) (depth 14), [#1061](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1061) (depth 15) |
-| [Part 5](Open-PR-Dependency-Graph-Part-5) | [#2337](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2337) (depth 15), [#1782](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1782) (depth 16), [#1519](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1519) (depth 18), [#2038](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2038) (depth 20), [#2296](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2296) (depth 23) |
+| [Part 2](Open-PR-Dependency-Graph-Part-2) | [#1929](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1929) (depth 0), [#2297](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2297) (depth 0), [#2346](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2346) (depth 0), [#1521](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1521) (depth 1), [#2036](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2036) (depth 5) |
+| [Part 3](Open-PR-Dependency-Graph-Part-3) | [#1747](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1747) (depth 6), [#2298](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2298) (depth 6), [#1522](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1522) (depth 10), [#2339](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2339) (depth 10), [#1059](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1059) (depth 12) |
+| [Part 4](Open-PR-Dependency-Graph-Part-4) | [#1520](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1520) (depth 13), [#1927](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1927) (depth 14), [#1997](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1997) (depth 14), [#1061](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1061) (depth 15), [#2337](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2337) (depth 15) |
+| [Part 5](Open-PR-Dependency-Graph-Part-5) | [#1782](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1782) (depth 16), [#1519](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1519) (depth 18), [#2295](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2295) (depth 19), [#2038](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2038) (depth 20), [#2296](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2296) (depth 23) |
 | [Part 6](Open-PR-Dependency-Graph-Part-6) | [#2037](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2037) (depth 29), [#1930](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1930) (depth 33) |

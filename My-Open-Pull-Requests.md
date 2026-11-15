@@ -37,16 +37,16 @@ See the [dependency graph](Open-PR-Dependency-Graph) for the PR dependencies and
 
 ## Open PRs by contributor
 
-Counts of currently open pull requests by author, sorted by descending count, as of 2026-11-15. 513 open pull requests in all.
+Counts of currently open pull requests by author, sorted by descending count, as of 2026-11-15. 531 open pull requests in all.
 
 | Contributor | Open PRs |
 |---|---:|
-| [CBirkbeck](https://github.com/CBirkbeck) | 315 |
+| [CBirkbeck](https://github.com/CBirkbeck) | 316 |
+| [tauceti-ai-for-science](https://github.com/tauceti-ai-for-science) | 51 |
 | [kim-em](https://github.com/kim-em) | 42 |
-| [tauceti-ai-for-science](https://github.com/tauceti-ai-for-science) | 35 |
 | [mycaule](https://github.com/mycaule) | 27 |
 | [roed-math](https://github.com/roed-math) | 21 |
-| [bjbraams](https://github.com/bjbraams) | 14 |
+| [bjbraams](https://github.com/bjbraams) | 15 |
 | [0stellensatz](https://github.com/0stellensatz) | 7 |
 | [cameronfreer](https://github.com/cameronfreer) | 6 |
 | [bernalde](https://github.com/bernalde) | 5 |
