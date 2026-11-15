@@ -11,7 +11,7 @@ These **14 open terminal PRs** in the dependency analysis have no outstanding de
 | **[#1058](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1058)** | **GrothendieckTeichmuller: the profinite Grothendieck–Teichmüller group** | **0** | **ai-approved** | **You** |
 | **[#1060](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1060)** | **GrothendieckInfinityGroupoids: Grothendieck ∞-groupoids: globular theories, coherators and their models** | **0** | **ai-approved** | **You** |
 | **[#1523](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1523)** | **Pseudoline arrangements and oriented matroids** | **0** | **ai-approved** | **You** |
-| **[#1783](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1783)** | **GrothendieckUniverses: Grothendieck universes, the inaccessible stages V_κ and the universe axiom** | **0** | **no status label** | **You** |
+| **[#1783](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1783)** | **GrothendieckUniverses: Grothendieck universes, the inaccessible stages V_κ and the universe axiom** | **0** | **ai-approved** | **You** |
 | **[#1926](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1926)** | **LocallyPresentableCategories: locally presentable categories, Gabriel–Ulmer duality and algebraic theories** | **0** | **ai-approved** | **You** |
 | **[#1929](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1929)** | **FiniteEquivalenceRelations: quotients by finite equivalence relations and their effectivity** | **0** | **ai-approved** | **You** |
 | **[#2295](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2295)** | **ProjectiveModulesOverPolynomialRings: Serre's problem and the Quillen–Suslin theorem** | **0** | **no status label · awaiting-dependencies** | **You** |

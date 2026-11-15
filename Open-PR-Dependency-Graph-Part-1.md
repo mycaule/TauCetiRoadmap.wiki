@@ -62,7 +62,7 @@ classDef ageRecent fill:#fef3c7,stroke:#d97706,color:#111827;
 classDef ageAging fill:#fed7aa,stroke:#ea580c,color:#111827;
 classDef ageOld fill:#fecaca,stroke:#dc2626,color:#111827;
 classDef more fill:#f3f4f6,stroke:#9ca3af,color:#374151;
-N1["#1783 GrothendieckUniverses: Grothendieck universes, the inaccessible stages V_κ and the universe axiom<br/>no status label<br/>age: 14 days"]
+N1["#1783 GrothendieckUniverses: Grothendieck universes, the inaccessible stages V_κ and the universe axiom<br/>ai-approved<br/>age: 14 days"]
 class N1 ageRecent;
 ```
 

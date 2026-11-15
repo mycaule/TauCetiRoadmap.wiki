@@ -254,7 +254,7 @@ classDef ageRecent fill:#fef3c7,stroke:#d97706,color:#111827;
 classDef ageAging fill:#fed7aa,stroke:#ea580c,color:#111827;
 classDef ageOld fill:#fecaca,stroke:#dc2626,color:#111827;
 classDef more fill:#f3f4f6,stroke:#9ca3af,color:#374151;
-N1["#1061 LefschetzStructures: Lefschetz structures and algebraic operators on cohomology<br/>no status label · awaiting-dependencies<br/>age: 28 days"]
+N1["#1061 LefschetzStructures: Lefschetz structures and algebraic operators on cohomology<br/>awaiting-author · awaiting-dependencies<br/>age: 28 days"]
 class N1 ageOld;
 N2["#929 Roadmap: Deligne weights, purity and the Weil bounds<br/>ai-approved · awaiting-dependencies<br/>age: 31 days"]
 class N2 ageOld;

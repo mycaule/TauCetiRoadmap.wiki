@@ -101,7 +101,7 @@ N10["#1312 Roadmap: p-adic local Langlands for GL₂(ℚₚ)<br/>ai-approved · 
 class N10 ageOld;
 N11["#940 PadicPeriodRings: p-adic period rings foundation roadmap<br/>ai-approved<br/>age: 31 days"]
 class N11 ageOld;
-N12["#1307 Roadmap: noncommutative and equivariant Iwasawa theory<br/>ai-approved · awaiting-dependencies<br/>age: 25 days"]
+N12["#1307 Roadmap: noncommutative and equivariant Iwasawa theory<br/>ai-approved · awaiting-dependencies<br/>age: 26 days"]
 class N12 ageOld;
 N13["... (more levels)"]
 class N13 more;
@@ -179,7 +179,7 @@ classDef ageRecent fill:#fef3c7,stroke:#d97706,color:#111827;
 classDef ageAging fill:#fed7aa,stroke:#ea580c,color:#111827;
 classDef ageOld fill:#fecaca,stroke:#dc2626,color:#111827;
 classDef more fill:#f3f4f6,stroke:#9ca3af,color:#374151;
-N1["#1519 StratifiedSpacesAndTameTopology: stratified spaces, tubular data and tame topology<br/>no status label · awaiting-dependencies<br/>age: 21 days"]
+N1["#1519 StratifiedSpacesAndTameTopology: stratified spaces, tubular data and tame topology<br/>awaiting-author · awaiting-dependencies<br/>age: 21 days"]
 class N1 ageAging;
 N2["#933 Roadmap: complex Shimura varieties and canonical models<br/>ai-approved · awaiting-dependencies<br/>age: 31 days"]
 class N2 ageOld;

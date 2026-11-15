@@ -33,3 +33,47 @@ See the [dependency graph](Open-PR-Dependency-Graph) for the PR dependencies and
 25. [#1060 — GrothendieckInfinityGroupoids: Grothendieck ∞-groupoids: globular theories, coherators and their models](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1060)
 26. [#1059 — EllipticPeriods: elliptic functions, periods and complex multiplication](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1059)
 27. [#1058 — GrothendieckTeichmuller: the profinite Grothendieck–Teichmüller group](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1058)
+
+
+## Open PRs by contributor
+
+Counts of currently open pull requests by author, sorted by descending count, as of 2026-11-15. 513 open pull requests in all.
+
+| Contributor | Open PRs |
+|---|---:|
+| [CBirkbeck](https://github.com/CBirkbeck) | 315 |
+| [kim-em](https://github.com/kim-em) | 42 |
+| [tauceti-ai-for-science](https://github.com/tauceti-ai-for-science) | 35 |
+| [mycaule](https://github.com/mycaule) | 27 |
+| [roed-math](https://github.com/roed-math) | 21 |
+| [bjbraams](https://github.com/bjbraams) | 14 |
+| [0stellensatz](https://github.com/0stellensatz) | 7 |
+| [cameronfreer](https://github.com/cameronfreer) | 6 |
+| [bernalde](https://github.com/bernalde) | 5 |
+| [emberian](https://github.com/emberian) | 5 |
+| [mccorvie](https://github.com/mccorvie) | 3 |
+| [Paul-Lez](https://github.com/Paul-Lez) | 3 |
+| [hwilliams2718](https://github.com/hwilliams2718) | 2 |
+| [JakobScholbach](https://github.com/JakobScholbach) | 2 |
+| [lecopivo](https://github.com/lecopivo) | 2 |
+| [Robertboy18](https://github.com/Robertboy18) | 2 |
+| [weiscadence](https://github.com/weiscadence) | 2 |
+| [yuma-mizuno](https://github.com/yuma-mizuno) | 2 |
+| [abderrahim-lectures](https://github.com/abderrahim-lectures) | 1 |
+| [bwangpj](https://github.com/bwangpj) | 1 |
+| [desargues-math](https://github.com/desargues-math) | 1 |
+| [elorist](https://github.com/elorist) | 1 |
+| [emilyriehl](https://github.com/emilyriehl) | 1 |
+| [frederic-mahe-bot](https://github.com/frederic-mahe-bot) | 1 |
+| [gersh](https://github.com/gersh) | 1 |
+| [idontgetoutmuch](https://github.com/idontgetoutmuch) | 1 |
+| [jayyswan](https://github.com/jayyswan) | 1 |
+| [KevorkianPhilippe](https://github.com/KevorkianPhilippe) | 1 |
+| [ocramz](https://github.com/ocramz) | 1 |
+| [ouboub](https://github.com/ouboub) | 1 |
+| [RoktimMascharak](https://github.com/RoktimMascharak) | 1 |
+| [sthubbar](https://github.com/sthubbar) | 1 |
+| [t4v1](https://github.com/t4v1) | 1 |
+| [tdupu](https://github.com/tdupu) | 1 |
+| [vincentqb](https://github.com/vincentqb) | 1 |
+| [WilliamCoram](https://github.com/WilliamCoram) | 1 |
