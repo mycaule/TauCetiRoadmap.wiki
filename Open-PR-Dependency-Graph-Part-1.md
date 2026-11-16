@@ -14,7 +14,7 @@ classDef ageRecent fill:#fef3c7,stroke:#d97706,color:#111827;
 classDef ageAging fill:#fed7aa,stroke:#ea580c,color:#111827;
 classDef ageOld fill:#fecaca,stroke:#dc2626,color:#111827;
 classDef more fill:#f3f4f6,stroke:#9ca3af,color:#374151;
-N1["#1058 GrothendieckTeichmuller: the profinite Grothendieck–Teichmüller group<br/>no status label<br/>age: 29 days"]
+N1["#1058 GrothendieckTeichmuller: the profinite Grothendieck–Teichmüller group<br/>ai-approved<br/>age: 30 days"]
 class N1 ageOld;
 ```
 
@@ -30,7 +30,7 @@ classDef ageRecent fill:#fef3c7,stroke:#d97706,color:#111827;
 classDef ageAging fill:#fed7aa,stroke:#ea580c,color:#111827;
 classDef ageOld fill:#fecaca,stroke:#dc2626,color:#111827;
 classDef more fill:#f3f4f6,stroke:#9ca3af,color:#374151;
-N1["#1060 GrothendieckInfinityGroupoids: Grothendieck ∞-groupoids: globular theories, coherators and their models<br/>ai-approved<br/>age: 29 days"]
+N1["#1060 GrothendieckInfinityGroupoids: Grothendieck ∞-groupoids: globular theories, coherators and their models<br/>ai-approved<br/>age: 30 days"]
 class N1 ageOld;
 ```
 
@@ -46,8 +46,8 @@ classDef ageRecent fill:#fef3c7,stroke:#d97706,color:#111827;
 classDef ageAging fill:#fed7aa,stroke:#ea580c,color:#111827;
 classDef ageOld fill:#fecaca,stroke:#dc2626,color:#111827;
 classDef more fill:#f3f4f6,stroke:#9ca3af,color:#374151;
-N1["#1523 Pseudoline arrangements and oriented matroids<br/>ai-approved<br/>age: 21 days"]
-class N1 ageAging;
+N1["#1523 Pseudoline arrangements and oriented matroids<br/>ai-approved<br/>age: 22 days"]
+class N1 ageOld;
 ```
 
 PR links: [#1523](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1523)
@@ -62,7 +62,7 @@ classDef ageRecent fill:#fef3c7,stroke:#d97706,color:#111827;
 classDef ageAging fill:#fed7aa,stroke:#ea580c,color:#111827;
 classDef ageOld fill:#fecaca,stroke:#dc2626,color:#111827;
 classDef more fill:#f3f4f6,stroke:#9ca3af,color:#374151;
-N1["#1783 GrothendieckUniverses: Grothendieck universes, the inaccessible stages V_κ and the universe axiom<br/>no status label<br/>age: 15 days"]
+N1["#1783 GrothendieckUniverses: Grothendieck universes, the inaccessible stages V_κ and the universe axiom<br/>ai-approved<br/>age: 16 days"]
 class N1 ageAging;
 ```
 
@@ -78,7 +78,7 @@ classDef ageRecent fill:#fef3c7,stroke:#d97706,color:#111827;
 classDef ageAging fill:#fed7aa,stroke:#ea580c,color:#111827;
 classDef ageOld fill:#fecaca,stroke:#dc2626,color:#111827;
 classDef more fill:#f3f4f6,stroke:#9ca3af,color:#374151;
-N1["#1926 LocallyPresentableCategories: locally presentable categories, Gabriel–Ulmer duality and algebraic theories<br/>ai-approved<br/>age: 8 days"]
+N1["#1926 LocallyPresentableCategories: locally presentable categories, Gabriel–Ulmer duality and algebraic theories<br/>ai-approved<br/>age: 9 days"]
 class N1 ageRecent;
 ```
 
