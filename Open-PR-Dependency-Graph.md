@@ -4,33 +4,34 @@ The dependency diagrams are split into individual, compact graphs—one for each
 
 ## Terminal PRs to review first
 
-These **13 open terminal PRs** in the dependency analysis have no outstanding dependency arrows (their dependencies are complete or they have none). Rows in **bold** are your PRs. Depth is the minimum number of dependency edges from any of your PRs to the terminal PR, along paths that exclude merged PRs; your PRs have depth 0. `—` means no such unmerged path exists. Status reflects current GitHub labels, with **ai-approved** taking precedence over **awaiting-reviewer**. As of 2026-11-15 UTC.
+These **13 open terminal PRs** in the dependency analysis have no outstanding dependency arrows (their dependencies are complete or they have none). Rows in **bold** are your PRs. Depth is the minimum number of dependency edges from any of your PRs to the terminal PR, along paths that exclude merged PRs; your PRs have depth 0. `—` means no such unmerged path exists. Status reflects current GitHub labels, with **ai-approved** taking precedence over **awaiting-reviewer**. As of 2026-11-16 UTC.
 
 | PR | Title | Depth from your PRs | Status | Owner |
 |---|---|---:|---|---|
-| **[#1058](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1058)** | **GrothendieckTeichmuller: the profinite Grothendieck–Teichmüller group** | **0** | **ai-approved** | **You** |
+| **[#1058](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1058)** | **GrothendieckTeichmuller: the profinite Grothendieck–Teichmüller group** | **0** | **no status label** | **You** |
 | **[#1060](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1060)** | **GrothendieckInfinityGroupoids: Grothendieck ∞-groupoids: globular theories, coherators and their models** | **0** | **ai-approved** | **You** |
 | **[#1523](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1523)** | **Pseudoline arrangements and oriented matroids** | **0** | **ai-approved** | **You** |
-| **[#1783](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1783)** | **GrothendieckUniverses: Grothendieck universes, the inaccessible stages V_κ and the universe axiom** | **0** | **ai-approved** | **You** |
+| **[#1783](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1783)** | **GrothendieckUniverses: Grothendieck universes, the inaccessible stages V_κ and the universe axiom** | **0** | **no status label** | **You** |
 | **[#1926](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1926)** | **LocallyPresentableCategories: locally presentable categories, Gabriel–Ulmer duality and algebraic theories** | **0** | **ai-approved** | **You** |
-| **[#1929](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1929)** | **FiniteEquivalenceRelations: quotients by finite equivalence relations and their effectivity** | **0** | **ai-approved** | **You** |
+| **[#1929](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1929)** | **FiniteEquivalenceRelations: quotients by finite equivalence relations and their effectivity** | **0** | **no status label** | **You** |
 | **[#2297](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2297)** | **SuperconnectionsAndMathaiQuillenForms: superconnections, Quillen's character forms and Mathai–Quillen forms** | **0** | **ai-approved · awaiting-dependencies** | **You** |
-| **[#2346](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2346)** | **StableMatching: Gale–Shapley, deferred acceptance, Conway's lattice, McVitie–Wilson, Roth's incentive theorems** | **0** | **ai-approved** | **You** |
+| **[#2298](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2298)** | **RationalHomotopyModels: Sullivan and Quillen models of rational homotopy types** | **0** | **no status label** | **You** |
+| **[#2346](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2346)** | **StableMatching: Gale–Shapley, deferred acceptance, Conway's lattice, McVitie–Wilson, Roth's incentive theorems** | **0** | **no status label** | **You** |
+| [#1056](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1056) | Formal connections, opers and Drinfeld–Sokolov geometry | 1 | ai-approved |  |
 | [#1212](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1212) | GeneralAlgebraicKTheory: general algebraic K-theory | 1 | ai-approved |  |
-| [#1495](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1495) | SieveMethodsAndPrimePatterns: roadmap | 1 | ai-approved |  |
-| [#940](https://github.com/TauCetiProject/TauCetiRoadmap/pull/940) | PadicPeriodRings: p-adic period rings foundation roadmap | 2 | ai-approved |  |
-| [#1689](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1689) | Roadmap: integral Hecke algebras and Galois determinants | 2 | ai-approved |  |
 | [#1314](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1314) | Roadmap: Habiro cyclotomic completions | 3 | ai-approved |  |
+| [#1309](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1309) | Roadmap: Coleman power series | 4 | ai-approved |  |
 
 ## TODO: points for the human reviewers
 
-The latest AI review of each of your open PRs ends with a « For the human reviewers » section: points the automated review could not settle (sources it could not read, licences, unpublished or preprint sources, ownership overlaps, choices of scope). This list collects them: **34 points in 18 PRs**, from the reviews as of 15 November 2026. Tick a point once a human reviewer has looked at it; each PR links to the review the points come from.
+The latest AI review of each of your open PRs ends with a « For the human reviewers » section: points the automated review could not settle (sources it could not read, licences, unpublished or preprint sources, ownership overlaps, choices of scope). This list collects them: **51 points in 21 PRs**, from the reviews as of 16 November 2026. Tick a point once a human reviewer has looked at it; each PR links to the review the points come from.
 
 ### [#1058](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1058) GrothendieckTeichmuller: the profinite Grothendieck–Teichmüller group
 
-From the [review of 2026-11-15](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1058#issuecomment-6893258129).
+From the [review of 2026-11-15](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1058#issuecomment-6903239831).
 
-- [ ] Not tested this round: wording and arrangement were compared on changed passages only, and the change adds none. Schneps 1997 holds the largest share of locators (17 README lines) and was not reopened.
+- [ ] Licence: README §Provenance and References name AxiomMath, *The Stacks Project in Lean*, at commit c496df0, under the Apache 2.0 licence (the Stacks Project text itself is under the GFDL). `Suggested.lean` declares nothing on the étale fundamental group or Galois categories, the topics of the cited directory.
+- [ ] Not tested this round: wording and arrangement were compared on changed passages only. Schneps 1997 holds the largest share of locators (17 README lines) and was not reopened.
 
 ### [#1060](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1060) GrothendieckInfinityGroupoids: Grothendieck ∞-groupoids: globular theories, coherators and their models
 
@@ -39,18 +40,34 @@ From the [review of 2026-11-15](https://github.com/TauCetiProject/TauCetiRoadmap
 - [ ] Licence: `README.md:634–676` describes and cites the Apache-2.0 Lean development github.com/openai/math `lean/OAI/CategoryTheory/Globular/` (`Table n`, `GlobularTheory`, `IsCoherator`). It was not fetched, so `Suggested.lean`'s declarations were not compared with it.
 - [ ] Scope: the Research context section (`README.md:599–676`) rests partly on unrefereed preprints (OpenAI, 24 September 2026; Henry arXiv:1609.04622 and arXiv:1807.02627). `README.md:601` says nothing there is a target. The headline source, Ara 2013 (J. Pure Appl. Algebra), is refereed.
 
+### [#1061](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1061) LefschetzStructures: Lefschetz structures and algebraic operators on cohomology
+
+From the [review of 2026-11-15](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1061#issuecomment-6903320888).
+
+- [ ] **Licence.** README 560–586 cites AxiomMath Stacks (`c496df0`) and Weil (`27cdb20`). Both are Apache-2.0 (Stacks README; Weil `LICENSE`), AI-written, and recorded by their READMEs as not reviewed by humans. The description says their maintainers have not been contacted. `Suggested.lean` states Layer 0–1 linear algebra, which no file name or tag in the cited directories covers.
+
+### [#1520](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1520) GrothendieckTopoi: Grothendieck topoi
+
+From the [review of 2026-11-15](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1520#issuecomment-6903150263).
+
+- [ ] Licence: README line 1633 names AxiomMath, *The Stacks Project in Lean* (Apache 2.0 at c496df0). `Suggested.lean` line 356, `GeometricMorphism.IsEmbedding`, matches its `Subtopos/Embedding.lean` line 37, `MorphismOfTopoi.IsEmbedding`, up to field and namespace names.
+- [ ] Coordination: the description says AxiomMath's maintainers "have not been contacted about this roadmap". The project README (*Porting existing work*) asks an independent development of the same mathematics to cite the existing work and coordinate where possible.
+
 ### [#1521](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1521) HomotopyTheoryOfCategories: basic localizers, test categories, direct categories, derivators and 2-groups
 
-From the [review of 2026-11-15](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1521#issuecomment-6893475744).
+From the [review of 2026-11-15](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1521#issuecomment-6903488562).
 
-- [ ] Licence: `bhk1983`, `brownspencer1976` and `joyalstreet1993` are recorded as `uncertified` in the manifest (paywalled). The README cites them by locator only, and no text was compared with them.
+- [ ] Licence: the manifest records `bhk1983`, `brownspencer1976` and `joyalstreet1993` as `uncertified` (paywalled). The README cites them by locator only, and no text was compared with them.
+- [ ] Licence: LeanPool's `NOTICE` lists FactorizationSystems among MIT originals ("Copyright (c) 2024 ivankobe"). Its `Examples.lean` header at f8b9b72 says "Released under Apache 2.0" with copyright 2026 Ivan Kobe. Nothing from LeanPool is adapted in `Suggested.lean`.
 
 ### [#1522](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1522) GroupSchemesOverABase: group schemes over a base
 
-From the [review of 2026-11-15](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1522#issuecomment-6892166236).
+From the [review of 2026-11-16](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1522#issuecomment-6903617050).
 
-- [ ] **Ownership.** PurityForFlatCohomology (open, a825987) line 208 says diagonalizable groups, multiplicative type and tori over an arbitrary base are "owned here" (§§7.12a–7.12e, lines 2591–2892); this README lines 41–48 owns the same. The edit is in that pull request.
-- [ ] **Ownership.** HeightsRationalPointsAndObstructions (open) §3.8e, line 1559, proves the Picard groups of a split reductive group over a field itself (as read in the previous review; heading resolved again); 6.2 here (line 1207) owns them. The edit is in that pull request.
+- [ ] **Licence.** `README.md` lines 1479–1503 and 1554–1558 cite AxiomMath/Stacks (Apache-2.0 at c496df0). `Suggested.lean` is unchanged; its 4.5 statements differ from that repository's in name and binders (`exists_reduced_subgroup` adds `LocallyOfFiniteType` and `Smooth`).
+- [ ] **Coordination.** `README.md` line 1486 says "adaptation is agreed with its maintainers first"; the description's `## Provenance` now records that the maintainers "have not been contacted about this roadmap".
+- [ ] **Ownership.** PurityForFlatCohomology (open, a825987) line 208 says diagonalizable groups, multiplicative type and tori over an arbitrary base are "owned here" (§§7.12a–7.12e, line 2215); this README lines 41–48 owns the same. The edit is in that pull request.
+- [ ] **Ownership.** HeightsRationalPointsAndObstructions (open, ece41e2) §3.8e owns the Picard group of a connected linear group over an algebraically closed field; 6.2 here (line 1207) owns the Picard groups over a field. The edit is in that pull request.
 
 ### [#1523](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1523) Pseudoline arrangements and oriented matroids
 
@@ -61,10 +78,12 @@ From the [review of 2026-11-15](https://github.com/TauCetiProject/TauCetiRoadmap
 
 ### [#1747](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1747) PCurvature: p-curvature, Cartier descent and rank-one algebraic solutions
 
-From the [review of 2026-11-15](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1747#issuecomment-6892192725).
+From the [review of 2026-11-16](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1747#issuecomment-6903632487).
 
-- [ ] Licence: Fürnsinn–Pannier is cited as *Math. Comp.* (2026), doi:10.1090/mcom/4258, with arXiv:2510.00892v3 for the theorem numbers (`TauCetiRoadmap/PCurvature/README.md` lines 783–786), in *Research context* only; the journal version was not read.
-- [ ] Scope: the README (lines 725–727) states that Theorem 1.3 of Fürnsinn–Pannier fails for a free factor `c`, a correction that no published source makes; the witness is computed in the table above.
+- [ ] Licence: `TauCetiRoadmap/PCurvature/README.md` lines 741–747 name AxiomMath, *The Stacks Project in Lean* (Apache-2.0 `LICENSE` at the root) as material that may be adapted by agreement with its maintainers; the description says they have not been contacted.
+- [ ] Licence: no declaration of `Suggested.lean` was compared with that repository; the file predates the citation and, by the previous review's file-name search, the repository has no file on its objects.
+- [ ] Licence: Fürnsinn–Pannier is cited as *Math. Comp.* (2026), doi:10.1090/mcom/4258, with arXiv:2510.00892v3 for the theorem numbers (`TauCetiRoadmap/PCurvature/README.md` lines 803–806), in *Research context* only; the journal version was not read.
+- [ ] Scope: the README (lines 725–727) states that Theorem 1.3 of Fürnsinn–Pannier fails for a free factor `c`, a correction that no published source makes; the witness is in the table of the review of 3fad9f2.
 
 ### [#1782](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1782) LocallyConvexDuality: barrelled, bornological and (DF)-spaces, Mackey duality and nuclear spaces
 
@@ -87,18 +106,28 @@ From the [review of 2026-11-15](https://github.com/TauCetiProject/TauCetiRoadmap
 
 ### [#1929](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1929) FiniteEquivalenceRelations: quotients by finite equivalence relations and their effectivity
 
-From the [review of 2026-11-15](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1929#issuecomment-6893995260).
+From the [review of 2026-11-15](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1929#issuecomment-6903230458).
 
-- [ ] Scope: no published source states `not_isEffectiveEquivalenceRelation_raicuArtin` or `raicuCocycle_not_mem_differenceIdeal`; README Scope and 3.2–3.3 now say so. The field-uniform rank argument (`52 > 51`) was recomputed here over `ℤ` (all elementary divisors `1` in degrees `≤ 5`).
-- [ ] Priority: kollar2012 lines 143–144 call Venken 1971 and Philippe 1973 closely related. An earlier branch commit (c2992349) described Venken 1971, Corollaire 3.1, as a non-effective relation on a 33-dimensional local artinian algebra; 7a81d5f3 dropped it as unchecked. Venken was not read.
-- [ ] README Research context reports an unpublished exhaustive search and concludes that the smallest length is at least 5 over `𝔽₂` and `𝔽₃`. Reproduced here over `𝔽₂` (lengths 3, 4) and over `𝔽₃` (lengths 3, 4; one `W` per isomorphism class at least): no non-effective example.
+- [ ] Scope: no published source states `not_isEffectiveEquivalenceRelation_raicuArtin` or `raicuCocycle_not_mem_differenceIdeal`, and README Scope and 3.2–3.3 say so. The previous review recomputed the field-uniform rank argument (`52 > 51`) over `ℤ`.
+- [ ] Priority: kollar2012 lines 143–144 call Venken 1971 and Philippe 1973 closely related. An earlier branch commit (c2992349) described a non-effective relation in Venken 1971, Corollaire 3.1; 7a81d5f3 dropped it as unchecked. Venken was not read.
+- [ ] README Research context reports an unpublished exhaustive search and concludes that the smallest length is at least 5 over `𝔽₂` and `𝔽₃`. The previous review reproduced the search over `𝔽₂` and `𝔽₃` for lengths 3 and 4.
+- [ ] Licence: README lines 831–855 map targets to AxiomMath, *The Stacks Project in Lean* (Apache 2.0 per `LICENSE` at c496df0; its `StacksFrontier` tier is AI-written per that repository's README line 14). The description says its maintainers have not been contacted. Nothing is adapted into `Suggested.lean`.
+
+### [#1930](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1930) QuadraticFormsOverABase: quadratic forms over a base
+
+From the [review of 2026-11-16](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1930#issuecomment-6903816278).
+
+- [ ] **Licence:** the new section cites LeanPool, whose root `LICENSE` at `f8b9b72` is Apache-2.0. `HasseMinkowski` files carry Apache-2.0 headers. `RankCriteria.lean` and `HilbertSymbol/Existence.lean` say they are derived from mariainesdff/HassePrinciple (Apache-2.0). No `Suggested.lean` declaration shares a name or statement with them.
+- [ ] **Licence:** the card `LeanPool/projects/composition-algebras-over-rings.yaml` (R01) records `license: Apache-2.0`, `provenance: AI` and the source repository skipgaribaldi/CompositionAlgebras-lean. Its names (`IsGPRNonsingular`, `baseChangeOfProjective`) differ from those in `Suggested.lean`.
+- [ ] **Coordination:** the description says that LeanPool's maintainers have not been contacted. `README.md:1018` says adaptation is agreed with them first. Nothing is adapted.
 
 ### [#1997](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1997) ClassifyingTopoi: classifying topoi of geometric theories
 
-From the [review of 2026-11-15](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1997#issuecomment-6896595831).
+From the [review of 2026-11-16](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1997#issuecomment-6903847139).
 
-- [ ] **Not tested.** Elephant has the largest share of the locators (15 of 55) and Mac Lane–Moerdijk has 11. Neither text could be read, so the wording of 1.1–1.5, 2.1–2.3 and 3.2–3.4 and the page ranges were not compared with them.
-- [ ] **Scope.** The route of 2.4 through the site of definable objects of a classifying site (`TauCetiRoadmap/ClassifyingTopoi/README.md` lines 772–793) is the roadmap's own argument. The cited sources prove definability only on the syntactic site. The description asks for a specialist's reading.
+- [ ] **Not tested.** Elephant has the largest share of the locators (15 of 58) and Mac Lane–Moerdijk has 11. Neither text could be read, so the wording of 1.1–1.5, 2.1–2.3 and 3.2–3.4 and the page ranges were not compared with them.
+- [ ] **Scope.** The route of 2.4 through the site of definable objects of a classifying site (`TauCetiRoadmap/ClassifyingTopoi/README.md` lines 772–793) is the roadmap's own argument. The cited sources prove definability only on the syntactic site.
+- [ ] **Licence.** README 1406–1424 maps two AI-written Lean repositories: AxiomMath Stacks (Apache-2.0, its README) and LeanPool (Apache-2.0 in its file headers; README 1460–1462 states no licence). Nothing in `Suggested.lean` is adapted from either.
 
 ### [#2036](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2036) HomologicalStabilityOfGeneralLinearGroups: homological stability of general linear groups
 
@@ -109,15 +138,16 @@ From the [review of 2026-11-15](https://github.com/TauCetiProject/TauCetiRoadmap
 
 ### [#2037](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2037) CyclicHomologyLieHomologyAndQuasiFreeAlgebras: cyclic homology, Lie algebra homology of matrices and quasi-free algebras
 
-From the [review of 2026-11-15](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2037#issuecomment-6898801773).
+From the [review of 2026-11-16](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2037#issuecomment-6903959798).
 
-- [ ] SmoothRepresentationsOfLocalGroups on main (README lines 81–83) assigns left xst rings and the abelian category of their firm modules to this roadmap's 5.4. This README's Out of scope (lines 112–116) excludes them. SR cites no section here.
+- [ ] SmoothRepresentationsOfLocalGroups on main (README lines 81–83) assigns left xst rings and the abelian category of their firm modules to this roadmap. This README's Out of scope (lines 112–116) excludes them. SmoothRepresentationsOfLocalGroups cites no section here.
 
 ### [#2295](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2295) ProjectiveModulesOverPolynomialRings: Serre's problem and the Quillen–Suslin theorem
 
-From the [review of 2026-11-15](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2295#issuecomment-6895309139).
+From the [review of 2026-11-15](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2295#issuecomment-6903480265).
 
 - [ ] **Licence.** Quillen1976 lines 22–27: the GDZ scan carries terms that restrict reproduction. The README and this report give only locators and restatements.
+- [ ] **Licence.** README:812–832 and References cite AxiomMath/Stacks `c496df0` (Apache-2.0; its README says StacksFrontier is AI-written and not human-reviewed). `Suggested.lean:157` `monicSubmonoid` matches that repository's `StacksFrontier/RingTheory/Polynomial/MonicLocalization.lean` in name and statement (`CommRing` here, `CommSemiring` there).
 
 ### [#2296](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2296) PosetHomotopyAndSubgroupComplexes: homotopy of posets, finite spaces and subgroup complexes
 
@@ -137,20 +167,22 @@ From the [review of 2026-11-15](https://github.com/TauCetiProject/TauCetiRoadmap
 
 ### [#2298](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2298) RationalHomotopyModels: Sullivan and Quillen models of rational homotopy types
 
-From the [review of 2026-11-15](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2298#issuecomment-6892434809).
+From the [review of 2026-11-16](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2298#issuecomment-6903979342).
 
 - [ ] **Not tested.** FHT2001 and DGMS1975 are uncertified, and Quillen 1969 and Bousfield–Gugenheim 1976 have no open text here. The comparisons for Layers 5–7 used only Hess2007, Morgan1978, Sullivan1977 and the Félix–Halperin survey.
-- [ ] **Licence.** The description names apellis/dg-lean (Apache-2.0, with `DG.IsFormal`, `DG.IsFreeGradedCommAlgebra`) and rootkiller6788/mini-algebraic-topology (no licence file) and says nothing in `Suggested.lean` is taken from them. This review did not open either repository.
+- [ ] **Licence.** apellis/dg-lean's README states Apache-2.0. `DG/Algebra/Commutative.lean`, `DG/Positive/FreeFormality.lean` and `DG/Positive/Formality.lean` carry no per-file header. rootkiller6788/mini-algebraic-topology was not opened. The description says nothing in `Suggested.lean` comes from either repository.
+- [ ] **Licence.** LeanPool's README (`f8b9b72`) states Apache-2.0 or MIT per project, and `LeanPool/WhiteheadTheorem/Basic.lean` has an Apache 2.0 header. The README section says it is not a dependency, and the description says its maintainers have not been contacted.
 
 ### [#2346](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2346) StableMatching: Gale–Shapley, deferred acceptance, Conway's lattice, McVitie–Wilson, Roth's incentive theorems
 
-From the [review of 2026-11-15](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2346#issuecomment-6896307641).
+From the [review of 2026-11-16](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2346#issuecomment-6903974829).
 
 - [ ] Scope: the main source is a survey (Roth 2008), and the headline results date from 1962–1982 (Amer. Math. Monthly, BIT, Math. Oper. Res.). `metadata.toml` gives `math.CO`, and `README.md:304` names no downstream consumer.
-- [ ] Licence: `Roth2008` was read from the NBER working-paper PDF, fetched under the licence class `institutional` (its first page carries the author's © 2007 notice), and from the revised copy on the author's Stanford page. `Roth1982` was read from the author's university page.
-- [ ] Licence: public formalisations of this subject exist: the Archive of Formal Proofs entry cited at `README.md:321`, and Lean developments of Gale–Shapley on GitHub. They were not opened, so `Suggested.lean` was not compared with them.
+- [ ] Licence: `Roth2008` was read from the NBER working-paper PDF (licence class `institutional`; its first page carries the author's © 2007 notice) and from the revised copy on the author's Stanford page. `Roth1982` was read from the author's university page.
+- [ ] Licence: lean-pool `Galvin/GaleShapley.lean` at `f8b9b72` is Apache-2.0, and its project card says `provenance: AI`. It declares `Galvin.IsStable` and `Galvin.exists_isStable`, the same short names as `Suggested.lean:70, 135`. The binders and statements differ (`E : M → W → Prop`, ranks `M → W → ℕ`).
+- [ ] Licence: the Archive of Formal Proofs entry (`README.md:312, 334`) and the other GitHub Lean developments of Gale–Shapley were not opened, so `Suggested.lean` was not compared with them.
 
-Reviews whose « For the human reviewers » section raises nothing: [#1059](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1059), [#1061](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1061), [#1519](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1519), [#1520](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1520), [#1783](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1783), [#2038](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2038), [#2337](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2337), [#2339](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2339).
+Reviews whose « For the human reviewers » section raises nothing: [#1059](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1059), [#1519](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1519), [#1783](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1783), [#2038](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2038), [#2337](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2337), [#2339](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2339).
 
 ## Reproduce or update this analysis
 
@@ -184,19 +216,19 @@ Refresh counts and labels rather than copying stale values from this page. Publi
 
 The individual graphs are ordered by ascending tree depth: the maximum number of edges on a non-repeating path from that root through unmerged PRs in the full dependency graph. Each diagram displays at most four levels and excludes merged PRs; displayed depth is calculated before applying the diagram limits.
 
-For example, [#1930](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1930) has depth 33: its longest chain of unmerged dependencies runs through 34 PRs, from #1930 to [#940](https://github.com/TauCetiProject/TauCetiRoadmap/pull/940). The compact diagram shows only its first four levels.
+For example, [#1930](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1930) has depth 31: its longest chain of unmerged dependencies runs through 32 PRs, from #1930 to [#1212](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1212). The compact diagram shows only its first four levels.
 
 <details><summary>The full chain</summary>
 
-[#1930](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1930) → [#1707](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1707) → [#1474](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1474) → [#2284](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2284) → [#1487](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1487) → [#1406](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1406) → [#1018](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1018) → [#1020](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1020) → [#1007](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1007) → [#1006](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1006) → [#1235](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1235) → [#1230](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1230) → [#1209](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1209) → [#1205](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1205) → [#1062](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1062) → [#1002](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1002) → [#1504](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1504) → [#1040](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1040) → [#931](https://github.com/TauCetiProject/TauCetiRoadmap/pull/931) → [#925](https://github.com/TauCetiProject/TauCetiRoadmap/pull/925) → [#924](https://github.com/TauCetiProject/TauCetiRoadmap/pull/924) → [#929](https://github.com/TauCetiProject/TauCetiRoadmap/pull/929) → [#913](https://github.com/TauCetiProject/TauCetiRoadmap/pull/913) → [#1225](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1225) → [#852](https://github.com/TauCetiProject/TauCetiRoadmap/pull/852) → [#879](https://github.com/TauCetiProject/TauCetiRoadmap/pull/879) → [#858](https://github.com/TauCetiProject/TauCetiRoadmap/pull/858) → [#856](https://github.com/TauCetiProject/TauCetiRoadmap/pull/856) → [#849](https://github.com/TauCetiProject/TauCetiRoadmap/pull/849) → [#848](https://github.com/TauCetiProject/TauCetiRoadmap/pull/848) → [#853](https://github.com/TauCetiProject/TauCetiRoadmap/pull/853) → [#857](https://github.com/TauCetiProject/TauCetiRoadmap/pull/857) → [#868](https://github.com/TauCetiProject/TauCetiRoadmap/pull/868) → [#940](https://github.com/TauCetiProject/TauCetiRoadmap/pull/940)
+[#1930](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1930) → [#1707](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1707) → [#1474](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1474) → [#2284](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2284) → [#1487](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1487) → [#1406](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1406) → [#1018](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1018) → [#1020](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1020) → [#1007](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1007) → [#1006](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1006) → [#1235](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1235) → [#1230](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1230) → [#1209](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1209) → [#1205](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1205) → [#1062](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1062) → [#1002](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1002) → [#1504](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1504) → [#1040](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1040) → [#931](https://github.com/TauCetiProject/TauCetiRoadmap/pull/931) → [#925](https://github.com/TauCetiProject/TauCetiRoadmap/pull/925) → [#924](https://github.com/TauCetiProject/TauCetiRoadmap/pull/924) → [#929](https://github.com/TauCetiProject/TauCetiRoadmap/pull/929) → [#913](https://github.com/TauCetiProject/TauCetiRoadmap/pull/913) → [#1225](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1225) → [#852](https://github.com/TauCetiProject/TauCetiRoadmap/pull/852) → [#879](https://github.com/TauCetiProject/TauCetiRoadmap/pull/879) → [#858](https://github.com/TauCetiProject/TauCetiRoadmap/pull/858) → [#856](https://github.com/TauCetiProject/TauCetiRoadmap/pull/856) → [#1312](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1312) → [#1310](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1310) → [#1307](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1307) → [#1212](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1212)
 
 </details>
 
 | Page | PRs (depth) |
 |---|---|
 | [Part 1](Open-PR-Dependency-Graph-Part-1) | [#1058](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1058) (depth 0), [#1060](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1060) (depth 0), [#1523](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1523) (depth 0), [#1783](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1783) (depth 0), [#1926](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1926) (depth 0) |
-| [Part 2](Open-PR-Dependency-Graph-Part-2) | [#1929](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1929) (depth 0), [#2297](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2297) (depth 0), [#2346](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2346) (depth 0), [#1521](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1521) (depth 1), [#2036](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2036) (depth 5) |
-| [Part 3](Open-PR-Dependency-Graph-Part-3) | [#1747](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1747) (depth 6), [#2298](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2298) (depth 6), [#1522](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1522) (depth 10), [#2339](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2339) (depth 10), [#1059](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1059) (depth 12) |
-| [Part 4](Open-PR-Dependency-Graph-Part-4) | [#1520](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1520) (depth 13), [#1927](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1927) (depth 14), [#1997](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1997) (depth 14), [#1061](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1061) (depth 15), [#2337](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2337) (depth 15) |
-| [Part 5](Open-PR-Dependency-Graph-Part-5) | [#1782](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1782) (depth 16), [#1519](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1519) (depth 18), [#2295](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2295) (depth 19), [#2038](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2038) (depth 20), [#2296](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2296) (depth 23) |
-| [Part 6](Open-PR-Dependency-Graph-Part-6) | [#2037](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2037) (depth 29), [#1930](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1930) (depth 33) |
+| [Part 2](Open-PR-Dependency-Graph-Part-2) | [#1929](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1929) (depth 0), [#2297](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2297) (depth 0), [#2298](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2298) (depth 0), [#2346](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2346) (depth 0), [#1521](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1521) (depth 1) |
+| [Part 3](Open-PR-Dependency-Graph-Part-3) | [#1747](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1747) (depth 1), [#2036](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2036) (depth 2), [#1522](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1522) (depth 8), [#2339](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2339) (depth 8), [#1059](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1059) (depth 10) |
+| [Part 4](Open-PR-Dependency-Graph-Part-4) | [#1520](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1520) (depth 11), [#1927](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1927) (depth 12), [#1997](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1997) (depth 12), [#1061](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1061) (depth 13), [#2337](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2337) (depth 13) |
+| [Part 5](Open-PR-Dependency-Graph-Part-5) | [#1782](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1782) (depth 14), [#1519](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1519) (depth 16), [#2295](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2295) (depth 17), [#2038](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2038) (depth 18), [#2296](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2296) (depth 21) |
+| [Part 6](Open-PR-Dependency-Graph-Part-6) | [#2037](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2037) (depth 27), [#1930](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1930) (depth 31) |

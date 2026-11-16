@@ -2,7 +2,7 @@
 
 Open pull requests authored by [@mycaule](https://github.com/mycaule) in
 [TauCetiProject/TauCetiRoadmap](https://github.com/TauCetiProject/TauCetiRoadmap),
-as of 2026-11-15. There are **27**.
+as of 2026-11-16. There are **27**.
 
 See the [dependency graph](Open-PR-Dependency-Graph) for the PR dependencies and review labels.
 
@@ -37,26 +37,26 @@ See the [dependency graph](Open-PR-Dependency-Graph) for the PR dependencies and
 
 ## Open PRs by contributor
 
-Counts of currently open pull requests by author, sorted by descending count, as of 2026-11-15. 531 open pull requests in all.
+Counts of currently open pull requests by author, sorted by descending count, as of 2026-11-16. 522 open pull requests in all.
 
 | Contributor | Open PRs |
 |---|---:|
-| [CBirkbeck](https://github.com/CBirkbeck) | 316 |
+| [CBirkbeck](https://github.com/CBirkbeck) | 307 |
 | [tauceti-ai-for-science](https://github.com/tauceti-ai-for-science) | 51 |
-| [kim-em](https://github.com/kim-em) | 42 |
+| [kim-em](https://github.com/kim-em) | 41 |
 | [mycaule](https://github.com/mycaule) | 27 |
-| [roed-math](https://github.com/roed-math) | 21 |
-| [bjbraams](https://github.com/bjbraams) | 15 |
+| [roed-math](https://github.com/roed-math) | 25 |
+| [bjbraams](https://github.com/bjbraams) | 13 |
 | [0stellensatz](https://github.com/0stellensatz) | 7 |
 | [cameronfreer](https://github.com/cameronfreer) | 6 |
-| [bernalde](https://github.com/bernalde) | 5 |
 | [emberian](https://github.com/emberian) | 5 |
+| [bernalde](https://github.com/bernalde) | 3 |
+| [brettkoonce](https://github.com/brettkoonce) | 3 |
 | [mccorvie](https://github.com/mccorvie) | 3 |
 | [Paul-Lez](https://github.com/Paul-Lez) | 3 |
 | [hwilliams2718](https://github.com/hwilliams2718) | 2 |
 | [JakobScholbach](https://github.com/JakobScholbach) | 2 |
 | [lecopivo](https://github.com/lecopivo) | 2 |
-| [Robertboy18](https://github.com/Robertboy18) | 2 |
 | [weiscadence](https://github.com/weiscadence) | 2 |
 | [yuma-mizuno](https://github.com/yuma-mizuno) | 2 |
 | [abderrahim-lectures](https://github.com/abderrahim-lectures) | 1 |
