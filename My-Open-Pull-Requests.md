@@ -35,11 +35,11 @@ See the [dependency graph](Open-PR-Dependency-Graph) for the PR dependencies and
 
 ## Open PRs by contributor
 
-Counts of currently open pull requests by author, sorted by descending count, as of 2026-11-17. 424 open pull requests in all.
+Counts of currently open pull requests by author, sorted by descending count, as of 2026-11-17. 420 open pull requests in all.
 
 | Contributor | Open PRs |
 |---|---:|
-| [CBirkbeck](https://github.com/CBirkbeck) | 291 |
+| [CBirkbeck](https://github.com/CBirkbeck) | 287 |
 | [mycaule](https://github.com/mycaule) | 25 |
 | [kim-em](https://github.com/kim-em) | 24 |
 | [roed-math](https://github.com/roed-math) | 21 |
