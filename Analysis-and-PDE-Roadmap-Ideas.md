@@ -10,9 +10,9 @@ The summary table counted 15 of these definitions as « not planned anywhere ».
 |---|---|---|
 | 32 | `C^k(M)` and `C^{k,α}(M)` on a compact manifold | partly, as a tool: ComplexHessianEquations ([#2440](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2440)), CompressibleEulerEquations ([#2442](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2442)), [RicciFlow](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RicciFlow) (main) |
 | 33 | Domain of dependence for compressible Euler | CompressibleEulerEquations ([#2442](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2442)) |
-| 34 | Neumann eigenvalues of the Laplacian on a bounded domain | **not planned** ([#2424](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2424) has the Neumann Laplacian on an interval only) |
+| 34 | Neumann eigenvalues of the Laplacian on a bounded domain | the PDE roadmap, Lane G, mixed and Neumann boundary conditions and their spectra ([#1614](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1614)) |
 | 35 | Absolutely continuous spectrum | SchrodingerOperatorsAndSpectralTypes ([#2424](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2424)) |
-| 36 | Amenable trace on a C\*-algebra | **not planned** |
+| 36 | Amenable trace on a C\*-algebra | [AmenableTracesOnCStarAlgebras](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AmenableTracesOnCStarAlgebras) (main, 15 Nov.), with the necessity half of Schafhauser's AF-embedding theorem (§8.5); the theorem itself is owned by [CStarAlgebras](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CStarAlgebras) C9; see also TracesOnCStarAlgebras ([#2464](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2464)) |
 | 37 | Caloric gauge | [YangMillsConnectionsAndCaloricGauge](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/YangMillsConnectionsAndCaloricGauge) (main) |
 | 38 | Complex Hessian equations on a Hermitian manifold | ComplexHessianEquations ([#2440](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2440)) |
 | 39 | Hard sphere dynamics on the torus | HardSphereDynamicsAndKineticLimits ([#2448](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2448)) |
@@ -24,7 +24,7 @@ The summary table counted 15 of these definitions as « not planned anywhere ».
 | 47 | Sobolev maps between manifolds | [SobolevMapsBetweenManifolds](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SobolevMapsBetweenManifolds) (main) |
 | 48 | Instanton number | [YangMillsConnectionsAndCaloricGauge](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/YangMillsConnectionsAndCaloricGauge) (main) |
 
-So the open gaps among the definitions are **34** and **36**. The ideas below fill them, and above all build on the new roadmaps as their consumers, with theories where French mathematicians did much of the work.
+So **every one of the 17 definitions is now planned**, on main or in an open PR (a first version of this page, which checked only the batch of 16 November, listed 34 and 36 as gaps). The ideas below are therefore not gap-fillers: they build on these roadmaps as consumers, with theories where French mathematicians did much of the work.
 
 ## Ideas
 
@@ -87,7 +87,7 @@ Each idea gives the theory, the definitions it plans or consumes, its headline t
 ### 6. ShapeOptimizationAndLaplacianEigenvalues: plans definition 34
 
 - **Theory.** Extremal problems for eigenvalues of the Laplacian on bounded domains.
-- **Definitions.** **Plans 34**, which nothing plans yet; consumes the self-adjoint operator machinery of [#2424](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2424).
+- **Definitions.** Consumes 34, planned by the PDE roadmap's Lane G ([#1614](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1614)), and the self-adjoint operator machinery of [#2424](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2424).
 - **Targets.** The Neumann and Dirichlet Laplacians through their quadratic forms, discreteness of the spectrum on Lipschitz domains, Faber–Krahn (the ball minimises `λ₁` among domains of given volume) and Szegő–Weinberger (the ball maximises `μ₁`).
 - **Sources.** A. Henrot, *Extremum Problems for Eigenvalues of Elliptic Operators*, Birkhäuser (2006).
 - **Talks.**
@@ -118,7 +118,7 @@ Each idea gives the theory, the definitions it plans or consumes, its headline t
 ### 9. AmenableTracesAndInjectiveFactors: Connes, plans definition 36
 
 - **Theory.** Amenable traces on C\*-algebras and their link with hyperfinite and injective von Neumann algebras.
-- **Definitions.** **Plans 36**, which nothing plans yet; consumes [VonNeumannAlgebras](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VonNeumannAlgebras) (main) and SchattenClassesAndSchurMultipliers ([#2421](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2421)).
+- **Definitions.** 36 is planned by [AmenableTracesOnCStarAlgebras](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AmenableTracesOnCStarAlgebras), which also owns the Connes–Kirchberg characterisations; what is left here is Connes's theorem on injective factors, beyond that roadmap. Consumes [VonNeumannAlgebras](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VonNeumannAlgebras) (main) and SchattenClassesAndSchurMultipliers ([#2421](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2421)).
 - **Targets.** Equivalent definitions of an amenable trace (via an invariant state on `B(H)`, and via Følner-type approximations); amenable traces on nuclear C\*-algebras. Connes's characterisation of injective II₁ factors is a long-term target.
 - **Sources.** A. Connes, *Classification of injective factors*, Ann. of Math. 104 (1976); N. Brown, N. Ozawa, *C\*-Algebras and Finite-Dimensional Approximations*, AMS Graduate Studies in Math. 88 (2008).
 - **Talks.**
@@ -135,7 +135,7 @@ Each idea gives the theory, the definitions it plans or consumes, its headline t
 
 ## Suggested order
 
-1. **Ideas 1 and 6.** The first has a downstream slot already named in [#2448](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2448). The second plans a definition left open and needs mostly existing operator theory.
+1. **Idea 1.** It has a downstream slot already named in [#2448](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2448).
 2. **Ideas 2 and 3.** They share the Laplace–Beltrami carrier of [#2424](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2424) and lead to idea 4.
 3. **Ideas 7, 8 and 9.** Each consumes one of the new roadmaps directly.
 4. **Ideas 5 and 10.** These are the most ambitious; a first roadmap would cover only their linear or explicit parts.
