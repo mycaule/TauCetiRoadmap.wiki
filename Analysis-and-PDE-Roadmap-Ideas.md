@@ -28,7 +28,7 @@ So the open gaps among the definitions are **34** and **36**. The ideas below fi
 
 ## Ideas
 
-Each idea gives the theory, the definitions it plans or consumes, its headline targets, and the sources it would follow. References are from memory and must be checked against the texts before a README cites them. The talks come from the YouTube channels of the [IHÉS](https://www.youtube.com/@IhesFr), the [IAS](https://www.youtube.com/@videosfromIAS) and the [Institut Henri Poincaré](https://www.youtube.com/@InstitutHenriPoincar%C3%A9), matched by title on 17 November 2026.
+Each idea gives the theory, the definitions it plans or consumes, its headline targets, and the sources it would follow. References are from memory and must be checked against the texts before a README cites them. The talks come from the YouTube channels of the [IHÉS](https://www.youtube.com/@IhesFr), the [IAS](https://www.youtube.com/@videosfromIAS) and the [Institut Henri Poincaré](https://www.youtube.com/@InstitutHenriPoincar%C3%A9), matched by title on 17 November 2026. General-audience videos come from [Numberphile](https://www.youtube.com/@numberphile) and Mickaël Launay's [Micmaths](https://www.youtube.com/@Micmaths); the other ideas have none on these two channels.
 
 ### 1. BoltzmannGradLimitAndLanford: from Newton to Boltzmann
 
@@ -51,6 +51,7 @@ Each idea gives the theory, the definitions it plans or consumes, its headline t
   - IHÉS: Cédric Villani, *La théorie synthétique de la courbure de Ricci*, course in seven parts: [1/7](https://www.youtube.com/watch?v=xzVk56EKBUI), [2/7](https://www.youtube.com/watch?v=QyiMdodXye0), [3/7](https://www.youtube.com/watch?v=Vq1U2vi_HWI), [4/7](https://www.youtube.com/watch?v=c_jqy-3Bnsk), [5/7](https://www.youtube.com/watch?v=xDBYkSZoCDI), [6/7](https://www.youtube.com/watch?v=FV4D3FJJLJY), [7/7](https://www.youtube.com/watch?v=FQFiwTA-aLE).
   - IAS: Cédric Villani, [*Curvature and Regularity of Optimal Transport*, Part I](https://www.youtube.com/watch?v=4Lyax1kVzCo) and [*Synthetic formulations*](https://www.youtube.com/watch?v=AIrLXbwyYXQ); Yann Brenier, [*From the Monge transportation problem to Einstein's gravitation through Euler's hydrodynamics*](https://www.youtube.com/watch?v=UO_sw4G-Fzk); Elia Bruè, [*Optimal transport and spaces with Ricci curvature bounded below*](https://www.youtube.com/watch?v=0mdYqGRG2wE).
   - IHP: Gabriel Peyré, [*Transport optimal et applications*](https://www.youtube.com/watch?v=s7CCvCwozMM) (computational side).
+  - General audience: Numberphile, [*Ricci Flow*](https://www.youtube.com/watch?v=hwOCqA9Xw6A) (the smooth flow that the synthetic theory parallels).
 
 ### 3. BakryEmeryCalculusAndFunctionalInequalities
 
@@ -80,6 +81,7 @@ Each idea gives the theory, the definitions it plans or consumes, its headline t
   - IHP: Cédric Villani, *From KAM Theory to Landau Damping* (30 September 2013), [part 1](https://www.youtube.com/watch?v=pHJV-E1EOA8), [part 2](https://www.youtube.com/watch?v=R5wgHwP5K1E); Clément Mouhot, *Mathematical results about kinetic theory of self-gravitating systems*, [part 1](https://www.youtube.com/watch?v=fgLoaC_Nlbc), [part 2](https://www.youtube.com/watch?v=i4tzxFmEMxM), [part 3](https://www.youtube.com/watch?v=__GGDrbt8Uo), [part 4](https://www.youtube.com/watch?v=IGB5xh1XZ-M).
   - IAS: Clément Mouhot, [*Landau damping: Gevrey regularity and paraproducts*](https://www.youtube.com/watch?v=eja7NTV7Igs).
   - IHÉS: Erwan Faou, [*Some Landau damping results for the HMF model and its discrete time approximation*](https://www.youtube.com/watch?v=XvF-82amM8U).
+  - General audience: Numberphile, [*The Fields Medal (with Cédric Villani)*](https://www.youtube.com/watch?v=Vp3sgYKULp0) and [*Spider-Man (Cédric Villani)*](https://www.youtube.com/watch?v=Gq4REVI30Qc).
 - **Scale.** This is the largest idea on the list. A first roadmap would stop at the linear theory and Penrose's criterion.
 
 ### 6. ShapeOptimizationAndLaplacianEigenvalues: plans definition 34
@@ -92,6 +94,7 @@ Each idea gives the theory, the definitions it plans or consumes, its headline t
   - IAS: Emanuel Milman, [*Isoperimetry, Spectral Geometry and Stability of Soap-Bubbles*](https://www.youtube.com/watch?v=xSAIvcKU4ZQ); Alessio Figalli, [*Serrin's Overdetermined Problem in Rough Domains*](https://www.youtube.com/watch?v=I5Sh1ykalM0).
   - IHÉS: Richard Schoen, [*Minimal Surfaces Defined by Extremal Eigenvalue Problems*](https://www.youtube.com/watch?v=u1OnbrJ_IEM).
   - No talk by Henrot was found on the three channels.
+  - General audience: Micmaths (Mickaël Launay), [*Dido and the isoperimetric problem*](https://www.youtube.com/watch?v=onRwvJfatcs), the classical problem behind Faber–Krahn.
 
 ### 7. GinzburgLandauVortices: Bethuel, Brezis, Hélein, Sandier, Serfaty
 
