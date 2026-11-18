@@ -14,7 +14,7 @@ classDef ageRecent fill:#fef3c7,stroke:#d97706,color:#111827;
 classDef ageAging fill:#fed7aa,stroke:#ea580c,color:#111827;
 classDef ageOld fill:#fecaca,stroke:#dc2626,color:#111827;
 classDef more fill:#f3f4f6,stroke:#9ca3af,color:#374151;
-N1["#2346 StableMatching: Gale–Shapley, deferred acceptance, Conway's lattice, McVitie–Wilson, Roth's incentive theorems<br/>ai-approved<br/>age: 3 days"]
+N1["#2346 StableMatching: Gale–Shapley, deferred acceptance, Conway's lattice, McVitie–Wilson, Roth's incentive theorems<br/>no status label<br/>age: 3 days"]
 class N1 ageFresh;
 ```
 
@@ -46,9 +46,9 @@ classDef ageRecent fill:#fef3c7,stroke:#d97706,color:#111827;
 classDef ageAging fill:#fed7aa,stroke:#ea580c,color:#111827;
 classDef ageOld fill:#fecaca,stroke:#dc2626,color:#111827;
 classDef more fill:#f3f4f6,stroke:#9ca3af,color:#374151;
-N1["#1521 HomotopyTheoryOfCategories: basic localizers, test categories, direct categories, derivators and 2-groups<br/>ai-approved · awaiting-dependencies<br/>age: 23 days"]
+N1["#1521 HomotopyTheoryOfCategories: basic localizers, test categories, direct categories, derivators and 2-groups<br/>no status label · awaiting-dependencies<br/>age: 24 days"]
 class N1 ageOld;
-N2["#1060 GrothendieckInfinityGroupoids: Grothendieck ∞-groupoids: globular theories, coherators and their models<br/>ai-approved<br/>age: 31 days"]
+N2["#1060 GrothendieckInfinityGroupoids: Grothendieck ∞-groupoids: globular theories, coherators and their models<br/>no status label<br/>age: 31 days"]
 class N2 ageOld;
 N1 --> N2
 ```
@@ -65,9 +65,9 @@ classDef ageRecent fill:#fef3c7,stroke:#d97706,color:#111827;
 classDef ageAging fill:#fed7aa,stroke:#ea580c,color:#111827;
 classDef ageOld fill:#fecaca,stroke:#dc2626,color:#111827;
 classDef more fill:#f3f4f6,stroke:#9ca3af,color:#374151;
-N1["#1927 TotallyDistributiveTopoi: totally distributive topoi and the infinitary exactness of sets<br/>ai-approved · awaiting-dependencies<br/>age: 10 days"]
+N1["#1927 TotallyDistributiveTopoi: totally distributive topoi and the infinitary exactness of sets<br/>no status label · awaiting-dependencies<br/>age: 10 days"]
 class N1 ageRecent;
-N2["#1520 GrothendieckTopoi: Grothendieck topoi<br/>no status label<br/>age: 23 days"]
+N2["#1520 GrothendieckTopoi: Grothendieck topoi<br/>no status label<br/>age: 24 days"]
 class N2 ageOld;
 N1 --> N2
 ```
@@ -84,14 +84,14 @@ classDef ageRecent fill:#fef3c7,stroke:#d97706,color:#111827;
 classDef ageAging fill:#fed7aa,stroke:#ea580c,color:#111827;
 classDef ageOld fill:#fecaca,stroke:#dc2626,color:#111827;
 classDef more fill:#f3f4f6,stroke:#9ca3af,color:#374151;
-N1["#1997 ClassifyingTopoi: classifying topoi of geometric theories<br/>ai-approved · awaiting-dependencies<br/>age: 9 days"]
+N1["#1997 ClassifyingTopoi: classifying topoi of geometric theories<br/>no status label · awaiting-dependencies<br/>age: 9 days"]
 class N1 ageRecent;
-N2["#1926 LocallyPresentableCategories: locally presentable categories, Gabriel–Ulmer duality and algebraic theories<br/>ai-approved<br/>age: 10 days"]
-class N2 ageRecent;
-N3["#1520 GrothendieckTopoi: Grothendieck topoi<br/>no status label<br/>age: 23 days"]
-class N3 ageOld;
+N2["#1520 GrothendieckTopoi: Grothendieck topoi<br/>no status label<br/>age: 24 days"]
+class N2 ageOld;
+N3["#1926 LocallyPresentableCategories: locally presentable categories, Gabriel–Ulmer duality and algebraic theories<br/>no status label<br/>age: 10 days"]
+class N3 ageRecent;
 N1 --> N2
 N1 --> N3
 ```
 
-PR links: [#1997](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1997) · [#1926](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1926) · [#1520](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1520)
+PR links: [#1997](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1997) · [#1520](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1520) · [#1926](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1926)

@@ -4,38 +4,37 @@ The dependency diagrams are split into individual, compact graphs—one for each
 
 ## Terminal PRs to review first
 
-These **28 open terminal PRs** in the dependency analysis have no outstanding dependency arrows (their dependencies are complete or they have none). Rows in **bold** are your PRs. Depth is the minimum number of dependency edges from any of your PRs to the terminal PR, along paths that exclude merged PRs; your PRs have depth 0. `—` means no such unmerged path exists. Status reflects current GitHub labels, with **ai-approved** taking precedence over **awaiting-reviewer**. As of 2026-11-18 UTC.
+These **27 open terminal PRs** in the dependency analysis have no outstanding dependency arrows (their dependencies are complete or they have none). Rows in **bold** are your PRs. Depth is the minimum number of dependency edges from any of your PRs to the terminal PR, along paths that exclude merged PRs; your PRs have depth 0. `—` means no such unmerged path exists. Status reflects current GitHub labels, with **ai-approved** taking precedence over **awaiting-reviewer**. As of 2026-11-18 UTC.
 
 | PR | Title | Depth from your PRs | Status | Owner |
 |---|---|---:|---|---|
-| **[#1058](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1058)** | **GrothendieckTeichmuller: the profinite Grothendieck–Teichmüller group** | **0** | **ai-approved** | **You** |
+| **[#1058](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1058)** | **GrothendieckTeichmuller: the profinite Grothendieck–Teichmüller group** | **0** | **no status label** | **You** |
 | **[#1059](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1059)** | **EllipticPeriods: elliptic functions, periods and complex multiplication** | **0** | **no status label** | **You** |
-| **[#1060](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1060)** | **GrothendieckInfinityGroupoids: Grothendieck ∞-groupoids: globular theories, coherators and their models** | **0** | **ai-approved** | **You** |
-| **[#1061](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1061)** | **LefschetzStructures: Lefschetz structures and algebraic operators on cohomology** | **0** | **ai-approved** | **You** |
-| **[#1519](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1519)** | **StratifiedSpacesAndTameTopology: stratified spaces, tubular data and tame topology** | **0** | **ai-approved** | **You** |
+| **[#1060](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1060)** | **GrothendieckInfinityGroupoids: Grothendieck ∞-groupoids: globular theories, coherators and their models** | **0** | **no status label** | **You** |
+| **[#1061](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1061)** | **LefschetzStructures: Lefschetz structures and algebraic operators on cohomology** | **0** | **no status label** | **You** |
+| **[#1519](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1519)** | **StratifiedSpacesAndTameTopology: stratified spaces, tubular data and tame topology** | **0** | **no status label** | **You** |
 | **[#1520](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1520)** | **GrothendieckTopoi: Grothendieck topoi** | **0** | **no status label** | **You** |
-| **[#1523](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1523)** | **Pseudoline arrangements and oriented matroids** | **0** | **ai-approved** | **You** |
-| **[#1782](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1782)** | **LocallyConvexDuality: barrelled, bornological and (DF)-spaces, Mackey duality and nuclear spaces** | **0** | **ai-approved** | **You** |
-| **[#1783](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1783)** | **GrothendieckUniverses: Grothendieck universes, the inaccessible stages V_κ and the universe axiom** | **0** | **ai-approved** | **You** |
-| **[#1926](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1926)** | **LocallyPresentableCategories: locally presentable categories, Gabriel–Ulmer duality and algebraic theories** | **0** | **ai-approved** | **You** |
-| **[#1929](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1929)** | **FiniteEquivalenceRelations: quotients by finite equivalence relations and their effectivity** | **0** | **ai-approved** | **You** |
-| **[#2038](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2038)** | **ThetaInvariantsOfEuclideanLattices: theta invariants of Euclidean lattices** | **0** | **ai-approved** | **You** |
-| **[#2295](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2295)** | **ProjectiveModulesOverPolynomialRings: Serre's problem and the Quillen–Suslin theorem** | **0** | **ai-approved** | **You** |
-| **[#2297](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2297)** | **SuperconnectionsAndMathaiQuillenForms: superconnections, Quillen's character forms and Mathai–Quillen forms** | **0** | **ai-approved** | **You** |
-| **[#2339](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2339)** | **RibbonKnots: ribbon discs, ribbon concordance (Gordon's lemma, Agol's theorem), Lisca's theorem** | **0** | **ai-approved** | **You** |
-| **[#2346](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2346)** | **StableMatching: Gale–Shapley, deferred acceptance, Conway's lattice, McVitie–Wilson, Roth's incentive theorems** | **0** | **ai-approved** | **You** |
+| **[#1523](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1523)** | **Pseudoline arrangements and oriented matroids** | **0** | **no status label** | **You** |
+| **[#1782](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1782)** | **LocallyConvexDuality: barrelled, bornological and (DF)-spaces, Mackey duality and nuclear spaces** | **0** | **no status label** | **You** |
+| **[#1783](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1783)** | **GrothendieckUniverses: Grothendieck universes, the inaccessible stages V_κ and the universe axiom** | **0** | **no status label** | **You** |
+| **[#1926](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1926)** | **LocallyPresentableCategories: locally presentable categories, Gabriel–Ulmer duality and algebraic theories** | **0** | **no status label** | **You** |
+| **[#1929](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1929)** | **FiniteEquivalenceRelations: quotients by finite equivalence relations and their effectivity** | **0** | **no status label** | **You** |
+| **[#2038](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2038)** | **ThetaInvariantsOfEuclideanLattices: theta invariants of Euclidean lattices** | **0** | **no status label** | **You** |
+| **[#2295](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2295)** | **ProjectiveModulesOverPolynomialRings: Serre's problem and the Quillen–Suslin theorem** | **0** | **no status label** | **You** |
+| **[#2297](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2297)** | **SuperconnectionsAndMathaiQuillenForms: superconnections, Quillen's character forms and Mathai–Quillen forms** | **0** | **no status label** | **You** |
+| **[#2339](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2339)** | **RibbonKnots: ribbon discs, ribbon concordance (Gordon's lemma, Agol's theorem), Lisca's theorem** | **0** | **no status label** | **You** |
+| **[#2346](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2346)** | **StableMatching: Gale–Shapley, deferred acceptance, Conway's lattice, McVitie–Wilson, Roth's incentive theorems** | **0** | **no status label** | **You** |
 | **[#2475](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2475)** | **Roadmap: cubic Szegő equation** | **0** | **no status label** | **You** |
-| [#1691](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1691) | GeometryOfNumbersAndQuadraticArithmeticPartII: roadmap | 1 | ai-approved |  |
-| [#1834](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1834) | QuadraticFormInvariantsPartII: roadmap | 1 | ai-approved |  |
 | [#2465](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2465) | FunctorOfPoints: affine test sites and scheme comparisons | 1 | awaiting-author |  |
-| [#1065](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1065) | Prismatic cohomology, Part II: Nygaard filtration, absolute prisms and q-de Rham theory | 2 | ai-approved |  |
-| [#1063](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1063) | Metaplectic groups, Weil representations and automorphic theta kernels | 3 | ai-approved |  |
-| [#1172](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1172) | ArithmeticStatisticsPartIV: finite groups, matrix laws and moment tools | 3 | ai-approved |  |
-| [#1173](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1173) | ArithmeticStatisticsPartII: integral orbit dictionaries | 3 | ai-approved |  |
-| [#1208](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1208) | WeilConjectures: Weil conjectures and cohomological zeta functions | 3 | ai-approved |  |
-| [#1005](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1005) | Roadmap: Hilbert modular varieties and quaternionic Shimura curves | 4 | ai-approved |  |
-| [#1430](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1430) | K3BlochGroups: roadmap | 4 | ai-approved |  |
-| [#1432](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1432) | K2SymbolsBrauerPartII: roadmap | 4 | ai-approved |  |
+| [#1017](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1017) | Heights, rational points and obstructions | 2 | no status label |  |
+| [#1175](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1175) | ArithmeticStatisticsPartV: fields and class-group statistics | 2 | no status label |  |
+| [#1035](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1035) | Completed cohomology, homology and arithmetic towers, Part II | 3 | no status label · awaiting-dependencies |  |
+| [#1063](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1063) | Metaplectic groups, Weil representations and automorphic theta kernels | 3 | no status label |  |
+| [#1080](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1080) | Prismatic cohomology, Part IV: logarithmic prismatic cohomology | 3 | no status label |  |
+| [#1461](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1461) | BorelRegulators: roadmap | 3 | no status label · awaiting-dependencies |  |
+| [#1013](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1013) | Weight and level optimisation of residual modular representations | 4 | no status label · awaiting-dependencies |  |
+| [#1209](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1209) | RelativeFarguesFontaine: relative Fargues–Fontaine curves and period geometry | 4 | no status label · awaiting-dependencies |  |
+| [#1053](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1053) | Toroidal compactifications and boundary geometry | 5 | no status label · awaiting-dependencies |  |
 
 ## Reproduce or update this analysis
 
@@ -69,11 +68,11 @@ Refresh counts and labels rather than copying stale values from this page. Publi
 
 The individual graphs are ordered by ascending tree depth: the maximum number of edges on a non-repeating path from that root through unmerged PRs in the full dependency graph. Each diagram displays at most four levels and excludes merged PRs; displayed depth is calculated before applying the diagram limits.
 
-For example, [#1930](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1930) has depth 15: its longest chain of unmerged dependencies runs through 16 PRs, from #1930 to [#1065](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1065). The compact diagram shows only its first four levels.
+For example, [#1930](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1930) has depth 12: its longest chain of unmerged dependencies runs through 13 PRs, from #1930 to [#1209](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1209). The compact diagram shows only its first four levels.
 
 <details><summary>The full chain</summary>
 
-[#1930](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1930) → [#1707](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1707) → [#1474](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1474) → [#2284](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2284) → [#1487](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1487) → [#1406](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1406) → [#1018](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1018) → [#1020](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1020) → [#1007](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1007) → [#1006](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1006) → [#1235](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1235) → [#1230](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1230) → [#1209](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1209) → [#1205](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1205) → [#1070](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1070) → [#1065](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1065)
+[#1930](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1930) → [#1707](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1707) → [#1474](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1474) → [#2284](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2284) → [#1487](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1487) → [#1406](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1406) → [#1018](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1018) → [#1020](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1020) → [#1007](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1007) → [#1006](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1006) → [#1235](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1235) → [#1230](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1230) → [#1209](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1209)
 
 </details>
 
@@ -83,4 +82,4 @@ For example, [#1930](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1930)
 | [Part 2](Open-PR-Dependency-Graph-Part-2) | [#1520](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1520) (depth 0), [#1523](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1523) (depth 0), [#1782](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1782) (depth 0), [#1783](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1783) (depth 0), [#1926](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1926) (depth 0) |
 | [Part 3](Open-PR-Dependency-Graph-Part-3) | [#1929](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1929) (depth 0), [#2038](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2038) (depth 0), [#2295](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2295) (depth 0), [#2297](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2297) (depth 0), [#2339](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2339) (depth 0) |
 | [Part 4](Open-PR-Dependency-Graph-Part-4) | [#2346](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2346) (depth 0), [#2475](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2475) (depth 0), [#1521](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1521) (depth 1), [#1927](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1927) (depth 1), [#1997](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1997) (depth 1) |
-| [Part 5](Open-PR-Dependency-Graph-Part-5) | [#2337](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2337) (depth 2), [#2296](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2296) (depth 5), [#2037](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2037) (depth 9), [#2467](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2467) (depth 9), [#1930](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1930) (depth 15) |
+| [Part 5](Open-PR-Dependency-Graph-Part-5) | [#2337](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2337) (depth 2), [#2296](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2296) (depth 3), [#2037](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2037) (depth 7), [#2467](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2467) (depth 7), [#1930](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1930) (depth 12) |

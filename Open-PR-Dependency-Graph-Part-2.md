@@ -14,7 +14,7 @@ classDef ageRecent fill:#fef3c7,stroke:#d97706,color:#111827;
 classDef ageAging fill:#fed7aa,stroke:#ea580c,color:#111827;
 classDef ageOld fill:#fecaca,stroke:#dc2626,color:#111827;
 classDef more fill:#f3f4f6,stroke:#9ca3af,color:#374151;
-N1["#1520 GrothendieckTopoi: Grothendieck topoi<br/>no status label<br/>age: 23 days"]
+N1["#1520 GrothendieckTopoi: Grothendieck topoi<br/>no status label<br/>age: 24 days"]
 class N1 ageOld;
 ```
 
@@ -30,7 +30,7 @@ classDef ageRecent fill:#fef3c7,stroke:#d97706,color:#111827;
 classDef ageAging fill:#fed7aa,stroke:#ea580c,color:#111827;
 classDef ageOld fill:#fecaca,stroke:#dc2626,color:#111827;
 classDef more fill:#f3f4f6,stroke:#9ca3af,color:#374151;
-N1["#1523 Pseudoline arrangements and oriented matroids<br/>ai-approved<br/>age: 23 days"]
+N1["#1523 Pseudoline arrangements and oriented matroids<br/>no status label<br/>age: 24 days"]
 class N1 ageOld;
 ```
 
@@ -46,7 +46,7 @@ classDef ageRecent fill:#fef3c7,stroke:#d97706,color:#111827;
 classDef ageAging fill:#fed7aa,stroke:#ea580c,color:#111827;
 classDef ageOld fill:#fecaca,stroke:#dc2626,color:#111827;
 classDef more fill:#f3f4f6,stroke:#9ca3af,color:#374151;
-N1["#1782 LocallyConvexDuality: barrelled, bornological and (DF)-spaces, Mackey duality and nuclear spaces<br/>ai-approved<br/>age: 17 days"]
+N1["#1782 LocallyConvexDuality: barrelled, bornological and (DF)-spaces, Mackey duality and nuclear spaces<br/>no status label<br/>age: 17 days"]
 class N1 ageAging;
 ```
 
@@ -62,7 +62,7 @@ classDef ageRecent fill:#fef3c7,stroke:#d97706,color:#111827;
 classDef ageAging fill:#fed7aa,stroke:#ea580c,color:#111827;
 classDef ageOld fill:#fecaca,stroke:#dc2626,color:#111827;
 classDef more fill:#f3f4f6,stroke:#9ca3af,color:#374151;
-N1["#1783 GrothendieckUniverses: Grothendieck universes, the inaccessible stages V_κ and the universe axiom<br/>ai-approved<br/>age: 17 days"]
+N1["#1783 GrothendieckUniverses: Grothendieck universes, the inaccessible stages V_κ and the universe axiom<br/>no status label<br/>age: 17 days"]
 class N1 ageAging;
 ```
 
@@ -78,7 +78,7 @@ classDef ageRecent fill:#fef3c7,stroke:#d97706,color:#111827;
 classDef ageAging fill:#fed7aa,stroke:#ea580c,color:#111827;
 classDef ageOld fill:#fecaca,stroke:#dc2626,color:#111827;
 classDef more fill:#f3f4f6,stroke:#9ca3af,color:#374151;
-N1["#1926 LocallyPresentableCategories: locally presentable categories, Gabriel–Ulmer duality and algebraic theories<br/>ai-approved<br/>age: 10 days"]
+N1["#1926 LocallyPresentableCategories: locally presentable categories, Gabriel–Ulmer duality and algebraic theories<br/>no status label<br/>age: 10 days"]
 class N1 ageRecent;
 ```
 

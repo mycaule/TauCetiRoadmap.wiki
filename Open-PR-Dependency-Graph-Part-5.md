@@ -14,24 +14,24 @@ classDef ageRecent fill:#fef3c7,stroke:#d97706,color:#111827;
 classDef ageAging fill:#fed7aa,stroke:#ea580c,color:#111827;
 classDef ageOld fill:#fecaca,stroke:#dc2626,color:#111827;
 classDef more fill:#f3f4f6,stroke:#9ca3af,color:#374151;
-N1["#2337 ToposTheoreticBridges: Morita equivalence of small categories, invariants of presheaf topoi, bridges between sites and between theories<br/>ai-approved · awaiting-dependencies<br/>age: 3 days"]
+N1["#2337 ToposTheoreticBridges: Morita equivalence of small categories, invariants of presheaf topoi, bridges between sites and between theories<br/>no status label · awaiting-dependencies<br/>age: 3 days"]
 class N1 ageFresh;
-N2["#1997 ClassifyingTopoi: classifying topoi of geometric theories<br/>ai-approved · awaiting-dependencies<br/>age: 9 days"]
-class N2 ageRecent;
-N3["#1926 LocallyPresentableCategories: locally presentable categories, Gabriel–Ulmer duality and algebraic theories<br/>ai-approved<br/>age: 10 days"]
+N2["#1520 GrothendieckTopoi: Grothendieck topoi<br/>no status label<br/>age: 24 days"]
+class N2 ageOld;
+N3["#1997 ClassifyingTopoi: classifying topoi of geometric theories<br/>no status label · awaiting-dependencies<br/>age: 9 days"]
 class N3 ageRecent;
-N4["#1520 GrothendieckTopoi: Grothendieck topoi<br/>no status label<br/>age: 23 days"]
-class N4 ageOld;
+N4["#1926 LocallyPresentableCategories: locally presentable categories, Gabriel–Ulmer duality and algebraic theories<br/>no status label<br/>age: 10 days"]
+class N4 ageRecent;
 N1 --> N2
-N2 --> N3
-N2 --> N4
-N1 --> N4
+N1 --> N3
+N3 --> N2
+N3 --> N4
 ```
 
-PR links: [#2337](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2337) · [#1997](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1997) · [#1926](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1926) · [#1520](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1520)
+PR links: [#2337](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2337) · [#1520](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1520) · [#1997](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1997) · [#1926](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1926)
 
 <a id="pr-2296"></a>
-## #2296 — PosetHomotopyAndSubgroupComplexes: homotopy of posets, finite spaces and subgroup complexes (depth 5)
+## #2296 — PosetHomotopyAndSubgroupComplexes: homotopy of posets, finite spaces and subgroup complexes (depth 3)
 
 ```mermaid
 flowchart LR
@@ -40,38 +40,29 @@ classDef ageRecent fill:#fef3c7,stroke:#d97706,color:#111827;
 classDef ageAging fill:#fed7aa,stroke:#ea580c,color:#111827;
 classDef ageOld fill:#fecaca,stroke:#dc2626,color:#111827;
 classDef more fill:#f3f4f6,stroke:#9ca3af,color:#374151;
-N1["#2296 PosetHomotopyAndSubgroupComplexes: homotopy of posets, finite spaces and subgroup complexes<br/>ai-approved · awaiting-dependencies<br/>age: 4 days"]
+N1["#2296 PosetHomotopyAndSubgroupComplexes: homotopy of posets, finite spaces and subgroup complexes<br/>no status label · awaiting-dependencies<br/>age: 4 days"]
 class N1 ageFresh;
-N2["#1521 HomotopyTheoryOfCategories: basic localizers, test categories, direct categories, derivators and 2-groups<br/>ai-approved · awaiting-dependencies<br/>age: 23 days"]
+N2["#1521 HomotopyTheoryOfCategories: basic localizers, test categories, direct categories, derivators and 2-groups<br/>no status label · awaiting-dependencies<br/>age: 24 days"]
 class N2 ageOld;
-N3["#1060 GrothendieckInfinityGroupoids: Grothendieck ∞-groupoids: globular theories, coherators and their models<br/>ai-approved<br/>age: 31 days"]
+N3["#1060 GrothendieckInfinityGroupoids: Grothendieck ∞-groupoids: globular theories, coherators and their models<br/>no status label<br/>age: 31 days"]
 class N3 ageOld;
-N4["#1777 OddOrderTheorem: Feit–Thompson and reusable local analysis<br/>ai-approved · awaiting-dependencies<br/>age: 18 days"]
+N4["#1777 OddOrderTheorem: Feit–Thompson and reusable local analysis<br/>no status label · awaiting-dependencies<br/>age: 18 days"]
 class N4 ageAging;
-N5["#1708 feat: roadmap for finite group invariants<br/>ai-approved · awaiting-dependencies<br/>age: 20 days"]
+N5["#1708 feat: roadmap for finite group invariants<br/>no status label · awaiting-dependencies<br/>age: 20 days"]
 class N5 ageAging;
-N6["#1175 ArithmeticStatisticsPartV: fields and class-group statistics<br/>ai-approved · awaiting-dependencies<br/>age: 30 days"]
+N6["#1175 ArithmeticStatisticsPartV: fields and class-group statistics<br/>no status label<br/>age: 30 days"]
 class N6 ageOld;
-N7["#1172 ArithmeticStatisticsPartIV: finite groups, matrix laws and moment tools<br/>ai-approved<br/>age: 30 days"]
-class N7 ageOld;
-N8["#1173 ArithmeticStatisticsPartII: integral orbit dictionaries<br/>ai-approved<br/>age: 30 days"]
-class N8 ageOld;
-N9["... (+1 more)"]
-class N9 more;
 N1 --> N2
 N2 --> N3
 N1 --> N4
 N4 --> N5
 N5 --> N6
-N6 --> N7
-N6 --> N8
-N6 --> N9
 ```
 
-PR links: [#2296](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2296) · [#1521](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1521) · [#1060](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1060) · [#1777](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1777) · [#1708](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1708) · [#1175](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1175) · [#1172](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1172) · [#1173](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1173)
+PR links: [#2296](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2296) · [#1521](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1521) · [#1060](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1060) · [#1777](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1777) · [#1708](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1708) · [#1175](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1175)
 
 <a id="pr-2037"></a>
-## #2037 — CyclicHomologyLieHomologyAndQuasiFreeAlgebras: cyclic homology, Lie algebra homology of matrices and quasi-free algebras (depth 9)
+## #2037 — CyclicHomologyLieHomologyAndQuasiFreeAlgebras: cyclic homology, Lie algebra homology of matrices and quasi-free algebras (depth 7)
 
 ```mermaid
 flowchart LR
@@ -80,36 +71,47 @@ classDef ageRecent fill:#fef3c7,stroke:#d97706,color:#111827;
 classDef ageAging fill:#fed7aa,stroke:#ea580c,color:#111827;
 classDef ageOld fill:#fecaca,stroke:#dc2626,color:#111827;
 classDef more fill:#f3f4f6,stroke:#9ca3af,color:#374151;
-N1["#2037 CyclicHomologyLieHomologyAndQuasiFreeAlgebras: cyclic homology, Lie algebra homology of matrices and quasi-free algebras<br/>ai-approved · awaiting-dependencies<br/>age: 9 days"]
+N1["#2037 CyclicHomologyLieHomologyAndQuasiFreeAlgebras: cyclic homology, Lie algebra homology of matrices and quasi-free algebras<br/>no status label · awaiting-dependencies<br/>age: 9 days"]
 class N1 ageRecent;
-N2["#1493 RefinedTraceMethods: roadmap<br/>ai-approved · awaiting-dependencies<br/>age: 24 days"]
+N2["#1493 RefinedTraceMethods: roadmap<br/>no status label · awaiting-dependencies<br/>age: 24 days"]
 class N2 ageOld;
-N3["#1064 p-adic cohomology comparisons<br/>ai-approved · awaiting-dependencies<br/>age: 31 days"]
+N3["#1064 p-adic cohomology comparisons<br/>no status label · awaiting-dependencies<br/>age: 31 days"]
 class N3 ageOld;
-N4["#1035 Completed cohomology, homology and arithmetic towers, Part II<br/>ai-approved · awaiting-dependencies<br/>age: 31 days"]
+N4["#1035 Completed cohomology, homology and arithmetic towers, Part II<br/>no status label · awaiting-dependencies<br/>age: 31 days"]
 class N4 ageOld;
-N5["#1005 Roadmap: Hilbert modular varieties and quaternionic Shimura curves<br/>ai-approved<br/>age: 32 days"]
+N5["#1080 Prismatic cohomology, Part IV: logarithmic prismatic cohomology<br/>no status label<br/>age: 31 days"]
 class N5 ageOld;
-N6["#1065 Prismatic cohomology, Part II: Nygaard filtration, absolute prisms and q-de Rham theory<br/>ai-approved<br/>age: 31 days"]
+N6["#1425 HabiroRings: roadmap<br/>no status label · awaiting-dependencies<br/>age: 26 days"]
 class N6 ageOld;
-N7["... (+2 more)"]
-class N7 more;
-N8["... (+5 more)"]
-class N8 more;
+N7["#1230 Artin v-stacks, solid and lisse coefficient categories<br/>no status label · awaiting-dependencies<br/>age: 29 days"]
+class N7 ageOld;
+N8["#1209 RelativeFarguesFontaine: relative Fargues–Fontaine curves and period geometry<br/>no status label · awaiting-dependencies<br/>age: 30 days"]
+class N8 ageOld;
+N9["#1391 QSeriesPartitionsAndMockModularForms: roadmap<br/>no status label · awaiting-dependencies<br/>age: 27 days"]
+class N9 ageOld;
+N10["#1063 Metaplectic groups, Weil representations and automorphic theta kernels<br/>no status label<br/>age: 31 days"]
+class N10 ageOld;
+N11["... (+3 more)"]
+class N11 more;
+N12["... (+2 more)"]
+class N12 more;
 N1 --> N2
 N2 --> N3
 N3 --> N4
-N4 --> N5
-N3 --> N6
-N3 --> N7
+N3 --> N5
 N2 --> N6
-N2 --> N8
+N6 --> N7
+N7 --> N8
+N6 --> N9
+N9 --> N10
+N6 --> N11
+N2 --> N12
 ```
 
-PR links: [#2037](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2037) · [#1493](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1493) · [#1064](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1064) · [#1035](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1035) · [#1005](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1005) · [#1065](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1065)
+PR links: [#2037](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2037) · [#1493](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1493) · [#1064](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1064) · [#1035](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1035) · [#1080](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1080) · [#1425](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1425) · [#1230](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1230) · [#1209](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1209) · [#1391](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1391) · [#1063](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1063)
 
 <a id="pr-2467"></a>
-## #2467 — BoltzmannGradLimitAndLanford: the Boltzmann–Grad limit and Lanford's theorem (depth 9)
+## #2467 — BoltzmannGradLimitAndLanford: the Boltzmann–Grad limit and Lanford's theorem (depth 7)
 
 ```mermaid
 flowchart LR
@@ -120,36 +122,33 @@ classDef ageOld fill:#fecaca,stroke:#dc2626,color:#111827;
 classDef more fill:#f3f4f6,stroke:#9ca3af,color:#374151;
 N1["#2467 BoltzmannGradLimitAndLanford: the Boltzmann–Grad limit and Lanford's theorem<br/>no status label · awaiting-dependencies<br/>age: 1 days"]
 class N1 ageFresh;
-N2["#2448 HardSphereDynamicsAndKineticLimits: roadmap<br/>ai-approved · awaiting-dependencies<br/>age: 1 days"]
+N2["#2448 HardSphereDynamicsAndKineticLimits: roadmap<br/>no status label · awaiting-dependencies<br/>age: 2 days"]
 class N2 ageFresh;
-N3["#2231 Add classical ergodic theory, entropy and flows roadmap<br/>ai-approved · awaiting-dependencies<br/>age: 6 days"]
+N3["#2231 Add classical ergodic theory, entropy and flows roadmap<br/>no status label · awaiting-dependencies<br/>age: 6 days"]
 class N3 ageFresh;
-N4["#1335 ArithmeticDynamics: roadmap<br/>ai-approved · awaiting-dependencies<br/>age: 28 days"]
+N4["#1335 ArithmeticDynamics: roadmap<br/>no status label · awaiting-dependencies<br/>age: 28 days"]
 class N4 ageOld;
-N5["#1017 Heights, rational points and obstructions<br/>ai-approved · awaiting-dependencies<br/>age: 32 days"]
+N5["#1017 Heights, rational points and obstructions<br/>no status label<br/>age: 32 days"]
 class N5 ageOld;
-N6["... (more levels)"]
-class N6 more;
-N7["#1046 Effective Diophantine methods and exact rational points<br/>ai-approved · awaiting-dependencies<br/>age: 31 days"]
-class N7 ageOld;
-N8["... (more levels)"]
+N6["#1046 Effective Diophantine methods and exact rational points<br/>no status label · awaiting-dependencies<br/>age: 31 days"]
+class N6 ageOld;
+N7["... (more levels)"]
+class N7 more;
+N8["... (+1 more)"]
 class N8 more;
-N9["... (+1 more)"]
-class N9 more;
 N1 --> N2
 N2 --> N3
 N3 --> N4
 N4 --> N5
-N5 --> N6
-N4 --> N7
-N7 --> N8
-N4 --> N9
+N4 --> N6
+N6 --> N7
+N4 --> N8
 ```
 
 PR links: [#2467](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2467) · [#2448](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2448) · [#2231](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2231) · [#1335](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1335) · [#1017](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1017) · [#1046](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1046)
 
 <a id="pr-1930"></a>
-## #1930 — QuadraticFormsOverABase: quadratic forms over a base (depth 15)
+## #1930 — QuadraticFormsOverABase: quadratic forms over a base (depth 12)
 
 ```mermaid
 flowchart LR
@@ -158,29 +157,20 @@ classDef ageRecent fill:#fef3c7,stroke:#d97706,color:#111827;
 classDef ageAging fill:#fed7aa,stroke:#ea580c,color:#111827;
 classDef ageOld fill:#fecaca,stroke:#dc2626,color:#111827;
 classDef more fill:#f3f4f6,stroke:#9ca3af,color:#374151;
-N1["#1930 QuadraticFormsOverABase: quadratic forms over a base<br/>ai-approved · awaiting-dependencies<br/>age: 10 days"]
+N1["#1930 QuadraticFormsOverABase: quadratic forms over a base<br/>no status label · awaiting-dependencies<br/>age: 10 days"]
 class N1 ageRecent;
-N2["#1222 OrthogonalTamagawaAndLatticeMass: comparisons, arbitrary masses and class counts<br/>ai-approved · awaiting-dependencies<br/>age: 29 days"]
-class N2 ageOld;
-N3["#1175 ArithmeticStatisticsPartV: fields and class-group statistics<br/>ai-approved · awaiting-dependencies<br/>age: 30 days"]
+N2["#2465 FunctorOfPoints: affine test sites and scheme comparisons<br/>awaiting-author<br/>age: 1 days"]
+class N2 ageFresh;
+N3["#1222 OrthogonalTamagawaAndLatticeMass: comparisons, arbitrary masses and class counts<br/>no status label · awaiting-dependencies<br/>age: 29 days"]
 class N3 ageOld;
-N4["#1172 ArithmeticStatisticsPartIV: finite groups, matrix laws and moment tools<br/>ai-approved<br/>age: 30 days"]
+N4["#1175 ArithmeticStatisticsPartV: fields and class-group statistics<br/>no status label<br/>age: 30 days"]
 class N4 ageOld;
-N5["#1173 ArithmeticStatisticsPartII: integral orbit dictionaries<br/>ai-approved<br/>age: 30 days"]
-class N5 ageOld;
-N6["... (+1 more)"]
-class N6 more;
-N7["#1691 GeometryOfNumbersAndQuadraticArithmeticPartII: roadmap<br/>ai-approved<br/>age: 20 days"]
-class N7 ageAging;
-N8["... (+3 more)"]
-class N8 more;
+N5["... (+1 more)"]
+class N5 more;
 N1 --> N2
-N2 --> N3
+N1 --> N3
 N3 --> N4
-N3 --> N5
-N3 --> N6
-N1 --> N7
-N1 --> N8
+N1 --> N5
 ```
 
-PR links: [#1930](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1930) · [#1222](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1222) · [#1175](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1175) · [#1172](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1172) · [#1173](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1173) · [#1691](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1691)
+PR links: [#1930](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1930) · [#2465](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2465) · [#1222](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1222) · [#1175](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1175)

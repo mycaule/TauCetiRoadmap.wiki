@@ -14,7 +14,7 @@ classDef ageRecent fill:#fef3c7,stroke:#d97706,color:#111827;
 classDef ageAging fill:#fed7aa,stroke:#ea580c,color:#111827;
 classDef ageOld fill:#fecaca,stroke:#dc2626,color:#111827;
 classDef more fill:#f3f4f6,stroke:#9ca3af,color:#374151;
-N1["#1058 GrothendieckTeichmuller: the profinite Grothendieck–Teichmüller group<br/>ai-approved<br/>age: 31 days"]
+N1["#1058 GrothendieckTeichmuller: the profinite Grothendieck–Teichmüller group<br/>no status label<br/>age: 31 days"]
 class N1 ageOld;
 ```
 
@@ -46,7 +46,7 @@ classDef ageRecent fill:#fef3c7,stroke:#d97706,color:#111827;
 classDef ageAging fill:#fed7aa,stroke:#ea580c,color:#111827;
 classDef ageOld fill:#fecaca,stroke:#dc2626,color:#111827;
 classDef more fill:#f3f4f6,stroke:#9ca3af,color:#374151;
-N1["#1060 GrothendieckInfinityGroupoids: Grothendieck ∞-groupoids: globular theories, coherators and their models<br/>ai-approved<br/>age: 31 days"]
+N1["#1060 GrothendieckInfinityGroupoids: Grothendieck ∞-groupoids: globular theories, coherators and their models<br/>no status label<br/>age: 31 days"]
 class N1 ageOld;
 ```
 
@@ -62,7 +62,7 @@ classDef ageRecent fill:#fef3c7,stroke:#d97706,color:#111827;
 classDef ageAging fill:#fed7aa,stroke:#ea580c,color:#111827;
 classDef ageOld fill:#fecaca,stroke:#dc2626,color:#111827;
 classDef more fill:#f3f4f6,stroke:#9ca3af,color:#374151;
-N1["#1061 LefschetzStructures: Lefschetz structures and algebraic operators on cohomology<br/>ai-approved<br/>age: 31 days"]
+N1["#1061 LefschetzStructures: Lefschetz structures and algebraic operators on cohomology<br/>no status label<br/>age: 31 days"]
 class N1 ageOld;
 ```
 
@@ -78,7 +78,7 @@ classDef ageRecent fill:#fef3c7,stroke:#d97706,color:#111827;
 classDef ageAging fill:#fed7aa,stroke:#ea580c,color:#111827;
 classDef ageOld fill:#fecaca,stroke:#dc2626,color:#111827;
 classDef more fill:#f3f4f6,stroke:#9ca3af,color:#374151;
-N1["#1519 StratifiedSpacesAndTameTopology: stratified spaces, tubular data and tame topology<br/>ai-approved<br/>age: 23 days"]
+N1["#1519 StratifiedSpacesAndTameTopology: stratified spaces, tubular data and tame topology<br/>no status label<br/>age: 24 days"]
 class N1 ageOld;
 ```
 
