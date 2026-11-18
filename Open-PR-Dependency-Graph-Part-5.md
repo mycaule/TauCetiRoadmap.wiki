@@ -42,24 +42,24 @@ classDef ageOld fill:#fecaca,stroke:#dc2626,color:#111827;
 classDef more fill:#f3f4f6,stroke:#9ca3af,color:#374151;
 N1["#2296 PosetHomotopyAndSubgroupComplexes: homotopy of posets, finite spaces and subgroup complexes<br/>ai-found-no-errors · awaiting-dependencies<br/>age: 4 days"]
 class N1 ageFresh;
-N2["#1521 HomotopyTheoryOfCategories: basic localizers, test categories, direct categories, derivators and 2-groups<br/>ai-found-no-errors · awaiting-dependencies<br/>age: 24 days"]
-class N2 ageOld;
-N3["#1060 GrothendieckInfinityGroupoids: Grothendieck ∞-groupoids: globular theories, coherators and their models<br/>ai-found-no-errors<br/>age: 31 days"]
-class N3 ageOld;
-N4["#1777 OddOrderTheorem: Feit–Thompson and reusable local analysis<br/>ai-found-no-errors · awaiting-dependencies<br/>age: 18 days"]
-class N4 ageAging;
-N5["#1708 feat: roadmap for finite group invariants<br/>ai-found-no-errors · awaiting-dependencies<br/>age: 20 days"]
-class N5 ageAging;
-N6["#1175 ArithmeticStatisticsPartV: fields and class-group statistics<br/>ai-found-no-errors<br/>age: 30 days"]
+N2["#1777 OddOrderTheorem: Feit–Thompson and reusable local analysis<br/>ai-found-no-errors · awaiting-dependencies<br/>age: 18 days"]
+class N2 ageAging;
+N3["#1708 feat: roadmap for finite group invariants<br/>ai-found-no-errors · awaiting-dependencies<br/>age: 20 days"]
+class N3 ageAging;
+N4["#1175 ArithmeticStatisticsPartV: fields and class-group statistics<br/>ai-found-no-errors<br/>age: 30 days"]
+class N4 ageOld;
+N5["#1521 HomotopyTheoryOfCategories: basic localizers, test categories, direct categories, derivators and 2-groups<br/>ai-found-no-errors · awaiting-dependencies<br/>age: 24 days"]
+class N5 ageOld;
+N6["#1060 GrothendieckInfinityGroupoids: Grothendieck ∞-groupoids: globular theories, coherators and their models<br/>ai-found-no-errors<br/>age: 31 days"]
 class N6 ageOld;
 N1 --> N2
 N2 --> N3
-N1 --> N4
-N4 --> N5
+N3 --> N4
+N1 --> N5
 N5 --> N6
 ```
 
-PR links: [#2296](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2296) · [#1521](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1521) · [#1060](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1060) · [#1777](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1777) · [#1708](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1708) · [#1175](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1175)
+PR links: [#2296](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2296) · [#1777](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1777) · [#1708](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1708) · [#1175](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1175) · [#1521](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1521) · [#1060](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1060)
 
 <a id="pr-2037"></a>
 ## #2037 — CyclicHomologyLieHomologyAndQuasiFreeAlgebras: cyclic homology, Lie algebra homology of matrices and quasi-free algebras (depth 7)
@@ -87,14 +87,12 @@ N7["#1230 Artin v-stacks, solid and lisse coefficient categories<br/>ai-found-no
 class N7 ageOld;
 N8["#1209 RelativeFarguesFontaine: relative Fargues–Fontaine curves and period geometry<br/>ai-found-no-errors · awaiting-dependencies<br/>age: 30 days"]
 class N8 ageOld;
-N9["#1391 QSeriesPartitionsAndMockModularForms: roadmap<br/>ai-found-no-errors · awaiting-dependencies<br/>age: 27 days"]
+N9["#1428 HabiroCohomologyFoundations: roadmap<br/>ai-found-no-errors · awaiting-dependencies<br/>age: 26 days"]
 class N9 ageOld;
-N10["#1063 Metaplectic groups, Weil representations and automorphic theta kernels<br/>ai-found-no-errors<br/>age: 31 days"]
-class N10 ageOld;
-N11["... (+3 more)"]
+N10["... (+3 more)"]
+class N10 more;
+N11["... (+2 more)"]
 class N11 more;
-N12["... (+2 more)"]
-class N12 more;
 N1 --> N2
 N2 --> N3
 N3 --> N4
@@ -103,12 +101,12 @@ N2 --> N6
 N6 --> N7
 N7 --> N8
 N6 --> N9
-N9 --> N10
-N6 --> N11
-N2 --> N12
+N9 --> N3
+N6 --> N10
+N2 --> N11
 ```
 
-PR links: [#2037](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2037) · [#1493](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1493) · [#1064](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1064) · [#1035](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1035) · [#1080](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1080) · [#1425](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1425) · [#1230](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1230) · [#1209](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1209) · [#1391](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1391) · [#1063](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1063)
+PR links: [#2037](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2037) · [#1493](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1493) · [#1064](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1064) · [#1035](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1035) · [#1080](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1080) · [#1425](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1425) · [#1230](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1230) · [#1209](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1209) · [#1428](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1428)
 
 <a id="pr-2467"></a>
 ## #2467 — BoltzmannGradLimitAndLanford: the Boltzmann–Grad limit and Lanford's theorem (depth 7)
@@ -128,24 +126,27 @@ N3["#2231 Add classical ergodic theory, entropy and flows roadmap<br/>ai-found-n
 class N3 ageFresh;
 N4["#1335 ArithmeticDynamics: roadmap<br/>ai-found-no-errors · awaiting-dependencies<br/>age: 28 days"]
 class N4 ageOld;
-N5["#1017 Heights, rational points and obstructions<br/>ai-found-no-errors<br/>age: 32 days"]
+N5["#1046 Effective Diophantine methods and exact rational points<br/>ai-found-no-errors · awaiting-dependencies<br/>age: 31 days"]
 class N5 ageOld;
-N6["#1046 Effective Diophantine methods and exact rational points<br/>ai-found-no-errors · awaiting-dependencies<br/>age: 31 days"]
-class N6 ageOld;
-N7["... (more levels)"]
-class N7 more;
-N8["... (+1 more)"]
+N6["... (more levels)"]
+class N6 more;
+N7["#1494 TropicalAndBerkovichArithmetic: roadmap<br/>ai-found-no-errors · awaiting-dependencies<br/>age: 24 days"]
+class N7 ageOld;
+N8["... (more levels)"]
 class N8 more;
+N9["... (+1 more)"]
+class N9 more;
 N1 --> N2
 N2 --> N3
 N3 --> N4
 N4 --> N5
-N4 --> N6
-N6 --> N7
-N4 --> N8
+N5 --> N6
+N4 --> N7
+N7 --> N8
+N4 --> N9
 ```
 
-PR links: [#2467](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2467) · [#2448](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2448) · [#2231](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2231) · [#1335](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1335) · [#1017](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1017) · [#1046](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1046)
+PR links: [#2467](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2467) · [#2448](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2448) · [#2231](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2231) · [#1335](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1335) · [#1046](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1046) · [#1494](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1494)
 
 <a id="pr-1930"></a>
 ## #1930 — QuadraticFormsOverABase: quadratic forms over a base (depth 12)
@@ -159,18 +160,49 @@ classDef ageOld fill:#fecaca,stroke:#dc2626,color:#111827;
 classDef more fill:#f3f4f6,stroke:#9ca3af,color:#374151;
 N1["#1930 QuadraticFormsOverABase: quadratic forms over a base<br/>ai-found-no-errors · awaiting-dependencies<br/>age: 10 days"]
 class N1 ageRecent;
-N2["#2465 FunctorOfPoints: affine test sites and scheme comparisons<br/>awaiting-review<br/>age: 1 days"]
-class N2 ageFresh;
-N3["#1222 OrthogonalTamagawaAndLatticeMass: comparisons, arbitrary masses and class counts<br/>ai-found-no-errors · awaiting-dependencies<br/>age: 29 days"]
+N2["#1222 OrthogonalTamagawaAndLatticeMass: comparisons, arbitrary masses and class counts<br/>ai-found-no-errors · awaiting-dependencies<br/>age: 29 days"]
+class N2 ageOld;
+N3["#1175 ArithmeticStatisticsPartV: fields and class-group statistics<br/>ai-found-no-errors<br/>age: 30 days"]
 class N3 ageOld;
-N4["#1175 ArithmeticStatisticsPartV: fields and class-group statistics<br/>ai-found-no-errors<br/>age: 30 days"]
-class N4 ageOld;
-N5["... (+1 more)"]
-class N5 more;
+N4["#1707 feat: roadmap for hyperelliptic curves<br/>ai-found-no-errors · awaiting-dependencies<br/>age: 20 days"]
+class N4 ageAging;
+N5["#1046 Effective Diophantine methods and exact rational points<br/>ai-found-no-errors · awaiting-dependencies<br/>age: 31 days"]
+class N5 ageOld;
+N6["#1021 Anabelian geometry and nonabelian Chabauty<br/>ai-found-no-errors · awaiting-dependencies<br/>age: 32 days"]
+class N6 ageOld;
+N7["#1017 Heights, rational points and obstructions<br/>ai-found-no-errors<br/>age: 32 days"]
+class N7 ageOld;
+N8["#1474 FunctionFieldArithmetic: roadmap<br/>ai-found-no-errors · awaiting-dependencies<br/>age: 25 days"]
+class N8 ageOld;
+N9["#1063 Metaplectic groups, Weil representations and automorphic theta kernels<br/>ai-found-no-errors<br/>age: 31 days"]
+class N9 ageOld;
+N10["#2284 LubinTateFormalModulesAndQuasiCanonicalLifts: roadmap<br/>ai-found-no-errors · awaiting-dependencies<br/>age: 4 days"]
+class N10 ageFresh;
+N11["#1209 RelativeFarguesFontaine: relative Fargues–Fontaine curves and period geometry<br/>ai-found-no-errors · awaiting-dependencies<br/>age: 30 days"]
+class N11 ageOld;
+N12["#1487 GrossZagierAndArithmeticHeights: roadmap<br/>ai-found-no-errors · awaiting-dependencies<br/>age: 24 days"]
+class N12 ageOld;
+N13["... (more levels)"]
+class N13 more;
+N14["... (+2 more)"]
+class N14 more;
+N15["... (+1 more)"]
+class N15 more;
 N1 --> N2
-N1 --> N3
-N3 --> N4
-N1 --> N5
+N2 --> N3
+N1 --> N4
+N4 --> N5
+N5 --> N6
+N6 --> N7
+N5 --> N7
+N4 --> N8
+N8 --> N9
+N8 --> N10
+N10 --> N11
+N10 --> N12
+N12 --> N13
+N4 --> N14
+N1 --> N15
 ```
 
-PR links: [#1930](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1930) · [#2465](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2465) · [#1222](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1222) · [#1175](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1175)
+PR links: [#1930](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1930) · [#1222](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1222) · [#1175](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1175) · [#1707](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1707) · [#1046](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1046) · [#1021](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1021) · [#1017](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1017) · [#1474](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1474) · [#1063](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1063) · [#2284](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2284) · [#1209](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1209) · [#1487](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1487)
