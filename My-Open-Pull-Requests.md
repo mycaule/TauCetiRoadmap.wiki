@@ -2,7 +2,7 @@
 
 Open pull requests authored by [@mycaule](https://github.com/mycaule) in
 [TauCetiProject/TauCetiRoadmap](https://github.com/TauCetiProject/TauCetiRoadmap),
-as of 2026-11-17. There are **25**.
+as of 2026-11-18. There are **25**.
 
 See the [dependency graph](Open-PR-Dependency-Graph) for the PR dependencies and review labels.
 
@@ -35,17 +35,17 @@ See the [dependency graph](Open-PR-Dependency-Graph) for the PR dependencies and
 
 ## Open PRs by contributor
 
-Counts of currently open pull requests by author, sorted by descending count, as of 2026-11-17. 405 open pull requests in all.
+Counts of currently open pull requests by author, sorted by descending count, as of 2026-11-18. 393 open pull requests in all.
 
 | Contributor | Open PRs |
 |---|---:|
-| [CBirkbeck](https://github.com/CBirkbeck) | 277 |
+| [CBirkbeck](https://github.com/CBirkbeck) | 262 |
 | [mycaule](https://github.com/mycaule) | 25 |
 | [kim-em](https://github.com/kim-em) | 21 |
 | [roed-math](https://github.com/roed-math) | 20 |
 | [bjbraams](https://github.com/bjbraams) | 9 |
 | [0stellensatz](https://github.com/0stellensatz) | 7 |
-| [brettkoonce](https://github.com/brettkoonce) | 5 |
+| [brettkoonce](https://github.com/brettkoonce) | 7 |
 | [emberian](https://github.com/emberian) | 5 |
 | [cameronfreer](https://github.com/cameronfreer) | 4 |
 | [mccorvie](https://github.com/mccorvie) | 3 |
@@ -54,6 +54,7 @@ Counts of currently open pull requests by author, sorted by descending count, as
 | [JakobScholbach](https://github.com/JakobScholbach) | 2 |
 | [jamesborger](https://github.com/jamesborger) | 2 |
 | [lecopivo](https://github.com/lecopivo) | 2 |
+| [t4v1](https://github.com/t4v1) | 2 |
 | [abderrahim-lectures](https://github.com/abderrahim-lectures) | 1 |
 | [bwangpj](https://github.com/bwangpj) | 1 |
 | [desargues-math](https://github.com/desargues-math) | 1 |
@@ -69,7 +70,6 @@ Counts of currently open pull requests by author, sorted by descending count, as
 | [Paul-Lez](https://github.com/Paul-Lez) | 1 |
 | [RoktimMascharak](https://github.com/RoktimMascharak) | 1 |
 | [sthubbar](https://github.com/sthubbar) | 1 |
-| [t4v1](https://github.com/t4v1) | 1 |
 | [tdupu](https://github.com/tdupu) | 1 |
 | [vincentqb](https://github.com/vincentqb) | 1 |
 | [WilliamCoram](https://github.com/WilliamCoram) | 1 |
