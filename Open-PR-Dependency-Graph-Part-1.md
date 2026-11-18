@@ -1,6 +1,6 @@
-# Compact PR dependency graphs — #1058, #1059, #1060, #1061, #1520
+# Compact PR dependency graphs — #1058, #1059, #1060, #1061, #1519
 
-[Back to the review-first table](Open-PR-Dependency-Graph) · [#1058](#pr-1058) · [#1059](#pr-1059) · [#1060](#pr-1060) · [#1061](#pr-1061) · [#1520](#pr-1520)
+[Back to the review-first table](Open-PR-Dependency-Graph) · [#1058](#pr-1058) · [#1059](#pr-1059) · [#1060](#pr-1060) · [#1061](#pr-1061) · [#1519](#pr-1519)
 
 Each diagram starts with one of your PRs and follows unmerged dependencies to the right for up to four levels. Merged PRs are excluded. Every PR node shows its full title, current status, and age in whole elapsed days. GitHub does not render Markdown links inside Mermaid labels, so each diagram has a compact `PR links:` line immediately after it; only PR numbers are linked. Colors show age as of 2026-11-18 UTC: green 0–7 days, yellow 8–14, orange 15–21, and red 22 days or older. To keep it readable, each PR node shows up to two next unmerged dependencies, prioritizing those awaiting review. `... (+N more)` marks additional unmerged dependencies; `... (more levels)` marks unmerged dependencies beyond level four. Dashed arrows indicate dependencies marked complete.
 
@@ -68,8 +68,8 @@ class N1 ageOld;
 
 PR links: [#1061](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1061)
 
-<a id="pr-1520"></a>
-## #1520 — GrothendieckTopoi: Grothendieck topoi (depth 0)
+<a id="pr-1519"></a>
+## #1519 — StratifiedSpacesAndTameTopology: stratified spaces, tubular data and tame topology (depth 0)
 
 ```mermaid
 flowchart LR
@@ -78,8 +78,8 @@ classDef ageRecent fill:#fef3c7,stroke:#d97706,color:#111827;
 classDef ageAging fill:#fed7aa,stroke:#ea580c,color:#111827;
 classDef ageOld fill:#fecaca,stroke:#dc2626,color:#111827;
 classDef more fill:#f3f4f6,stroke:#9ca3af,color:#374151;
-N1["#1520 GrothendieckTopoi: Grothendieck topoi<br/>no status label<br/>age: 23 days"]
+N1["#1519 StratifiedSpacesAndTameTopology: stratified spaces, tubular data and tame topology<br/>ai-approved<br/>age: 23 days"]
 class N1 ageOld;
 ```
 
-PR links: [#1520](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1520)
+PR links: [#1519](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1519)
