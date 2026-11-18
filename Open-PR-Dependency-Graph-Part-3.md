@@ -14,7 +14,7 @@ classDef ageRecent fill:#fef3c7,stroke:#d97706,color:#111827;
 classDef ageAging fill:#fed7aa,stroke:#ea580c,color:#111827;
 classDef ageOld fill:#fecaca,stroke:#dc2626,color:#111827;
 classDef more fill:#f3f4f6,stroke:#9ca3af,color:#374151;
-N1["#1929 FiniteEquivalenceRelations: quotients by finite equivalence relations and their effectivity<br/>no status label<br/>age: 10 days"]
+N1["#1929 FiniteEquivalenceRelations: quotients by finite equivalence relations and their effectivity<br/>ai-found-no-errors<br/>age: 10 days"]
 class N1 ageRecent;
 ```
 
@@ -30,7 +30,7 @@ classDef ageRecent fill:#fef3c7,stroke:#d97706,color:#111827;
 classDef ageAging fill:#fed7aa,stroke:#ea580c,color:#111827;
 classDef ageOld fill:#fecaca,stroke:#dc2626,color:#111827;
 classDef more fill:#f3f4f6,stroke:#9ca3af,color:#374151;
-N1["#2038 ThetaInvariantsOfEuclideanLattices: theta invariants of Euclidean lattices<br/>no status label<br/>age: 9 days"]
+N1["#2038 ThetaInvariantsOfEuclideanLattices: theta invariants of Euclidean lattices<br/>ai-found-no-errors<br/>age: 9 days"]
 class N1 ageRecent;
 ```
 
@@ -46,7 +46,7 @@ classDef ageRecent fill:#fef3c7,stroke:#d97706,color:#111827;
 classDef ageAging fill:#fed7aa,stroke:#ea580c,color:#111827;
 classDef ageOld fill:#fecaca,stroke:#dc2626,color:#111827;
 classDef more fill:#f3f4f6,stroke:#9ca3af,color:#374151;
-N1["#2295 ProjectiveModulesOverPolynomialRings: Serre's problem and the Quillen–Suslin theorem<br/>no status label<br/>age: 4 days"]
+N1["#2295 ProjectiveModulesOverPolynomialRings: Serre's problem and the Quillen–Suslin theorem<br/>ai-found-no-errors<br/>age: 4 days"]
 class N1 ageFresh;
 ```
 
@@ -62,7 +62,7 @@ classDef ageRecent fill:#fef3c7,stroke:#d97706,color:#111827;
 classDef ageAging fill:#fed7aa,stroke:#ea580c,color:#111827;
 classDef ageOld fill:#fecaca,stroke:#dc2626,color:#111827;
 classDef more fill:#f3f4f6,stroke:#9ca3af,color:#374151;
-N1["#2297 SuperconnectionsAndMathaiQuillenForms: superconnections, Quillen's character forms and Mathai–Quillen forms<br/>no status label<br/>age: 4 days"]
+N1["#2297 SuperconnectionsAndMathaiQuillenForms: superconnections, Quillen's character forms and Mathai–Quillen forms<br/>ai-found-no-errors<br/>age: 4 days"]
 class N1 ageFresh;
 ```
 
@@ -78,7 +78,7 @@ classDef ageRecent fill:#fef3c7,stroke:#d97706,color:#111827;
 classDef ageAging fill:#fed7aa,stroke:#ea580c,color:#111827;
 classDef ageOld fill:#fecaca,stroke:#dc2626,color:#111827;
 classDef more fill:#f3f4f6,stroke:#9ca3af,color:#374151;
-N1["#2339 RibbonKnots: ribbon discs, ribbon concordance (Gordon's lemma, Agol's theorem), Lisca's theorem<br/>no status label<br/>age: 3 days"]
+N1["#2339 RibbonKnots: ribbon discs, ribbon concordance (Gordon's lemma, Agol's theorem), Lisca's theorem<br/>ai-found-no-errors<br/>age: 3 days"]
 class N1 ageFresh;
 ```
 

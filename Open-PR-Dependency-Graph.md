@@ -4,37 +4,37 @@ The dependency diagrams are split into individual, compact graphs—one for each
 
 ## Terminal PRs to review first
 
-These **27 open terminal PRs** in the dependency analysis have no outstanding dependency arrows (their dependencies are complete or they have none). Rows in **bold** are your PRs. Depth is the minimum number of dependency edges from any of your PRs to the terminal PR, along paths that exclude merged PRs; your PRs have depth 0. `—` means no such unmerged path exists. Status reflects current GitHub labels, with **ai-approved** taking precedence over **awaiting-reviewer**. As of 2026-11-18 UTC.
+These **27 open terminal PRs** in the dependency analysis have no outstanding dependency arrows (their dependencies are complete or they have none). Rows in **bold** are your PRs. Depth is the minimum number of dependency edges from any of your PRs to the terminal PR, along paths that exclude merged PRs; your PRs have depth 0. `—` means no such unmerged path exists. Status reflects current GitHub labels, with **ai-found-no-errors** (formerly **ai-approved**) taking precedence over **awaiting-review**. As of 2026-11-18 UTC.
 
 | PR | Title | Depth from your PRs | Status | Owner |
 |---|---|---:|---|---|
-| **[#1058](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1058)** | **GrothendieckTeichmuller: the profinite Grothendieck–Teichmüller group** | **0** | **no status label** | **You** |
-| **[#1059](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1059)** | **EllipticPeriods: elliptic functions, periods and complex multiplication** | **0** | **no status label** | **You** |
-| **[#1060](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1060)** | **GrothendieckInfinityGroupoids: Grothendieck ∞-groupoids: globular theories, coherators and their models** | **0** | **no status label** | **You** |
-| **[#1061](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1061)** | **LefschetzStructures: Lefschetz structures and algebraic operators on cohomology** | **0** | **no status label** | **You** |
-| **[#1519](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1519)** | **StratifiedSpacesAndTameTopology: stratified spaces, tubular data and tame topology** | **0** | **no status label** | **You** |
-| **[#1520](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1520)** | **GrothendieckTopoi: Grothendieck topoi** | **0** | **no status label** | **You** |
-| **[#1523](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1523)** | **Pseudoline arrangements and oriented matroids** | **0** | **no status label** | **You** |
-| **[#1782](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1782)** | **LocallyConvexDuality: barrelled, bornological and (DF)-spaces, Mackey duality and nuclear spaces** | **0** | **no status label** | **You** |
-| **[#1783](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1783)** | **GrothendieckUniverses: Grothendieck universes, the inaccessible stages V_κ and the universe axiom** | **0** | **no status label** | **You** |
-| **[#1926](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1926)** | **LocallyPresentableCategories: locally presentable categories, Gabriel–Ulmer duality and algebraic theories** | **0** | **no status label** | **You** |
-| **[#1929](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1929)** | **FiniteEquivalenceRelations: quotients by finite equivalence relations and their effectivity** | **0** | **no status label** | **You** |
-| **[#2038](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2038)** | **ThetaInvariantsOfEuclideanLattices: theta invariants of Euclidean lattices** | **0** | **no status label** | **You** |
-| **[#2295](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2295)** | **ProjectiveModulesOverPolynomialRings: Serre's problem and the Quillen–Suslin theorem** | **0** | **no status label** | **You** |
-| **[#2297](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2297)** | **SuperconnectionsAndMathaiQuillenForms: superconnections, Quillen's character forms and Mathai–Quillen forms** | **0** | **no status label** | **You** |
-| **[#2339](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2339)** | **RibbonKnots: ribbon discs, ribbon concordance (Gordon's lemma, Agol's theorem), Lisca's theorem** | **0** | **no status label** | **You** |
-| **[#2346](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2346)** | **StableMatching: Gale–Shapley, deferred acceptance, Conway's lattice, McVitie–Wilson, Roth's incentive theorems** | **0** | **no status label** | **You** |
-| **[#2475](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2475)** | **Roadmap: cubic Szegő equation** | **0** | **no status label** | **You** |
-| [#2465](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2465) | FunctorOfPoints: affine test sites and scheme comparisons | 1 | awaiting-author |  |
-| [#1017](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1017) | Heights, rational points and obstructions | 2 | no status label |  |
-| [#1175](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1175) | ArithmeticStatisticsPartV: fields and class-group statistics | 2 | no status label |  |
-| [#1035](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1035) | Completed cohomology, homology and arithmetic towers, Part II | 3 | no status label · awaiting-dependencies |  |
-| [#1063](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1063) | Metaplectic groups, Weil representations and automorphic theta kernels | 3 | no status label |  |
-| [#1080](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1080) | Prismatic cohomology, Part IV: logarithmic prismatic cohomology | 3 | no status label |  |
-| [#1461](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1461) | BorelRegulators: roadmap | 3 | no status label · awaiting-dependencies |  |
-| [#1013](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1013) | Weight and level optimisation of residual modular representations | 4 | no status label · awaiting-dependencies |  |
-| [#1209](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1209) | RelativeFarguesFontaine: relative Fargues–Fontaine curves and period geometry | 4 | no status label · awaiting-dependencies |  |
-| [#1053](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1053) | Toroidal compactifications and boundary geometry | 5 | no status label · awaiting-dependencies |  |
+| **[#1058](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1058)** | **GrothendieckTeichmuller: the profinite Grothendieck–Teichmüller group** | **0** | **ai-found-no-errors** | **You** |
+| **[#1059](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1059)** | **EllipticPeriods: elliptic functions, periods and complex multiplication** | **0** | **awaiting-review** | **You** |
+| **[#1060](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1060)** | **GrothendieckInfinityGroupoids: Grothendieck ∞-groupoids: globular theories, coherators and their models** | **0** | **ai-found-no-errors** | **You** |
+| **[#1061](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1061)** | **LefschetzStructures: Lefschetz structures and algebraic operators on cohomology** | **0** | **ai-found-no-errors** | **You** |
+| **[#1519](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1519)** | **StratifiedSpacesAndTameTopology: stratified spaces, tubular data and tame topology** | **0** | **ai-found-no-errors** | **You** |
+| **[#1520](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1520)** | **GrothendieckTopoi: Grothendieck topoi** | **0** | **awaiting-review** | **You** |
+| **[#1523](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1523)** | **Pseudoline arrangements and oriented matroids** | **0** | **ai-found-no-errors** | **You** |
+| **[#1782](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1782)** | **LocallyConvexDuality: barrelled, bornological and (DF)-spaces, Mackey duality and nuclear spaces** | **0** | **ai-found-no-errors** | **You** |
+| **[#1783](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1783)** | **GrothendieckUniverses: Grothendieck universes, the inaccessible stages V_κ and the universe axiom** | **0** | **ai-found-no-errors** | **You** |
+| **[#1926](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1926)** | **LocallyPresentableCategories: locally presentable categories, Gabriel–Ulmer duality and algebraic theories** | **0** | **ai-found-no-errors** | **You** |
+| **[#1929](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1929)** | **FiniteEquivalenceRelations: quotients by finite equivalence relations and their effectivity** | **0** | **ai-found-no-errors** | **You** |
+| **[#2038](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2038)** | **ThetaInvariantsOfEuclideanLattices: theta invariants of Euclidean lattices** | **0** | **ai-found-no-errors** | **You** |
+| **[#2295](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2295)** | **ProjectiveModulesOverPolynomialRings: Serre's problem and the Quillen–Suslin theorem** | **0** | **ai-found-no-errors** | **You** |
+| **[#2297](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2297)** | **SuperconnectionsAndMathaiQuillenForms: superconnections, Quillen's character forms and Mathai–Quillen forms** | **0** | **ai-found-no-errors** | **You** |
+| **[#2339](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2339)** | **RibbonKnots: ribbon discs, ribbon concordance (Gordon's lemma, Agol's theorem), Lisca's theorem** | **0** | **ai-found-no-errors** | **You** |
+| **[#2346](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2346)** | **StableMatching: Gale–Shapley, deferred acceptance, Conway's lattice, McVitie–Wilson, Roth's incentive theorems** | **0** | **ai-found-no-errors** | **You** |
+| **[#2475](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2475)** | **Roadmap: cubic Szegő equation** | **0** | **awaiting-review** | **You** |
+| [#2465](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2465) | FunctorOfPoints: affine test sites and scheme comparisons | 1 | awaiting-review |  |
+| [#1017](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1017) | Heights, rational points and obstructions | 2 | ai-found-no-errors |  |
+| [#1175](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1175) | ArithmeticStatisticsPartV: fields and class-group statistics | 2 | ai-found-no-errors |  |
+| [#1035](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1035) | Completed cohomology, homology and arithmetic towers, Part II | 3 | ai-found-no-errors · awaiting-dependencies |  |
+| [#1063](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1063) | Metaplectic groups, Weil representations and automorphic theta kernels | 3 | ai-found-no-errors |  |
+| [#1080](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1080) | Prismatic cohomology, Part IV: logarithmic prismatic cohomology | 3 | ai-found-no-errors |  |
+| [#1461](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1461) | BorelRegulators: roadmap | 3 | ai-found-no-errors · awaiting-dependencies |  |
+| [#1013](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1013) | Weight and level optimisation of residual modular representations | 4 | ai-found-no-errors · awaiting-dependencies |  |
+| [#1209](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1209) | RelativeFarguesFontaine: relative Fargues–Fontaine curves and period geometry | 4 | ai-found-no-errors · awaiting-dependencies |  |
+| [#1053](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1053) | Toroidal compactifications and boundary geometry | 5 | ai-found-no-errors · awaiting-dependencies |  |
 
 ## Reproduce or update this analysis
 
